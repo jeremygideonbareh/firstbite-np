@@ -1,0 +1,773 @@
+{
+  "step_10.json": {
+    "ok": true,
+    "action": "script",
+    "intent": "Close the modal, inspect the profile header without clicking 'more', and try scrolling down to see if more posts load or if a login wall blocks scrolling",
+    "value": {
+      "bioFullAttr": [
+        ""
+      ],
+      "dialogVisible": false,
+      "headerText": "firstbite.np\n1,218 followers\n155 following\nFirst bite•gooey cookies•lalitpur\n🍪 The stop for your cookie craving\nSoft cookies • Scoop-able cookies\n👩🍳Pre-order based\n❗️closed every Sat\n📍Delivery all over Kathmandu\n\nwww.tiktok.com/@firstbite.np?_r=1&_t=ZS-95zGTlQ3Zm0\nReviews\nMentions\nMadeForYou2\nOctober’s\nSeptember✨\nSpecial Days\nCrafted\nSpotted\nMade for you\nJune specials",
+      "postCount": 12,
+      "posts": [
+        {
+          "alt": "Photo by First bite•gooey cookies•lalitpur on October 01, 2026.",
+          "href": "/firstbite.np/p/Dd-tHwSDOM1/",
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/829016720_17889756945681809_2827860255181036079_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OfoPGeIp4JYQ7kNvwHs6XR_&_nc_oc=AdpmBF9uzGLwj_UkIoX8ZDMHSupoMeBPGWvDWxGPO1K-wKFfh0dbERzyjBH92DWXln_Jq0GDQRqGBx27ST04Xgi6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IlI30ZqvVyTj6hEodmayVw&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXBticWU4ESakFHjqfDNBn_2v-xGLckt7SRwrRYeURMYw&oe=6B10FC54"
+        },
+        {
+          "alt": "Photo by First bite•gooey cookies•lalitpur on July 23, 2026.",
+          "href": "/firstbite.np/p/DbJnQLsDN1e/",
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/755808286_17877931485681809_6749286400559445458_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Cg1QQOWO58QQ7kNvwGeoUMw&_nc_oc=AdrwwcnwIU7uCb_ryHSYuhDtxEiQfCvY0IOMCE46SOCKARtKhIZo7YoqL2e52FPv9LOIeXTN9JnR4BhPalIcXwS6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IlI30ZqvVyTj6hEodmayVw&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXqOf4Ijc_97wIjdGJR1XtWfkcrnPFdv-14bQHC2O62jw&oe=6B10E5D9"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on April 30, 2026.",
+          "href": "/firstbite.np/reel/DXwl90TMBbu/",
+          "src": "https://scontent.cdninstagram.com/v/t51.71878-15/686153736_1653980985545902_2227200643630605482_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=pu8DNFEYlqsQ7kNvwFViEmN&_nc_oc=AdpMO1Hfl3LFBZiuc6qcP5RV0rvtk6LCGJaqEXe9LxHjzCJ9OemErn3YlanDvFRN6wvfhOz1S02eW9TgTr9V_sRX&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IlI30ZqvVyTj6hEodmayVw&_nc_ss=79789&_nc_ct=RQosPBUKFQgAAAA&oh=00_AQUIoBxZ1_SL_M7JLEFXBjRLoQdLPX0INym8vCjBBlN_2A&oe=6B10E5D2"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on November 20, 2026. May be an image of cupcake, muffin, bagel and text.",
+          "href": "/firstbite.np/reel/Df9vbQTsV-N/",
+          "src": "https://scontent.cdninstagram.com/v/t51.71878-15/912122590_2226328281570799_7330128400409705877_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=wHxJeXKI564Q7kNvwE5sB1I&_nc_oc=AdrPrxpPVpacO2IVCFkJRXpLTt9YVT8IyC_NfSwlHJV_x5h5y-sRahfv6OZhxxdSnIvF7EbSciiTvS481IlZTiI2&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IlI30ZqvVyTj6hEodmayVw&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVsEahuhcWz07qMdeOarEU2i_ppk5JMWuBdNazUWBi6Fw&oe=6B10DFEC"
+        },
+        {
+          "alt": "Photo by First bite•gooey cookies•lalitpur on November 18, 2026. May be a video game screenshot of text.",
+          "href": "/firstbite.np/p/Df6WYVqsvTA/",
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/912473394_17898077340681809_4790626644997328366_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vZvFxuYiNpIQ7kNvwHi49rJ&_nc_oc=AdohPZc9lLH79mfnHBtWpU76rwcbcO4Vipnz5ADutMXUkEIoiC4r-YjopbE8zjUPmItXzqchIqFKhmnXdh30Lwr1&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IlI30ZqvVyTj6hEodmayVw&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVC0NyGafYEhccDZb1X90ig1hpaeR_yOYzYpMwmmP2VHg&oe=6B10FD23"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on November 13, 2026. May be an image of cake, muffin, tart and text.",
+          "href": "/firstbite.np/reel/DfrzbklsYZG/",
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/903307712_17897174073681809_5595009753050886630_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=1oJFdGi7neIQ7kNvwF_DvPa&_nc_oc=Adq2B8KWLe-zufv_s6pl20kxU1mi_8oDf6idg7lRMGyanLfSdPqla8FB4U1bODn_gO8-fYVVZindJ-velR4QAKkw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IlI30ZqvVyTj6hEodmayVw&_nc_ss=79789&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQXgEl0kdwek50JZXbz671XSCLW_Ui29-MQDK7-9QViTkg&oe=6B10C9B9"
+        },
+        {
+          "alt": "Photo by First bite•gooey cookies•lalitpur on November 11, 2026. May be an image of apron and text.",
+          "href": "/firstbite.np/p/DfoK8IMMLL_/",
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/905074373_17896965522681809_3691964339698112166_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ivcETJaKj6QQ7kNvwHvTTly&_nc_oc=Adqzx7jnEsCKS-5W6TnjirGfy5O7qS4aTxvg3G9JAj6zmX8iaV5up8EZoDfYW4U12FRNTKQpwNqGiFsvzg-8kKde&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IlI30ZqvVyTj6hEodmayVw&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXMyecyBN6GASBqiMeAq0KFQnEqSd4E6kWN972a_fewew&oe=6B10F94A"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on November 08, 2026. May be an image of hamper, brownie, pie and text.",
+          "href": "/firstbite.np/reel/DfebOMzMHs7/",
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/893553058_17896280778681809_1972163916309039538_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=a_ZRdrSw6EwQ7kNvwG0KKY_&_nc_oc=Adqv1FeVq4KmLAAUJ7LvIy2WGqA0ySjVGjEOdCfSUyLAboaqYf2j7ADoD6ksx90vRaLm_GcdVsSuKIrHgdcnjuEv&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IlI30ZqvVyTj6hEodmayVw&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVROaJZxMn7wu3WyRIySZOpPmUYb_0cIKFhTLj6c7Im8g&oe=6B10F211"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on November 05, 2026. May be an image of card, bow and text.",
+          "href": "/firstbite.np/reel/DfXN2NbMAwq/",
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/890467602_17895848967681809_6079306632815414694_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bhpQvN_iLu4Q7kNvwHrv51-&_nc_oc=AdoGAVRwKwi8F_x2rGSmgnrDvv22TmJYC1KXEo5QfuzYLJSFj4OBvkctP6dQ0l1Fg3IKljwWb0RQbNT0WtWfOo5-&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IlI30ZqvVyTj6hEodmayVw&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVJ2ZTmZx4zvgb_cy7jFdCJiMbi8UIocaP4caRefrbTXg&oe=6B10D2A7"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on November 03, 2026. May be an image of hamper, cheesecake, truffle, brownie and text.",
+          "href": "/firstbite.np/reel/DfTiESAM8km/",
+          "src": "https://scontent.cdninstagram.com/v/t51.71878-15/886587022_2915761398782582_5076014417756605744_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=I0gZCRybwAQQ7kNvwHK87QZ&_nc_oc=AdrRkdFqiIh5B8CWA6mp01jO8nYstMtILqHHVNtfNtNDZrg6fDjnkH9OpvwlSml7O7UU1T_Nq6ZW_a8PWqT8TCax&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IlI30ZqvVyTj6hEodmayVw&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVfIiis_EaAMYtBzjpn1Ig7itDx4GitYa-NnN5APrKs8g&oe=6B10FA84"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on November 03, 2026. May be an image of oatmeal cookies, raisin, toast and text.",
+          "href": "/firstbite.np/reel/DfSKGT9MlwO/",
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/886684679_17895543843681809_2735101850230019617_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4jgoNJM6_Y0Q7kNvwFCdSrW&_nc_oc=Ador1hL7ivhZ--uplviFhM9tVumsOEs8n85aMI586jxBxJcqSrXggDxSKczSivLl-19PrUkD0OCAoe3gqNG0Aq8g&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IlI30ZqvVyTj6hEodmayVw&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWhPeAaFl2Y69G0QXNtTa7mRBab4horJMSfFat2ypqjhw&oe=6B10E27B"
+        },
+        {
+          "alt": "Photo by First bite•gooey cookies•lalitpur on November 01, 2026. May be an image of text.",
+          "href": "/firstbite.np/p/DfNDMOHjKPu/",
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/883299758_17895237456681809_1745037585751450615_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=leDAbSrBUoUQ7kNvwHNUQm7&_nc_oc=AdppdEsNHz5JIpW-H7ut_fC3xekvf6uLh5mzMJ8_ZRLNzDj4NI638S2Z0e01R4pfm2kPUyXaCHpFugywGSMjDnyF&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IlI30ZqvVyTj6hEodmayVw&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVI8Gu48GBE7yKZhSB3Y1J5atHmxHMMskeQwdSElj_vVw&oe=6B10FE09"
+        }
+      ],
+      "showMoreVisible": true
+    },
+    "saved_to": "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\outputs\\step_10.json",
+    "screenshots": [
+      "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\screenshots\\step_10_shot_1_profile_clean.png"
+    ],
+    "has_screenshot": true,
+    "has_hud": true
+  },
+  "step_24.json": {
+    "ok": true,
+    "action": "script",
+    "intent": "Capture profile pic URL, scroll highlights carousel to collect all highlight titles, and click the pinned Cookies menu post (ref=e59) to inspect its slides",
+    "value": {
+      "dialogText": "See this post\nSign up or log in to see firstbite.np's post.\nBy continuing, you agree to Instagram's Terms of Use and Privacy Policy.\nSign up\nLog in",
+      "dialogVisible": true,
+      "highlights": [
+        {
+          "href": "/stories/highlights/17855804193645938/",
+          "title": "Reviews"
+        },
+        {
+          "href": "/stories/highlights/17862025515640857/",
+          "title": "Mentions"
+        },
+        {
+          "href": "/stories/highlights/17905300119517749/",
+          "title": "MadeForYou2"
+        },
+        {
+          "href": "/stories/highlights/18249950743307837/",
+          "title": "October’s"
+        },
+        {
+          "href": "/stories/highlights/18236126398315910/",
+          "title": "September✨"
+        },
+        {
+          "href": "/stories/highlights/18130919830658533/",
+          "title": "Special Days"
+        },
+        {
+          "href": "/stories/highlights/18071838329417204/",
+          "title": "Crafted"
+        },
+        {
+          "href": "/stories/highlights/18313567582261640/",
+          "title": "Spotted"
+        },
+        {
+          "href": "/stories/highlights/17971557099025479/",
+          "title": "Made for you"
+        },
+        {
+          "href": "/stories/highlights/18110616902483193/",
+          "title": "June specials"
+        }
+      ],
+      "profilePicUrl": "https://scontent.cdninstagram.com/v/t51.82787-19/903850681_17897547042681809_3317802701271536311_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ig_cache_key=GLmq3zXRc9RluZU-ALcSH3T6MwsubmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44NzQuQzMifQ%3D%3D&_nc_ohc=7IxcqFbweXMQ7kNvwErzqcb&_nc_oc=Adpf7d04Qr0FEfsXHIQqL-1WKxpekFZje4dgwmWp0ycswhPOY6sJsz4sbLupckOzikxVJx1-JLwCW0bKB1H4sXqA&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=kjaIRCB7CfC_ekLEv0lq2A&_nc_ss=79789&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQVHSwSq7vuAycHjTq8GpSsmt1eqN2oowUC5NLMgXkIiJw&oe=6B10F559",
+      "url": "https://www.instagram.com/firstbite.np/"
+    },
+    "saved_to": "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\outputs\\step_24.json",
+    "has_screenshot": true,
+    "has_hud": true
+  },
+  "step_28.json": {
+    "ok": true,
+    "action": "script",
+    "intent": "Close the popup on /p/DbJnQLsDN1e/ and inspect the Cookies menu carousel slides and full image URLs",
+    "value": {
+      "slides": [
+        {
+          "slide": 1,
+          "urls": [
+            {
+              "alt": "Photo by First bite•gooey cookies•lalitpur on July 23, 2026.",
+              "src": "https://instagram.fblr1-7.fna.fbcdn.net/v/t51.82787-15/755808286_17877931485681809_6749286400559445458_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0Nzg1OTA3OTQyMDk3NjkwMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMzI3NC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=Cg1QQOWO58QQ7kNvwGeoUMw&_nc_oc=AdrwwcnwIU7uCb_ryHSYuhDtxEiQfCvY0IOMCE46SOCKARtKhIZo7YoqL2e52FPv9LOIeXTN9JnR4BhPalIcXwS6&_nc_zt=23&_nc_ht=instagram.fblr1-7.fna&_nc_gid=JsA3tUcNbcGXk96KTlR8Dg&_nc_ss=79789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQXWUcBnSuBx2EILwyW3d-U-7KTCGNeuVzba7lP1t8l9pg&oe=6B10E5D9"
+            },
+            {
+              "alt": "Photo by First bite•gooey cookies•lalitpur on October 01, 2026.",
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/829016720_17889756945681809_2827860255181036079_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OfoPGeIp4JYQ7kNvwHs6XR_&_nc_oc=AdpmBF9uzGLwj_UkIoX8ZDMHSupoMeBPGWvDWxGPO1K-wKFfh0dbERzyjBH92DWXln_Jq0GDQRqGBx27ST04Xgi6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=JsA3tUcNbcGXk96KTlR8Dg&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQViA41rMQqi6gS4eUMWWt0JoG5QUdG8u-AxtnouCAYlTg&oe=6B10FC54"
+            },
+            {
+              "alt": "Video by First bite•gooey cookies•lalitpur on April 30, 2026.",
+              "src": "https://scontent.cdninstagram.com/v/t51.71878-15/686153736_1653980985545902_2227200643630605482_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=pu8DNFEYlqsQ7kNvwFViEmN&_nc_oc=AdpMO1Hfl3LFBZiuc6qcP5RV0rvtk6LCGJaqEXe9LxHjzCJ9OemErn3YlanDvFRN6wvfhOz1S02eW9TgTr9V_sRX&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=JsA3tUcNbcGXk96KTlR8Dg&_nc_ss=79789&_nc_ct=RQosPBUKFQgAAAA&oh=00_AQXtYcsHaXbrLuadbXoRgWDQ7o76h2txrsvxLTqNC8gwvg&oe=6B10E5D2"
+            },
+            {
+              "alt": "Video by First bite•gooey cookies•lalitpur on November 20, 2026. May be an image of cupcake, muffin, bagel and text.",
+              "src": "https://scontent.cdninstagram.com/v/t51.71878-15/912122590_2226328281570799_7330128400409705877_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=wHxJeXKI564Q7kNvwE5sB1I&_nc_oc=AdrPrxpPVpacO2IVCFkJRXpLTt9YVT8IyC_NfSwlHJV_x5h5y-sRahfv6OZhxxdSnIvF7EbSciiTvS481IlZTiI2&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=JsA3tUcNbcGXk96KTlR8Dg&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQU74ICRlsZArcF4ZTY7pvQYcOspGkPmASkI5gUChVuA6w&oe=6B10DFEC"
+            },
+            {
+              "alt": "Photo by First bite•gooey cookies•lalitpur on November 18, 2026. May be a video game screenshot of text.",
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/912473394_17898077340681809_4790626644997328366_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vZvFxuYiNpIQ7kNvwHi49rJ&_nc_oc=AdohPZc9lLH79mfnHBtWpU76rwcbcO4Vipnz5ADutMXUkEIoiC4r-YjopbE8zjUPmItXzqchIqFKhmnXdh30Lwr1&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=JsA3tUcNbcGXk96KTlR8Dg&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVgUq7nJe1GkipwsU1lxz2ftXyJWXFIM6L-sU5EdbR1QQ&oe=6B10FD23"
+            },
+            {
+              "alt": "Video by First bite•gooey cookies•lalitpur on November 13, 2026. May be an image of cake, muffin, tart and text.",
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/903307712_17897174073681809_5595009753050886630_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=1oJFdGi7neIQ7kNvwF_DvPa&_nc_oc=Adq2B8KWLe-zufv_s6pl20kxU1mi_8oDf6idg7lRMGyanLfSdPqla8FB4U1bODn_gO8-fYVVZindJ-velR4QAKkw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=JsA3tUcNbcGXk96KTlR8Dg&_nc_ss=79789&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQUwVw3W9qiPCAxEWaQf3JVWe6c2q47hWCgsmQckq8XHMQ&oe=6B1101F9"
+            },
+            {
+              "alt": "Photo by First bite•gooey cookies•lalitpur on November 11, 2026. May be an image of apron and text.",
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/905074373_17896965522681809_3691964339698112166_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ivcETJaKj6QQ7kNvwHvTTly&_nc_oc=Adqzx7jnEsCKS-5W6TnjirGfy5O7qS4aTxvg3G9JAj6zmX8iaV5up8EZoDfYW4U12FRNTKQpwNqGiFsvzg-8kKde&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=JsA3tUcNbcGXk96KTlR8Dg&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUVWjdE1HwHvRYMjf_DArTnoDCRvLh44YoeOOcKg9u4Wg&oe=6B10F94A"
+            },
+            {
+              "alt": "Video by First bite•gooey cookies•lalitpur on November 08, 2026. May be an image of hamper, brownie, pie and text.",
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/893553058_17896280778681809_1972163916309039538_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=a_ZRdrSw6EwQ7kNvwG0KKY_&_nc_oc=Adqv1FeVq4KmLAAUJ7LvIy2WGqA0ySjVGjEOdCfSUyLAboaqYf2j7ADoD6ksx90vRaLm_GcdVsSuKIrHgdcnjuEv&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=JsA3tUcNbcGXk96KTlR8Dg&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUfdwPv9sdnde82h_j0hdnZhDMUa-bTlqMSjTcJo37K0g&oe=6B10F211"
+            },
+            {
+              "alt": "Video by First bite•gooey cookies•lalitpur on November 05, 2026. May be an image of card, bow and text.",
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/890467602_17895848967681809_6079306632815414694_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bhpQvN_iLu4Q7kNvwHrv51-&_nc_oc=AdoGAVRwKwi8F_x2rGSmgnrDvv22TmJYC1KXEo5QfuzYLJSFj4OBvkctP6dQ0l1Fg3IKljwWb0RQbNT0WtWfOo5-&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=JsA3tUcNbcGXk96KTlR8Dg&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXw7Qh71GySpmugnBaDJP-2uaRMpaTzM01MdP6SVXsdjg&oe=6B10D2A7"
+            },
+            {
+              "alt": "Video by First bite•gooey cookies•lalitpur on November 03, 2026. May be an image of hamper, cheesecake, truffle, brownie and text.",
+              "src": "https://scontent.cdninstagram.com/v/t51.71878-15/886587022_2915761398782582_5076014417756605744_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=I0gZCRybwAQQ7kNvwHK87QZ&_nc_oc=AdrRkdFqiIh5B8CWA6mp01jO8nYstMtILqHHVNtfNtNDZrg6fDjnkH9OpvwlSml7O7UU1T_Nq6ZW_a8PWqT8TCax&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=JsA3tUcNbcGXk96KTlR8Dg&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQV0SR1aZtUF_I3y0jUP3bJVT5CKWtPRW-URs6BGnynPAA&oe=6B10FA84"
+            }
+          ]
+        }
+      ],
+      "url": "https://www.instagram.com/p/DbJnQLsDN1e/"
+    },
+    "saved_to": "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\outputs\\step_28.json",
+    "screenshots": [
+      "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\screenshots\\step_28_shot_1_menu_slide_1.png"
+    ],
+    "has_screenshot": true,
+    "has_hud": true
+  },
+  "step_40.json": {
+    "ok": true,
+    "action": "script",
+    "intent": "Load the first 24 grid posts on https://www.instagram.com/firstbite.np/ and extract grid items 13-24 (href, alt, src)",
+    "value": {
+      "items_13_to_end": [
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on October 26, 2026. May be an image of pie, hamper, brownie, bread and text.",
+          "href": "/firstbite.np/reel/De9py0DMnvH/",
+          "index": 13,
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/862543584_17894021724681809_1404046686474110374_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=tAxGGtvuxMwQ7kNvwHTVdTI&_nc_oc=AdodOqKSCAcLUJEp2EZ0qGXv3XgHp_O_0iWYUvT75V0JaEX25OQSU2ZGKJaVL3r9qoz_e374L8ox29XfOUsOcgYw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VSEhgSichAERhOaeeyk2oQ&_nc_ss=7b789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWg1SG_uPvnSN6mkOVEd4lc9ePIT6w4t5QDphCiKM22tQ&oe=6B10F0B2"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on October 12, 2026. May be an image of crumbcake, hamper and text.",
+          "href": "/firstbite.np/reel/DeZLsfps6xF/",
+          "index": 14,
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/866551134_17894023389681809_8949712983338266395_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GkgOar6RjE0Q7kNvwHg9tJj&_nc_oc=AdqdGJlsgmN8xjPd3V6t4gTlDDpj69myVi2LtPhRYYPgcKrYQKFcJpbLvy57J5XvKuJU24Gk2fDGtJrOV2VV4zO3&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VSEhgSichAERhOaeeyk2oQ&_nc_ss=7b789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWuAxvXtBpDBdI7yGphIC5S-RzAqEjIZ8jU9lIMNPF4tA&oe=6B10FA24"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on September 30, 2026. May be an image of oatmeal cookies, cookies, coconut macaroon, crumbcake, gingerbread cookie and text.",
+          "href": "/firstbite.np/reel/Dd6NfQBpkOn/",
+          "index": 15,
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/830594388_17889457662681809_3557225951933711800_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MfeHVzh6jXMQ7kNvwES_EHc&_nc_oc=AdqCSYEYMBTSM9tYLlB-uot_fH-uEqVoahunylPrER_Wn0mTgguf0tqYKVWMAFv2V4EaWgp9X1K8vA6zsOf91-kL&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VSEhgSichAERhOaeeyk2oQ&_nc_ss=7b789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUDElufEnEwHLjVwPwUbimpsY89X_5wbHgX2OKjBHY_OQ&oe=6B10EC95"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on September 28, 2026. May be an image of cupcake, hamper, cheesecake and text.",
+          "href": "/firstbite.np/reel/Dd1C-3YsaAq/",
+          "index": 16,
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/825320561_17889142143681809_3285478566976632012_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=eBiGkZM6VVoQ7kNvwG_KvDB&_nc_oc=AdpfuErbH0EXxCFreYyUpeJjrKGydytFz7gtwxtjZKnaSqn8Uw1xo93RYc1y6R6VJApphbcYagO3XC0iDZpRF9_M&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VSEhgSichAERhOaeeyk2oQ&_nc_ss=7b789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVU9RCRgVUKbmZAh4PWHwasW0-IgTuDVMASW9KYWwQMkQ&oe=6B10E32F"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on September 25, 2026. May be an image of bread, stove, microwave and text.",
+          "href": "/firstbite.np/reel/DdvIPxeJs2C/",
+          "index": 17,
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/825322575_17888761254681809_755753906030541300_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=LvWoeXBr6LsQ7kNvwHcsOcF&_nc_oc=AdrUMuYg2lOXAQhKMIOJXhdffy1JZXt1P0fCpWi_9jqP5_rQGiejm1J7i_SVD2wAW59SkS5-LcF_x-VTjFxWbDdY&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VSEhgSichAERhOaeeyk2oQ&_nc_ss=7b789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQU_HVc1jMGhuVwKfvhxGmv99PeaWqPGYl3f9_8_wlCl0Q&oe=6B10D68C"
+        },
+        {
+          "alt": "Photo by First bite•gooey cookies•lalitpur on September 20, 2026. May be an image of oatmeal cookies, cookies and text that says 'Whoever sent yu this wants you to to buy them a dozen cookies SaMun'.",
+          "href": "/firstbite.np/p/Ddg7g8Pswl0/",
+          "index": 18,
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/818062342_17887897776681809_4557168563996995599_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=djhRnHZf6kwQ7kNvwH94_3n&_nc_oc=Adrp01Arrpf4XPwG4F-lQiyjLI31cyLBBmb_zgYxZeb_5HuJp9Bdlgk34Wh-qkvo0yBY3ucSfrr7rlw9-aViqsRT&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VSEhgSichAERhOaeeyk2oQ&_nc_ss=7b789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWKGc9FkguZ8FmI5pe93hRmRzvXJ6HVaPhbTmd1WZLApQ&oe=6B10DD36"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on September 17, 2026. May be an image of cupcake, bagel and hamper.",
+          "href": "/firstbite.np/reel/DdY2cqfMiwS/",
+          "index": 19,
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/813785720_17887387377681809_5646553220045244272_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=cVGyW5cV08AQ7kNvwEeyK1K&_nc_oc=Adp6D3WZP4GjZFLAHeMwpz1oAA2HnzdN6O-BHXSZFktCPDw_3eBNsZopmtJZDptizdiwUW6IWXNvomALEg1DSdwh&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VSEhgSichAERhOaeeyk2oQ&_nc_ss=7b789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXAOQxO7oZmtPj9bST9xDNWmppCTjkCB3WN_XC17Nm22Q&oe=6B10E7CA"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on September 15, 2026. May be an image of cookie and popcorn.",
+          "href": "/firstbite.np/reel/DdT2uoeM_9g/",
+          "index": 20,
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/811664972_17887103502681809_7149109348733945480_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2VeZISw9OoUQ7kNvwFjVgU9&_nc_oc=AdoAtywMTYp-bynmzSwMisLBQzdS5HXro4PBEnLF4LLVFWD4_jZCDYanWVUpebANMIRevx3zG2mkF8yfzx21tECW&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VSEhgSichAERhOaeeyk2oQ&_nc_ss=7b789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUr86J6uWLi8Fpv_Md_jzPIgMlH1NHVHAInw4EgAUwAbw&oe=6B110282"
+        },
+        {
+          "alt": "Photo by First bite•gooey cookies•lalitpur on September 11, 2026. May be an illustration of banner and poster.",
+          "href": "/firstbite.np/p/DdJyENGMUst/",
+          "index": 21,
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/805876859_17886469899681809_7216434581315307259_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=gtJvIM8hmeUQ7kNvwGLXAPz&_nc_oc=Adp_dkV-INHw1yg0TjDvVt7KTx8ME4x5ElY0-FkTXuoa5wp8NJbbAPRNuMv9tD7I2sMgD0NHkhTnMcjt6x9YAPFZ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VSEhgSichAERhOaeeyk2oQ&_nc_ss=7b789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXpHGs2zQYssSa0Ui0O3ukT1q0-n9WRMdIEr-olFcMLNw&oe=6B10EA24"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on September 10, 2026. May be an image of bread, hamper, box, pie and cheesecake.",
+          "href": "/firstbite.np/reel/DdGYkrHJfAB/",
+          "index": 22,
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/803101859_17886263829681809_5236371789881233187_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WtE2CDG8KVoQ7kNvwFcPn5K&_nc_oc=AdrN1eFRZauM1NKeY3lN2a-X6JktGDvTJMetsjH3CPBEoSFAT3pu2rIIzD0qqX9PEgMOG-xZtuJCIW4mbF9KsuPp&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VSEhgSichAERhOaeeyk2oQ&_nc_ss=7b789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQW0u82iQ8PUhluYbz-8lMxa_T1fS-SE7Bff4PMp81HH9g&oe=6B10F28D"
+        },
+        {
+          "alt": "Photo by First bite•gooey cookies•lalitpur on September 08, 2026. May be an image of pecans, raisin, poster and cookie.",
+          "href": "/firstbite.np/p/DdCFZqnsgbm/",
+          "index": 23,
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/800879818_17886030039681809_148956425353932341_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0xZtVdZObrAQ7kNvwHxnZfk&_nc_oc=AdpcriVjaXYZVZReIvE2x3wr6RRtebNAH8tyJA6a_2oeEfFI2Z7Kiw3qAS5Hba5e6Izbp3mmVR2QfEPgSLaB13f8&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VSEhgSichAERhOaeeyk2oQ&_nc_ss=7b789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWBtN5AMq0b1pkIrsUEiQrnmPtjdmdLzbubSqdUhoIZLQ&oe=6B10CDCE"
+        },
+        {
+          "alt": "Video by First bite•gooey cookies•lalitpur on September 07, 2026. May be an illustration of poster, pie and pecans.",
+          "href": "/firstbite.np/reel/Dc-7Gn9MNyl/",
+          "index": 24,
+          "src": "https://scontent.cdninstagram.com/v/t51.82787-15/845923929_17891421852681809_7220570365526746126_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=si2AdsOOyBwQ7kNvwHIJK2H&_nc_oc=AdqWVbbitySU6O_gpRfh2vjka4SdqjbhqggRbe4Rus1ltgvn76p9Lmj9dJW_7es2_P2LmZKj8KO_gsCS-qbJ3C7r&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=VSEhgSichAERhOaeeyk2oQ&_nc_ss=7b789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQW1NgvvktGpulH5eQkJ6QWZ3rJ4jDznutFqtgqORwQXgg&oe=6B10FFBB"
+        }
+      ],
+      "totalGridLinks": 24
+    },
+    "saved_to": "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\outputs\\step_40.json",
+    "has_screenshot": true,
+    "has_hud": true
+  },
+  "step_42.json": {
+    "ok": true,
+    "action": "script",
+    "intent": "Batch A: Visit the 6 public Post URLs and extract og:description, og:image, visible caption, date, and main high-res image URLs",
+    "value": {
+      "posts": [
+        {
+          "caption_block": "firstbite.np\n•\nFollow\nfirstbite.np\n 8w\nOctober specials☠️🧟♀️🥀\n\nDM to Order📍\n\n#firstbitenp #octoberspecials #cookies #spookycookies #halloween\necomaarush\n 4w\nBro looks yum\nLike\nReply\n1\nOctober 1\nLog in to like or comment.",
+          "date": "Oct 1, 2026",
+          "main_image_urls": [
+            "https://instagram.fblr24-3.fna.fbcdn.net/v/t51.82787-15/829016720_17889756945681809_2827860255181036079_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5ODgzMTM5NTgzOTU5Mzg5Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMzA3Mi5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=OfoPGeIp4JYQ7kNvwHs6XR_&_nc_oc=AdpmBF9uzGLwj_UkIoX8ZDMHSupoMeBPGWvDWxGPO1K-wKFfh0dbERzyjBH92DWXln_Jq0GDQRqGBx27ST04Xgi6&_nc_zt=23&_nc_ht=instagram.fblr24-3.fna&_nc_gid=dgmnw_9gprdrOE3YIcZsqw&_nc_ss=79789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQVLOqimQ3Q2vq0lNu8bfJKPny2poaLTM9XytAlC0Tbb-w&oe=6B10FC54",
+            "https://instagram.fblr1-3.fna.fbcdn.net/v/t51.82787-15/832804860_17889756936681809_8469878739225011856_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5ODgzMTM5OTIwMzQ5NDUzOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMzA3Mi5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=BJX_yK-2zkYQ7kNvwEtGCEx&_nc_oc=AdpGkl-YQxDt7VBAAVr-ztOA-oZF1tEzmG6gG3u89vEAve19vul2TfzxdCY1CGg1Y-FQ6TQGVt9vGBaSxg2BZzmT&_nc_zt=23&_nc_ht=instagram.fblr1-3.fna&_nc_gid=dgmnw_9gprdrOE3YIcZsqw&_nc_ss=79789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQW4GTcK2HDiTKFi9u7zYnvCjwuFKDlEAfBC1IyCBFPbJg&oe=6B10FCA5"
+          ],
+          "og_description": "firstbite.np on October 1, 2026: \"October specials☠️🧟♀️🥀\n\nDM to Order📍\n\n#firstbitenp #octoberspecials #cookies #spookycookies #halloween\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/829016720_17889756945681809_2827860255181036079_n.jpg?stp=c614.0.1843.1843a_dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OfoPGeIp4JYQ7kNvwHs6XR_&_nc_oc=AdpmBF9uzGLwj_UkIoX8ZDMHSupoMeBPGWvDWxGPO1K-wKFfh0dbERzyjBH92DWXln_Jq0GDQRqGBx27ST04Xgi6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=6NODEymmUWbl16DvG9JRfA&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVLBS3_PW-pgiOQF8iqAXRxmY8J-nb6DX7ztL1KqNxlcQ&oe=6B10FC54",
+          "shortcode": "Dd-tHwSDOM1",
+          "url": "https://www.instagram.com/firstbite.np/p/Dd-tHwSDOM1/"
+        },
+        {
+          "caption_block": "firstbite.np\n•\nFollow\nfirstbite.np\n 18w\nAll our cookies are officially eggless after months of trial and error, we made over 30 batches of cookies to try what works the best ✨\nSo that you won’t be able to tell if it’s eggless ! And finally we are so eager to announce that carrying forward all our cookies and scoopables will be eggless because we believe sweetness should be in everyone’s lives 🫶🏻🍪\n\nDM to Order 📍\n\n#cookies #cookiesnepal #firstbitenp #firstbitecookies scoopablecookiesnepal",
+          "date": "Jul 23, 2026",
+          "main_image_urls": [
+            "https://instagram.fblr1-7.fna.fbcdn.net/v/t51.82787-15/755808286_17877931485681809_6749286400559445458_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0Nzg1OTA3OTQyMDk3NjkwMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMzI3NC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=Cg1QQOWO58QQ7kNvwGeoUMw&_nc_oc=AdrwwcnwIU7uCb_ryHSYuhDtxEiQfCvY0IOMCE46SOCKARtKhIZo7YoqL2e52FPv9LOIeXTN9JnR4BhPalIcXwS6&_nc_zt=23&_nc_ht=instagram.fblr1-7.fna&_nc_gid=ns5_huujTl2nsSxHhheg9A&_nc_ss=79789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQVT8Twpo1lY08-4gP0wOMzJESe7oLokmmlaBcw-6TmKGQ&oe=6B10E5D9"
+          ],
+          "og_description": "120 likes, 0 comments - firstbite.np on July 23, 2026: \"All our cookies are officially eggless after months of trial and error, we made over 30 batches of cookies to try what works the best ✨\nSo that you won’t be able to tell if it’s eggless ! And finally we are so eager to announce that carrying forward all our cookies and scoopables will be eggless because we believe sweetness should be in everyone’s lives 🫶🏻🍪\n\nDM to Order 📍 \n\n#cookies #cookiesnepal #firstbitenp #firstbitecookies scoopablecookiesnepal\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/755808286_17877931485681809_6749286400559445458_n.jpg?stp=c654.0.1965.1964a_dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Cg1QQOWO58QQ7kNvwGeoUMw&_nc_oc=AdrwwcnwIU7uCb_ryHSYuhDtxEiQfCvY0IOMCE46SOCKARtKhIZo7YoqL2e52FPv9LOIeXTN9JnR4BhPalIcXwS6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=hZZtcQxo6xJf_deFN70IPg&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUjRwfe_dHAo9YMnfdk3pJ4_El_s3Pi16LXZNl7cv7hlA&oe=6B10E5D9",
+          "shortcode": "DbJnQLsDN1e",
+          "url": "https://www.instagram.com/firstbite.np/p/DbJnQLsDN1e/"
+        },
+        {
+          "caption_block": "firstbite.np\n•\nFollow\nfirstbite.np\n 1w\nSend this to him so he can pre order cookies for you 🎀😽\n\n#firstbitenp #cookies #softcookies #scoopablecookies #cookiesnepal",
+          "date": "Nov 18, 2026",
+          "main_image_urls": [
+            "https://instagram.fblr24-1.fna.fbcdn.net/v/t51.82787-15/912473394_17898077340681809_4790626644997328366_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzYzNDg0NTgxOTMzNTg3Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjMwNC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=vZvFxuYiNpIQ7kNvwHi49rJ&_nc_oc=AdohPZc9lLH79mfnHBtWpU76rwcbcO4Vipnz5ADutMXUkEIoiC4r-YjopbE8zjUPmItXzqchIqFKhmnXdh30Lwr1&_nc_zt=23&_nc_ht=instagram.fblr24-1.fna&_nc_gid=a-Jli_cNJAINDVNBjpKNkA&_nc_ss=79789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQVYZ7ERZvT-l3rVTqcvc-vcYoevUYw3XGmHiElokh5rmw&oe=6B10FD23"
+          ],
+          "og_description": "firstbite.np on November 18, 2026: \"Send this to him so he can pre order cookies for you 🎀😽\n\n#firstbitenp #cookies #softcookies #scoopablecookies #cookiesnepal\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/912473394_17898077340681809_4790626644997328366_n.jpg?stp=c460.0.1383.1382a_dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vZvFxuYiNpIQ7kNvwHi49rJ&_nc_oc=AdohPZc9lLH79mfnHBtWpU76rwcbcO4Vipnz5ADutMXUkEIoiC4r-YjopbE8zjUPmItXzqchIqFKhmnXdh30Lwr1&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=NCVfB92ihc_T02a4IxKIiw&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUXqkzzTvGYQtYvx3eyPm-4irz3DSHvuQMPDZRDrDD2Dw&oe=6B10FD23",
+          "shortcode": "Df6WYVqsvTA",
+          "url": "https://www.instagram.com/firstbite.np/p/Df6WYVqsvTA/"
+        },
+        {
+          "caption_block": "firstbite.np\n•\nFollow\nfirstbite.np\n 3w\n🪽November’s Specials coming soon🪽\n\n#firstbitenp #nepalfood #cookiesnepal #softcookies #cookieflavors\nprasss_amsaa\n 3w\nYum yum 😋\n1 like\nReply\nshreyakurmii\n 3w\nDubai kunafa cookie!!🥹🥹🤤\n1 like\nReply\n2\nNovember 1\nLog in to like or comment.",
+          "date": "Nov 1, 2026",
+          "main_image_urls": [],
+          "og_description": "firstbite.np on November 1, 2026: \"🪽November’s Specials coming soon🪽\n\n#firstbitenp #nepalfood #cookiesnepal #softcookies #cookieflavors\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/883299758_17895237456681809_1745037585751450615_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=leDAbSrBUoUQ7kNvwHNUQm7&_nc_oc=AdppdEsNHz5JIpW-H7ut_fC3xekvf6uLh5mzMJ8_ZRLNzDj4NI638S2Z0e01R4pfm2kPUyXaCHpFugywGSMjDnyF&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=itbM97jijoWW7U892OZfyg&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWOER3yYAe0wLk9LblXELyZI9iIMLUdFElDoWT8tayc5A&oe=6B10FE09",
+          "shortcode": "DfNDMOHjKPu",
+          "url": "https://www.instagram.com/firstbite.np/p/DfNDMOHjKPu/"
+        },
+        {
+          "caption_block": "firstbite.np\n•\nFollow\nfirstbite.np\n 9w\nSend this to someone to make them buy cookies for you😉\n\nDM to order📍\n\n#firstbiteno #cookies #softcookiesnepal\nmamata_shrsthaaa\n 9w\n❤️❤️\nLike\nReply\no_luniva\n 9w\n@ekteyyy_ 🤪\nLike\nReply\n2\nSeptember 20\nLog in to like or comment.",
+          "date": "Sep 20, 2026",
+          "main_image_urls": [
+            "https://instagram.fblr1-10.fna.fbcdn.net/v/t51.82787-15/818062342_17887897776681809_4557168563996995599_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=Mzk5MDQ1MTAxODMwNTU3MTE4OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTMyOC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=djhRnHZf6kwQ7kNvwH94_3n&_nc_oc=Adrp01Arrpf4XPwG4F-lQiyjLI31cyLBBmb_zgYxZeb_5HuJp9Bdlgk34Wh-qkvo0yBY3ucSfrr7rlw9-aViqsRT&_nc_zt=23&_nc_ht=instagram.fblr1-10.fna&_nc_gid=UR4Mok3QiBbb1764xCesfw&_nc_ss=79789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQVNC6WMZj9t7ebohUa_AxEu7_R7xv2W0copjY2LMuDunA&oe=6B10DD36"
+          ],
+          "og_description": "firstbite.np on September 20, 2026: \"Send this to someone to make them buy cookies for you😉\n\nDM to order📍\n\n#firstbiteno #cookies #softcookiesnepal\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/818062342_17887897776681809_4557168563996995599_n.jpg?stp=c265.0.797.796a_dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=djhRnHZf6kwQ7kNvwH94_3n&_nc_oc=Adrp01Arrpf4XPwG4F-lQiyjLI31cyLBBmb_zgYxZeb_5HuJp9Bdlgk34Wh-qkvo0yBY3ucSfrr7rlw9-aViqsRT&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=aIMJTf6Z272ey_V2fhqP1w&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUHdUvFbAZPfd2rebOwSD8c2HpGQy6NLDHY-pXn2aDntA&oe=6B10DD36",
+          "shortcode": "Ddg7g8Pswl0",
+          "url": "https://www.instagram.com/firstbite.np/p/Ddg7g8Pswl0/"
+        },
+        {
+          "caption_block": "firstbite.np\n•\nFollow\nfirstbite.np\n 11w\nBook your orders now !!✨\nGift your baba fathers day combo for just Rs.1499/\nIncludes: Matilda Crunch cake 🧁\nDouble chocolate 🍪\nBrown butter chocolate chunk✨\nCrunch cookie 🍫\nBirthday cake 🎂\n\nTaking limited pre orders only❤️\n\n#firstbitenp #fathersday #desserts #cookies fathersdaygift\nshreyakurmii\n 11w\n🙌\n1 like\nReply\n1\nSeptember 8\nLog in to like or comment.",
+          "date": "Sep 8, 2026",
+          "main_image_urls": [
+            "https://instagram.fblr1-6.fna.fbcdn.net/v/t51.82787-15/800879818_17886030039681809_148956425353932341_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4MTc2ODc3NDUzMTU0ODkwMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMzI4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=0xZtVdZObrAQ7kNvwHxnZfk&_nc_oc=AdpcriVjaXYZVZReIvE2x3wr6RRtebNAH8tyJA6a_2oeEfFI2Z7Kiw3qAS5Hba5e6Izbp3mmVR2QfEPgSLaB13f8&_nc_zt=23&_nc_ht=instagram.fblr1-6.fna&_nc_gid=DcU8WIIeMsvoWV_s4DLjOw&_nc_ss=79789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUydOI6QUCP-VE6-Hb-bokbAnobLUB8aD3cRexsyuHA9g&oe=6B10CDCE"
+          ],
+          "og_description": "firstbite.np on September 8, 2026: \"Book your orders now !!✨\nGift your baba fathers day combo for just Rs.1499/ \nIncludes: Matilda Crunch cake 🧁 \nDouble chocolate 🍪 \nBrown butter chocolate chunk✨\nCrunch cookie 🍫\nBirthday cake 🎂 \n\nTaking limited pre orders only❤️\n\n#firstbitenp #fathersday #desserts #cookies fathersdaygift\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/800879818_17886030039681809_148956425353932341_n.jpg?stp=c656.0.1968.1968a_dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0xZtVdZObrAQ7kNvwHxnZfk&_nc_oc=AdpcriVjaXYZVZReIvE2x3wr6RRtebNAH8tyJA6a_2oeEfFI2Z7Kiw3qAS5Hba5e6Izbp3mmVR2QfEPgSLaB13f8&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=hcRC_WxG4_-oLtbrF7DlEg&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUXUlmDLP7nS9uaqvm7fYbrt6QX0LStImEKeotDATrUmQ&oe=6B10CDCE",
+          "shortcode": "DdCFZqnsgbm",
+          "url": "https://www.instagram.com/firstbite.np/p/DdCFZqnsgbm/"
+        }
+      ]
+    },
+    "saved_to": "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\outputs\\step_42.json",
+    "has_screenshot": true,
+    "has_hud": true
+  },
+  "step_47.json": {
+    "ok": true,
+    "action": "script",
+    "intent": "Batch B1: Visit first 6 public Reel URLs, close any signup dialog, extract og:description, og:image, visible caption, video/network media URLs, and take screenshots of appetizing cookie reels",
+    "value": {
+      "reels": [
+        {
+          "main_images": [],
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n 30w\nIntroducing New York style cookies in Nepal🇳🇵for the first time✨\nComing soon to your doorsteps 📍\n\n#cookiesnepal #dessertsnepal #foodnepal #sweettreats #cookielover\nbipassana_shakya\n 29w\n🔥🔥🔥\nLike\nReply\nprince.singh.0007\n 29w\n❤️😍\n1 like\nReply\nshreyakurmii\n 30w\nInsane graphics\n2 likes\nReply\nrenji_kunwards\n 30w\nAja ko red velvet wala Cookie Ta 🤌\n1 like\nReply\no_luniva\n 30w\nPp😋\n1 like\nReply\nkunal.jgrg\n 30w\n😍😍😍😍\nLike\nReply\nsatish.thapa.27\n 30w\nOrder lasari garney hajur ??? - cokieeeeeeeeeeeee chocolateeeeee -\nLike\nReply\nat_ik__na\n 30w\n❤️❤️\nLike\nReply\n102\n13\nApril 30\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr1-10.fna.fbcdn.net/o1/v/t2/f2/m367/AQMZpaedOGP8rwNEwcBQjeBJ-bxVQZC9i_bk3903v0pWeHqpho1R8_eTPCn-aLNEjKE3GWqxirqPBO8ex4sftHin4CsHX6OTNpepp2rK2Cs8cQ.mp4?_nc_cat=110&_nc_oc=AdpyfOEx6E_1tyl2pGXytAP1-GZ3pq5kL8X59lq114y5EJu76a8cF-Jy-nfq9q39CFditZSJAJ-SGaLFu4LsT_hn&_nc_sid=9ca052&_nc_ht=instagram.fblr1-10.fna.fbcdn.net&_nc_ohc=HqVbJM1PEFEQ7kNvwGckBSG&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMzYwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNjg3NDQ3NzQ4OTM2NTE1LCJhc3NldF9hZ2VfZGF5cyI6MjEyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsImJpdHJhdGUiOjY2MzQ3OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=Oro0mzrXWavl9S74xuShxg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uxb3NH-LFVZujnye9Iz04b9A7_shVvg5NXG_ZA9JC23qY4aiPB4hDbleoYOgSCTiC7SUOvvk2bZF4kq8ByN54BUkEnHZ6N27rmpV_OvSPNdsnD6O_Fib4GcIK5s&oh=00_AQVVH0D8SL_P59tj4ETvh5P9bLNtYRpPZ9E5T-lL7I3M3g&oe=6B10ECCE&bytestart=",
+            "https://instagram.fblr1-4.fna.fbcdn.net/o1/v/t2/f2/m367/AQP8g-lZ-6AiaNSI5-8ZNmV5nVtT9DL80YYPJzGWwdV_0-Bj8AYJ-6a5P8do5G5BY8jwCOhMv-xmK90FpZZ8TpXb1rtAihxtf6nrgClFz0aV3w.mp4?_nc_cat=104&_nc_oc=AdorO-jpc_sm4nm58nXVhRFn2lR7DPAnrfHLJQVA4JdFdoGLtA76Jg4ePjO351eb8AiKZ4jPKpAeqz9Jkcs3Aab2&_nc_sid=9ca052&_nc_ht=instagram.fblr1-4.fna.fbcdn.net&_nc_ohc=CEAjKQpv_SoQ7kNvwEs0-VM&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTY4NzQ0Nzc0ODkzNjUxNSwiYXNzZXRfYWdlX2RheXMiOjIxMiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE2LCJiaXRyYXRlIjozODg3MDcxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Oro0mzrXWavl9S74xuShxg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzGWQ4UIVqjxpTdZ_LtKUj8Lo987GavWtXDSwh2WK_EWTaYidz0VgVEplOdzCi9IGvmEThvz8LgvK8tXNyai5iFhe-udXCp2BSpUtK6S9knfJEDdGwieE_6XAVw&oh=00_AQXMnHjsYAngsomc4r2JNoO7PSPVccb61csrPtwn-QCq_w&oe=6B10DCBC&bytest",
+            "https://instagram.fblr1-8.fna.fbcdn.net/o1/v/t2/f2/m367/AQPjgjEzfIvFGlJcnNsYLe9Xty3gTSC8C6c-lWw_FVLMUKgpe9G8TlZ-n_4XDHZ3-bIN0FKgpoRiROfXvtpr9NVx-0hp4lXiuQ8a2CA.mp4?_nc_cat=104&_nc_oc=AdovJ9OCFvwQhmrH0zFLP2EiDbgIjDNVjW2RtbZdRuEhdrqy1z5sVdx0FvhhRv6IT3tuD3UIVuXJBhKw6u2oRdrW&_nc_sid=9ca052&_nc_ht=instagram.fblr1-8.fna.fbcdn.net&_nc_ohc=p4hl4p3VaPwQ7kNvwFlSxoR&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjItaGZyXzEwODBwIiwidmlkZW9faWQiOm51bGwsIm9pbF91cmxnZW5fYXBwX2lkIjo5MzY2MTk3NDMzOTI0NTksImNsaWVudF9uYW1lIjoiaWciLCJ4cHZfYXNzZXRfaWQiOjE2ODc0NDc3NDg5MzY1MTUsImFzc2V0X2FnZV9kYXlzIjoyMTIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNiwiYml0cmF0ZSI6NTQyODY3NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=Oro0mzrXWavl9S74xuShxg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWqRfegtmQEjhg6qNYQ5J9RL2acGbD4UNAR3e_RdC8PKw&oe=6B10FA6D&bytestart=818&byteend=897",
+            "https://instagram.fblr1-8.fna.fbcdn.net/o1/v/t2/f2/m367/AQPjgjEzfIvFGlJcnNsYLe9Xty3gTSC8C6c-lWw_FVLMUKgpe9G8TlZ-n_4XDHZ3-bIN0FKgpoRiROfXvtpr9NVx-0hp4lXiuQ8a2CA.mp4?_nc_cat=104&_nc_oc=AdovJ9OCFvwQhmrH0zFLP2EiDbgIjDNVjW2RtbZdRuEhdrqy1z5sVdx0FvhhRv6IT3tuD3UIVuXJBhKw6u2oRdrW&_nc_sid=9ca052&_nc_ht=instagram.fblr1-8.fna.fbcdn.net&_nc_ohc=p4hl4p3VaPwQ7kNvwFlSxoR&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjItaGZyXzEwODBwIiwidmlkZW9faWQiOm51bGwsIm9pbF91cmxnZW5fYXBwX2lkIjo5MzY2MTk3NDMzOTI0NTksImNsaWVudF9uYW1lIjoiaWciLCJ4cHZfYXNzZXRfaWQiOjE2ODc0NDc3NDg5MzY1MTUsImFzc2V0X2FnZV9kYXlzIjoyMTIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNiwiYml0cmF0ZSI6NTQyODY3NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=Oro0mzrXWavl9S74xuShxg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWqRfegtmQEjhg6qNYQ5J9RL2acGbD4UNAR3e_RdC8PKw&oe=6B10FA6D&bytestart=0&byteend=817",
+            "https://instagram.fblr1-8.fna.fbcdn.net/o1/v/t2/f2/m367/AQNYgH2tJbKBRKeR3jMLD0hlstoKhTDlE14DE8ViehyLZR7n2ZrR8KpMb--9ee7aLMyYnlJqewwOd6_yY2PF5TQmRgOG49UFXz3paajXR_6Piw.mp4?_nc_cat=100&_nc_oc=AdqLWXMBIpAcbNiFyPno4_3K7OU9AqJ_NN6-pH3mYMSm6s8Q0xgLwgnbPXaw0crX75LW7DSPnEJg9c2yzGRpmh-x&_nc_sid=9ca052&_nc_ht=instagram.fblr1-8.fna.fbcdn.net&_nc_ohc=uOdBxW8jyb4Q7kNvwEGCsXR&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNTQwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNjg3NDQ3NzQ4OTM2NTE1LCJhc3NldF9hZ2VfZGF5cyI6MjEyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsImJpdHJhdGUiOjE3MjI3NjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Oro0mzrXWavl9S74xuShxg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWS_DfaKUD3DmpWkM9K120OrpEdIj61znQt4dhF2g1C3w&oe=6B10D280&bytestart=818&byteend=897"
+          ],
+          "og_description": "102 likes, 13 comments - firstbite.np on April 30, 2026: \"Introducing New York style cookies in Nepal🇳🇵for the first time✨\nComing soon to your doorsteps 📍\n\n#cookiesnepal #dessertsnepal #foodnepal #sweettreats #cookielover\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.71878-15/686153736_1653980985545902_2227200643630605482_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=pu8DNFEYlqsQ7kNvwFViEmN&_nc_oc=AdpMO1Hfl3LFBZiuc6qcP5RV0rvtk6LCGJaqEXe9LxHjzCJ9OemErn3YlanDvFRN6wvfhOz1S02eW9TgTr9V_sRX&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=eZuw1N33_QotLn7CJd-arQ&_nc_ss=79789&_nc_ct=RQosPBUKFQgAAAA&oh=00_AQU6Us1AUkM6JItlkpxe_cNG69PYSNSdTaFtG0uCXn__4A&oe=6B10E5D2",
+          "shortcode": "DXwl90TMBbu",
+          "url": "https://www.instagram.com/firstbite.np/reel/DXwl90TMBbu/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/fb85e0d6-8d39-41f2-ba64-0566a551b7d9"
+            }
+          ]
+        },
+        {
+          "main_images": [
+            {
+              "h": 357,
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/829016720_17889756945681809_2827860255181036079_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OfoPGeIp4JYQ7kNvwHs6XR_&_nc_oc=AdpmBF9uzGLwj_UkIoX8ZDMHSupoMeBPGWvDWxGPO1K-wKFfh0dbERzyjBH92DWXln_Jq0GDQRqGBx27ST04Xgi6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=t4Egba5Y2sXAwdx2EMMZxQ&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXpm5ucynC9g6aSWjSyx8Xfnwndf6GaVzXXS3ErvC9Gbg&oe=6B10FC54",
+              "w": 268
+            },
+            {
+              "h": 357,
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/755808286_17877931485681809_6749286400559445458_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Cg1QQOWO58QQ7kNvwGeoUMw&_nc_oc=AdrwwcnwIU7uCb_ryHSYuhDtxEiQfCvY0IOMCE46SOCKARtKhIZo7YoqL2e52FPv9LOIeXTN9JnR4BhPalIcXwS6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=t4Egba5Y2sXAwdx2EMMZxQ&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUC5n6Q-T0bFOZx52eX03MzimlUBxGtHaDZnn1TZO3btQ&oe=6B10E5D9",
+              "w": 268
+            }
+          ],
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n 1w\nWe take bulk office orders too,that too cheaper✨\n\nJust order 1-2 days in advance and the cookies will be ready to your conviction 💗\n\nDM to place an order📍\n\n(PS: The 150 brown butter cookies are not 40,000, we also had other orders)\n\n#firstbitenp #cookiesnepal #softcookies #dessertnepal #scoopablenepal\nNo comments yet.\nStart the conversation.\nNovember 20\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr1-10.fna.fbcdn.net/o1/v/t2/f2/m367/AQOalZ3uFFhhpg8--VDzKC7GvPYCfAD7Mqsd6Ogwy1VYNmPLq-YlQv_rbOAPs127sdL91CDJikADzx7Ac1qelxiZ9yv3hFa8xwOqWkfSe0Wizg.mp4?_nc_cat=100&_nc_oc=AdrPtTRCfLwGMgWjWxBOVo8z-JqOTvopHAX0-lgPta06HJkIRsq-45vd1LcIP5maVT3NS_FaxDJi56KPkKyrvJpV&_nc_sid=9ca052&_nc_ht=instagram.fblr1-10.fna.fbcdn.net&_nc_ohc=xc7OnhkDde0Q7kNvwFqo-eo&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNTQwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo5NjM5NTQ2NDMyMzc5NDMsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzEsImJpdHJhdGUiOjEwMDE5MDUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=t4Egba5Y2sXAwdx2EMMZxQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5sUwa3XjaFUMkYtaYOU0ksAb9Mpd4niEO5XmCNlvmfssyybFFmBGm8Xr0dbtHekwHgBqr1322kQnf-VhBYpgdRORmMY6M5WAH9vOhAo7gW38gvT7Q58vaf8FMI&oh=00_AQW1kCNj0Nl50nVTiQpoM0CzmvWWg7BCgWzEjvuuOMuxzw&oe=6B10EEEC&bytest",
+            "https://instagram.fblr1-5.fna.fbcdn.net/o1/v/t2/f2/m367/AQPuW7ocLlkZpiRKuev-IOG2UlGoYTpgA7a3oO5373gKdaXf-Ptv8VDsB5faXs4IS5RREgTEgMyCB8pIMzVWWthmMNE-ntAH3iSs7bl3XA18-Q.mp4?_nc_cat=108&_nc_oc=AdoaWAmoYnTbjZNNNHHt8eBFktAssNm-TtiMnEUlf8nCGiawprRzkq3FBP3ge9jpNUg6LLM6kSwKgq_m0Ee82AgO&_nc_sid=9ca052&_nc_ht=instagram.fblr1-5.fna.fbcdn.net&_nc_ohc=LWokVC53hEwQ7kNvwEMXJzs&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6OTYzOTU0NjQzMjM3OTQzLCJhc3NldF9hZ2VfZGF5cyI6OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjMxLCJiaXRyYXRlIjoyNDU5MDEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=t4Egba5Y2sXAwdx2EMMZxQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uz6BVeCAK1k5d52ZaZbVlD72cRsMg31v38AzVErGYPW8Cj2pvqw8i5VpuBd0tpmjk7kD_HqDjl3CpwhfhN9TPQO2eewQg6xgFiMxGc4AL0Hl5K1YIDxbhnyWy-w&oh=00_AQX-i3GdfHhqCvp6ArOfIsbUnwpUEXITvZlqikdYAaiTlA&oe=6B11034C&bytestart=",
+            "https://instagram.fblr1-5.fna.fbcdn.net/o1/v/t2/f2/m367/AQPuW7ocLlkZpiRKuev-IOG2UlGoYTpgA7a3oO5373gKdaXf-Ptv8VDsB5faXs4IS5RREgTEgMyCB8pIMzVWWthmMNE-ntAH3iSs7bl3XA18-Q.mp4?_nc_cat=108&_nc_oc=AdoaWAmoYnTbjZNNNHHt8eBFktAssNm-TtiMnEUlf8nCGiawprRzkq3FBP3ge9jpNUg6LLM6kSwKgq_m0Ee82AgO&_nc_sid=9ca052&_nc_ht=instagram.fblr1-5.fna.fbcdn.net&_nc_ohc=LWokVC53hEwQ7kNvwEMXJzs&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6OTYzOTU0NjQzMjM3OTQzLCJhc3NldF9hZ2VfZGF5cyI6OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjMxLCJiaXRyYXRlIjoyNDU5MDEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=t4Egba5Y2sXAwdx2EMMZxQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uz6BVeCAK1k5d52ZaZbVlD72cRsMg31v38AzVErGYPW8Cj2pvqw8i5VpuBd0tpmjk7kD_HqDjl3CpwhfhN9TPQO2eewQg6xgFiMxGc4AL0Hl5K1YIDxbhnyWy-w&oh=00_AQX-i3GdfHhqCvp6ArOfIsbUnwpUEXITvZlqikdYAaiTlA&oe=6B11034C&bytestart=",
+            "https://instagram.fblr1-9.fna.fbcdn.net/o1/v/t2/f2/m78/AQM9QIjDqWPPf_wfaZNWpj56V-RV8QZMf6xCJ9zg-exh0lR1H5tAYbRP2bRpfgu4kck_OyjmYy9J2JNz_Qfz1affOey7eFKFkuoTxqE.mp4?_nc_cat=101&_nc_oc=AdqQ-U7-lj-q5KcyZdU1GuU8W1UJ9pmCW0IF_ClB-JBsx8Us0p4bbYbVAlT1OK0QwNZA1-XQiHqyk47HLbNxhiBr&_nc_sid=9ca052&_nc_ht=instagram.fblr1-9.fna.fbcdn.net&_nc_ohc=j0rJmO6y3t8Q7kNvwGiVslE&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo5NjM5NTQ2NDMyMzc5NDMsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzEsImJpdHJhdGUiOjY0MTMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=t4Egba5Y2sXAwdx2EMMZxQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQXcQeTw1t2W9y_ToyBUGpP7X_CoYlRR21oJ52FSTE04tA&oe=6B0CFF92&bytestart=824&byteend=1047",
+            "https://instagram.fblr1-9.fna.fbcdn.net/o1/v/t2/f2/m78/AQM9QIjDqWPPf_wfaZNWpj56V-RV8QZMf6xCJ9zg-exh0lR1H5tAYbRP2bRpfgu4kck_OyjmYy9J2JNz_Qfz1affOey7eFKFkuoTxqE.mp4?_nc_cat=101&_nc_oc=AdqQ-U7-lj-q5KcyZdU1GuU8W1UJ9pmCW0IF_ClB-JBsx8Us0p4bbYbVAlT1OK0QwNZA1-XQiHqyk47HLbNxhiBr&_nc_sid=9ca052&_nc_ht=instagram.fblr1-9.fna.fbcdn.net&_nc_ohc=j0rJmO6y3t8Q7kNvwGiVslE&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo5NjM5NTQ2NDMyMzc5NDMsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzEsImJpdHJhdGUiOjY0MTMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=t4Egba5Y2sXAwdx2EMMZxQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQXcQeTw1t2W9y_ToyBUGpP7X_CoYlRR21oJ52FSTE04tA&oe=6B0CFF92&bytestart=0&byteend=823"
+          ],
+          "og_description": "firstbite.np on November 20, 2026: \"We take bulk office orders too,that too cheaper✨\n\nJust order 1-2 days in advance and the cookies will be ready to your conviction 💗\n\nDM to place an order📍\n\n(PS: The 150 brown butter cookies are not 40,000, we also had other orders) \n\n#firstbitenp #cookiesnepal #softcookies #dessertnepal #scoopablenepal\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.71878-15/912122590_2226328281570799_7330128400409705877_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=wHxJeXKI564Q7kNvwE5sB1I&_nc_oc=AdrPrxpPVpacO2IVCFkJRXpLTt9YVT8IyC_NfSwlHJV_x5h5y-sRahfv6OZhxxdSnIvF7EbSciiTvS481IlZTiI2&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=x3gclOjU27zSvI2aC0UGOw&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUqSUhkOWvaRgp6-FL034CvGoGiPKMijM9NfvgEyev8KA&oe=6B10DFEC",
+          "shortcode": "Df9vbQTsV-N",
+          "url": "https://www.instagram.com/firstbite.np/reel/Df9vbQTsV-N/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/00d60637-7b46-4383-8a4e-e764f6d57daf"
+            }
+          ]
+        },
+        {
+          "main_images": [
+            {
+              "h": 357,
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/829016720_17889756945681809_2827860255181036079_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OfoPGeIp4JYQ7kNvwHs6XR_&_nc_oc=AdpmBF9uzGLwj_UkIoX8ZDMHSupoMeBPGWvDWxGPO1K-wKFfh0dbERzyjBH92DWXln_Jq0GDQRqGBx27ST04Xgi6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=nmwKHg03JbxvNr03eD5GrQ&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXdY23DQd3C6Beud4mAJONkeTfkvU_S7AesNOS2moi1_w&oe=6B10FC54",
+              "w": 268
+            },
+            {
+              "h": 357,
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/755808286_17877931485681809_6749286400559445458_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Cg1QQOWO58QQ7kNvwGeoUMw&_nc_oc=AdrwwcnwIU7uCb_ryHSYuhDtxEiQfCvY0IOMCE46SOCKARtKhIZo7YoqL2e52FPv9LOIeXTN9JnR4BhPalIcXwS6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=nmwKHg03JbxvNr03eD5GrQ&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQV8SrsiMhA2o4lCwbRVDjzv6pfBf8Zrae26IAl5-cn0lw&oe=6B10E5D9",
+              "w": 268
+            }
+          ],
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n 2w\nNovember’s specials out now💗🥳\n\nTry them before it’s too late !!\nDM to place an order📍\n\n#firstbitenp #cookiesnepal #softcookies #dessertnepal #novembercookies\nat_ik__na\n 2w\n❤️❤️❤️\nLike\nReply\n1\nNovember 13\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr1-10.fna.fbcdn.net/o1/v/t2/f2/m367/AQMeMCx7YOFLnLGXhLPPY8dPNQVLhkGzxn8zJxPhpEq5MG-LrJz_KU2wVbLbGf3Atu06A596mqf1EyGfWN3Swyrum5FCqC8yofvv3KADFq29Pg.mp4?_nc_cat=110&_nc_oc=Adr_R6_1iHZFa-C1MVTIIU6PlbWmdaAYWKBpP793f4wbn1SbcKnowB8Fgx80y_B5NgqPK7lj679hNXZZI737MMd3&_nc_sid=9ca052&_nc_ht=instagram.fblr1-10.fna.fbcdn.net&_nc_ohc=EDtfV5pht7sQ7kNvwEK66VD&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNTQwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxOTExNjk1NzgwMjQyNTE1LCJhc3NldF9hZ2VfZGF5cyI6MTUsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMCwiYml0cmF0ZSI6MTAxNTI3MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=nmwKHg03JbxvNr03eD5GrQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQVwaFTd2CaVH73jgM0cZjfBpoqY23Q8hL55CUZ7GAssUw&oe=6B10E2FE&bytestart=818&byteend=933",
+            "https://instagram.fblr24-3.fna.fbcdn.net/o1/v/t2/f2/m367/AQOerWMEuJfyNfFxkIUG9mVRwtqbjnM1qe3mxDBLxU71rzSBMFWkXtj8NacBAZohANWgztUeeQe-9f0YHxIjxaelCbwXWhLTlqOjc3O_RhJNFg.mp4?_nc_cat=108&_nc_oc=AdpDe4RyC4aMec0s_lGn1I3JjZeYYoIXHCzwCkvGmLFjKoRct6DKWmvHLC-ly2cjNWG_9umLCQMGF7ICLdkq91vn&_nc_sid=9ca052&_nc_ht=instagram.fblr24-3.fna.fbcdn.net&_nc_ohc=yjyKnHe23xcQ7kNvwE56mio&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTkxMTY5NTc4MDI0MjUxNSwiYXNzZXRfYWdlX2RheXMiOjE1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsImJpdHJhdGUiOjIzOTA2ODcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=nmwKHg03JbxvNr03eD5GrQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUiIkaO5S1_WFyOQE_dB08B2OHeaxMGwOng23knzNWHiw&oe=6B10E284&bytestart=818&byteend=933",
+            "https://instagram.fblr24-3.fna.fbcdn.net/o1/v/t2/f2/m367/AQOerWMEuJfyNfFxkIUG9mVRwtqbjnM1qe3mxDBLxU71rzSBMFWkXtj8NacBAZohANWgztUeeQe-9f0YHxIjxaelCbwXWhLTlqOjc3O_RhJNFg.mp4?_nc_cat=108&_nc_oc=AdpDe4RyC4aMec0s_lGn1I3JjZeYYoIXHCzwCkvGmLFjKoRct6DKWmvHLC-ly2cjNWG_9umLCQMGF7ICLdkq91vn&_nc_sid=9ca052&_nc_ht=instagram.fblr24-3.fna.fbcdn.net&_nc_ohc=yjyKnHe23xcQ7kNvwE56mio&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTkxMTY5NTc4MDI0MjUxNSwiYXNzZXRfYWdlX2RheXMiOjE1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsImJpdHJhdGUiOjIzOTA2ODcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=nmwKHg03JbxvNr03eD5GrQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUiIkaO5S1_WFyOQE_dB08B2OHeaxMGwOng23knzNWHiw&oe=6B10E284&bytestart=0&byteend=817",
+            "https://instagram.fblr1-7.fna.fbcdn.net/o1/v/t2/f2/m367/AQMQPmlh6tPXwB2mlADOp254-kxQE7VmR_bmUsR0x56t5zJJ6pAm7rdqvkoyAGZlnzK8wH5QthW9HJYlvHTaGn1w25wxKP7oJWmWXGALt8LRSQ.mp4?_nc_cat=102&_nc_oc=Adr6Csi5U14snDsXS1VGV2zfFZVCJVnng63Cql_8-oMLyE2E0wwE8lJfvdIds9EHA0pwgvBbRUTmp0uQRu4_vYKs&_nc_sid=9ca052&_nc_ht=instagram.fblr1-7.fna.fbcdn.net&_nc_ohc=oBuFrv5BNRsQ7kNvwGyJEfF&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNzIwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxOTExNjk1NzgwMjQyNTE1LCJhc3NldF9hZ2VfZGF5cyI6MTUsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMCwiYml0cmF0ZSI6MTc0MzUwOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=nmwKHg03JbxvNr03eD5GrQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUxI9tUYXo5-nsafWRUS6IXcQoD_XqDxXSsQ3rlZSXR1w&oe=6B10E85E&bytestart=818&byteend=933",
+            "https://instagram.fblr24-3.fna.fbcdn.net/o1/v/t2/f2/m367/AQOerWMEuJfyNfFxkIUG9mVRwtqbjnM1qe3mxDBLxU71rzSBMFWkXtj8NacBAZohANWgztUeeQe-9f0YHxIjxaelCbwXWhLTlqOjc3O_RhJNFg.mp4?_nc_cat=108&_nc_oc=AdpDe4RyC4aMec0s_lGn1I3JjZeYYoIXHCzwCkvGmLFjKoRct6DKWmvHLC-ly2cjNWG_9umLCQMGF7ICLdkq91vn&_nc_sid=9ca052&_nc_ht=instagram.fblr24-3.fna.fbcdn.net&_nc_ohc=yjyKnHe23xcQ7kNvwE56mio&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTkxMTY5NTc4MDI0MjUxNSwiYXNzZXRfYWdlX2RheXMiOjE1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsImJpdHJhdGUiOjIzOTA2ODcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=nmwKHg03JbxvNr03eD5GrQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUiIkaO5S1_WFyOQE_dB08B2OHeaxMGwOng23knzNWHiw&oe=6B10E284&bytestart=934&byteend=1346821"
+          ],
+          "og_description": "firstbite.np on November 13, 2026: \"November’s specials out now💗🥳\n\nTry them before it’s too late !! \nDM to place an order📍\n\n#firstbitenp #cookiesnepal #softcookies #dessertnepal #novembercookies\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/903307712_17897174073681809_5595009753050886630_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=1oJFdGi7neIQ7kNvwF_DvPa&_nc_oc=Adq2B8KWLe-zufv_s6pl20kxU1mi_8oDf6idg7lRMGyanLfSdPqla8FB4U1bODn_gO8-fYVVZindJ-velR4QAKkw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=nA7Z2Mhe39XjIaQeZoAtvQ&_nc_ss=79789&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQULy3c1_s_ANdK-VoH3eGiyWKHmdnExMFY6vGTYrQL2aQ&oe=6B1101F9",
+          "shortcode": "DfrzbklsYZG",
+          "url": "https://www.instagram.com/firstbite.np/reel/DfrzbklsYZG/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/608f3a8a-61d1-4a6c-84d9-eb7f4335d6e6"
+            }
+          ]
+        },
+        {
+          "main_images": [
+            {
+              "h": 357,
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/829016720_17889756945681809_2827860255181036079_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OfoPGeIp4JYQ7kNvwHs6XR_&_nc_oc=AdpmBF9uzGLwj_UkIoX8ZDMHSupoMeBPGWvDWxGPO1K-wKFfh0dbERzyjBH92DWXln_Jq0GDQRqGBx27ST04Xgi6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=UOPc9NAffOH2twsN7HMKig&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVNX0B8ST0Heq4uEqT3cgZdO5tCbnNPRyUUXt_VecGb_g&oe=6B10FC54",
+              "w": 268
+            },
+            {
+              "h": 357,
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/755808286_17877931485681809_6749286400559445458_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Cg1QQOWO58QQ7kNvwGeoUMw&_nc_oc=AdrwwcnwIU7uCb_ryHSYuhDtxEiQfCvY0IOMCE46SOCKARtKhIZo7YoqL2e52FPv9LOIeXTN9JnR4BhPalIcXwS6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=UOPc9NAffOH2twsN7HMKig&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU3DGCzbOg1QmKTnmvFSoMVgrvX3F6ui2Tw0YsxHXtYOw&oe=6B10E5D9",
+              "w": 268
+            }
+          ],
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n 2w\nONLY 2 DAYS LEFT TO PRE ORDER‼️\nGet this whole set of cookies and scoopables and a free candle for just\nRs.1599/ original price Rs.2000/\n\nLimited orders available✨\n\nDM  to book your orders🫶🏻\n\n#firstbitenp #vaitikacombo #cookiesnepal #softcookies #dessertnepal\no_luniva\n 2w\nWow my suggestion🥰\nLike\nReply\n1\nNovember 8\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr1-7.fna.fbcdn.net/o1/v/t2/f2/m367/AQNtK2BVLCXW1d7wEbizVFfim7r95Bj_U3ga0RCDOxYlJEDareuYF-B8TEYat7LlQknnu2Ijr4ZnoTy6Lao8DCJTX1oUPYbIygX2ofCCGCdDrA.mp4?_nc_cat=110&_nc_oc=AdrS35hIJIxkgQ-EiaaKcCl07WsZ6Z1hylwEs24mYqiPTaPDwwBi6lIiev7DasA-klCb_4XS-alxoPcbZfg8nM6n&_nc_sid=9ca052&_nc_ht=instagram.fblr1-7.fna.fbcdn.net&_nc_ohc=AezCYV_uv80Q7kNvwHcW_eE&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMzYwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMDI1OTIwMTkzODcyOTQ4LCJhc3NldF9hZ2VfZGF5cyI6MjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMywiYml0cmF0ZSI6Mjk0NjM1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=UOPc9NAffOH2twsN7HMKig&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4i5hGVp8wfsYnXipUImBXMl93rjWkR4PZMjeKffeATglfb9rR76vlPfbtmHh7BUEcQDwx6e-SNN233_AI12KxQTpyn6_h8yB5a_TeiuI3tFKObOaPmE1NdXjqU&oh=00_AQUbOdBH9aljZsXiEXVQhh96qnaZITni7kH2vX9EE00EBQ&oe=6B10CF0A&bytestart=",
+            "https://instagram.fblr1-3.fna.fbcdn.net/o1/v/t2/f2/m367/AQOQ4jibtBmMoZ7ZOYI3KRrmANwH4N31dHwlStKYS3umJoXBfXEzdrhUMARE173X3krlj-8AIBBVZVzvqIN-A-bAhcozW7zMCZfZcIJzWeQpfA.mp4?_nc_cat=110&_nc_oc=AdpajK7w7q3AcAV3Yfo8hzYwLlVmakx9jlLIXFrp0VsCyfKXAON7tqmyuXp2hiRtmcEaPa8ll7G66Pj28a1VVje8&_nc_sid=9ca052&_nc_ht=instagram.fblr1-3.fna.fbcdn.net&_nc_ohc=Xymd_g4fTRQQ7kNvwF8zi1W&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNTQwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMDI1OTIwMTkzODcyOTQ4LCJhc3NldF9hZ2VfZGF5cyI6MjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMywiYml0cmF0ZSI6ODMyNjU3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=UOPc9NAffOH2twsN7HMKig&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzrgA3wSHttFs8w96ej1bGyJqjkHF2rGBKhpW5XbkkJrya6YgjIx7zH8poYD_bvX13LCKCnhbNersgHTDdC0ewSkavRfRkC5Dm2FZihb4qpJ4OE6y5oC9GC5nGI&oh=00_AQXUgRVz6NVLTtd7-mDlkjBQwQSivhM5A_Jx0ScSnuwpMw&oe=6B10E17E&bytestart=",
+            "https://instagram.fblr1-8.fna.fbcdn.net/o1/v/t2/f2/m367/AQODn1hY40Baw5UgatPmUFcr2k7vRBWHK1gz9z_iu4feIV77B_qqAzpsLQQ12HwJWyAEZxnfNTYZDkEKn2JcwfUD9tzh2l0XxdRcyP_sFEeHlA.mp4?_nc_cat=104&_nc_oc=AdrOGkxYNCeAezXuBEKRFZcpezivhuSTzQdklYqdR61NNAmjs74PAR9J_ndMnrd_Z7R4gWRvsHRtQiXQ2fGJvxa2&_nc_sid=9ca052&_nc_ht=instagram.fblr1-8.fna.fbcdn.net&_nc_ohc=mOO_tm0qy4kQ7kNvwGbH1I3&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNzIwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMDI1OTIwMTkzODcyOTQ4LCJhc3NldF9hZ2VfZGF5cyI6MjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMywiYml0cmF0ZSI6MTQ4OTc4MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=UOPc9NAffOH2twsN7HMKig&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U29caUjF63rtMedWl7YswVFJ0q_NDGYed5w-SkQ_vS_i8XeXk-kTQ2wfT5gbG6-54XwRCLcTnnCtMLW_9tAH1pW9cmEju_nCcWK0bqvqGqt_WUD8T8ZxkVGi0do&oh=00_AQWJ7A0lIRp10DHML1ZeJdQXg-aNzT50ABxCMyi0Gs-kCg&oe=6B10EC70&bytestart=81",
+            "https://instagram.fblr1-4.fna.fbcdn.net/o1/v/t2/f2/m367/AQN8B0SjKHG9YzwzYDF15ZiRUxwxppmEVGDtsT047xENBmxtY0IWUDoPvblbQxaCpFdjNFacByB1LSd_zljYBibBDeLAC1V-ySfdIIkz2vzl5A.mp4?_nc_cat=107&_nc_oc=Adrg12coFos1iYUc9CWQFLxceYvowwEPYZduPUS7UhJPUgo5JoHV0eLSW9ZL7vqP2OJr_PNv484zG-V4dLBn5G-s&_nc_sid=9ca052&_nc_ht=instagram.fblr1-4.fna.fbcdn.net&_nc_ohc=CA7aOtezKZoQ7kNvwEE_pIQ&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTAyNTkyMDE5Mzg3Mjk0OCwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzMsImJpdHJhdGUiOjIwODIwMDYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=UOPc9NAffOH2twsN7HMKig&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWd2wmoyc__D2iCqLORE1tyUYmYejbD6rhPJIh1WO-FKw&oe=6B10CFE9&bytestart=818&byteend=933",
+            "https://instagram.fblr1-7.fna.fbcdn.net/o1/v/t2/f2/m78/AQP40kiqj5ywvDUbUqOkjMdN7vU14k8qkTIoI6dyQkUBli75j6hckc1BnaE13hBgCp-cAnehnYmNlkm8amc3HFHHsNnGL2XCv2p12ds.mp4?_nc_cat=108&_nc_oc=AdrQ2lRTKQIU49frRy-ZN2VjPKIEpvw9GMSUU1r9jAfEyu7LnormIzvMGgEtejVS5gOvZZS4UF71qITKIMuBPbHY&_nc_sid=9ca052&_nc_ht=instagram.fblr1-7.fna.fbcdn.net&_nc_ohc=D1qeNbq1s6wQ7kNvwGIMasH&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMDI1OTIwMTkzODcyOTQ4LCJhc3NldF9hZ2VfZGF5cyI6MjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMywiYml0cmF0ZSI6NTczOTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=UOPc9NAffOH2twsN7HMKig&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyPSATAhubFm4KfLtx0RB4KgDZqcqq6HYoI6Tk0emef1o53sSnDdXyKDMKGS3hfSX2_4DTWgziXo5FLGIJTkah2PeDk456XHHkc7RWHRR5DmpmiTEqnx5QRnQOY&oh=00_AQWdGveekOm0K83UxbjEhvFnK1ElHVQoQti7bHn_MwaGPA&oe=6B0CDB45&bytestart=824&by"
+          ],
+          "og_description": "firstbite.np on November 8, 2026: \"ONLY 2 DAYS LEFT TO PRE ORDER‼️\nGet this whole set of cookies and scoopables and a free candle for just \nRs.1599/ original price Rs.2000/ \n\nLimited orders available✨\n\nDM  to book your orders🫶🏻\n\n#firstbitenp #vaitikacombo #cookiesnepal #softcookies #dessertnepal\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/893553058_17896280778681809_1972163916309039538_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=a_ZRdrSw6EwQ7kNvwG0KKY_&_nc_oc=Adqv1FeVq4KmLAAUJ7LvIy2WGqA0ySjVGjEOdCfSUyLAboaqYf2j7ADoD6ksx90vRaLm_GcdVsSuKIrHgdcnjuEv&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=USkJEWHF68PP-jCVyVFZaA&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUY5EGfXQPGZ8odVl_1FOhj7kiXY3OiIV3kDCvDYIBd5A&oe=6B10F211",
+          "shortcode": "DfebOMzMHs7",
+          "url": "https://www.instagram.com/firstbite.np/reel/DfebOMzMHs7/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/a85d9845-b718-445e-9cba-dd1df6e7d99b"
+            }
+          ]
+        },
+        {
+          "main_images": [
+            {
+              "h": 357,
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/829016720_17889756945681809_2827860255181036079_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OfoPGeIp4JYQ7kNvwHs6XR_&_nc_oc=AdpmBF9uzGLwj_UkIoX8ZDMHSupoMeBPGWvDWxGPO1K-wKFfh0dbERzyjBH92DWXln_Jq0GDQRqGBx27ST04Xgi6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=PDuTDmysJL6ThH7JHnP1iw&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXZnFCzfEdASpuDmgpo44fHl8uK97BsWQioG_chh4DSvQ&oe=6B10FC54",
+              "w": 268
+            },
+            {
+              "h": 357,
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/755808286_17877931485681809_6749286400559445458_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Cg1QQOWO58QQ7kNvwGeoUMw&_nc_oc=AdrwwcnwIU7uCb_ryHSYuhDtxEiQfCvY0IOMCE46SOCKARtKhIZo7YoqL2e52FPv9LOIeXTN9JnR4BhPalIcXwS6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=PDuTDmysJL6ThH7JHnP1iw&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVJGwwZmiHzDGHF8yZ5zAqoMHvrVJrXDTVTj2SCwg5jkg&oe=6B10E5D9",
+              "w": 268
+            }
+          ],
+          "main_text": "firstbite.np\n and\najizbeauty\nOriginal audio\nfirstbite.np\n 3w\nVisit @ajizbeauty stall tomorrow @internationalclub.np and win a free cookie with EVERY PURCHASE🍪 ✨\n\nFirst come first serve till stock lasts🫶🏻\n\n#firstbitenp #ajizbeauty #cookiesnepal #dessertsnepal #tiharstall\nNo comments yet.\nStart the conversation.\nNovember 5\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr1-7.fna.fbcdn.net/o1/v/t2/f2/m367/AQO-Y8gI8bJqKPOVvp8bOOJCSG8QXfZQZJsP6tQt-BPi0sqbsxDjnwWmlbFCrweFdV591JhpfkCetc3y9sy5ibUVB8zMDBxcUA1qjdPv9Jc1YA.mp4?_nc_cat=111&_nc_oc=AdqhQIy8dSY-srWtA7EuudHDBi-d0VVvN-YcliJxcz-QeBH28QGMR-LgK_6JSnBlfBQGELsjZ-bcqZbtA9ZheHj9&_nc_sid=9ca052&_nc_ht=instagram.fblr1-7.fna.fbcdn.net&_nc_ohc=uz0WvLktZuwQ7kNvwGNbeKR&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNTQwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyNTg0MDEzMjkyMDcyODA1LCJhc3NldF9hZ2VfZGF5cyI6MjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwiYml0cmF0ZSI6MTA4NjE1OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=PDuTDmysJL6ThH7JHnP1iw&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3PzN9GMlTrkJ-RbKy7qEmOsTwWs-6diaKoutFr854qkg5jUVnMvBMLBaEhtyizuN-3U5XKXMYnhh__HX3zbRHTETAbpYNpVEndPE1EU_16btf9mC1rfhr1HX00&oh=00_AQX_ODXAAJwvHa5QiQTs6TojECd5SGlGO_1fG3oCtYSALQ&oe=6B10D51D&bytestart=81",
+            "https://instagram.fblr1-7.fna.fbcdn.net/o1/v/t2/f2/m367/AQMWnmdO0P_o0EFgq4SkafhoZyi1OxWppyKajBhoCrfBTO73EXJ_dZWtKcvdT2K9MvFcCyNAjuCHPf2H2sWP5DyMjt8pIRHelZ3612X2JfA_1w.mp4?_nc_cat=109&_nc_oc=AdqESz6GuCYzcyL-vWrGNS_L5uVSW_7GNMNmD6yQtmmCzPxT5T4Za27LH7htBpBWhfm2lpnqVpMkxCDHdZN1qdyq&_nc_sid=9ca052&_nc_ht=instagram.fblr1-7.fna.fbcdn.net&_nc_ohc=_bBivjwIEfAQ7kNvwFHLYBw&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MjU4NDAxMzI5MjA3MjgwNSwiYXNzZXRfYWdlX2RheXMiOjIzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTUsImJpdHJhdGUiOjI3MzEyOTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=PDuTDmysJL6ThH7JHnP1iw&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxHM9OpNa3RJZyUFMW5I47-J-JxiPgq1p40eVliOBazvZrMU7J7MG_oGnTxX4NSJBguqjfRzE2RhVLv6SPUbZ1x4q1liLacCP8ZjB-pcYbe4njDd0Q8EuND97Q4&oh=00_AQW0fM0MNjw7ngUNCCbx41WvKAPh6Q0OktOB6aQRpO1GVw&oe=6B10D66F&byte",
+            "https://instagram.fblr1-7.fna.fbcdn.net/o1/v/t2/f2/m367/AQMWnmdO0P_o0EFgq4SkafhoZyi1OxWppyKajBhoCrfBTO73EXJ_dZWtKcvdT2K9MvFcCyNAjuCHPf2H2sWP5DyMjt8pIRHelZ3612X2JfA_1w.mp4?_nc_cat=109&_nc_oc=AdqESz6GuCYzcyL-vWrGNS_L5uVSW_7GNMNmD6yQtmmCzPxT5T4Za27LH7htBpBWhfm2lpnqVpMkxCDHdZN1qdyq&_nc_sid=9ca052&_nc_ht=instagram.fblr1-7.fna.fbcdn.net&_nc_ohc=_bBivjwIEfAQ7kNvwFHLYBw&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MjU4NDAxMzI5MjA3MjgwNSwiYXNzZXRfYWdlX2RheXMiOjIzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTUsImJpdHJhdGUiOjI3MzEyOTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=PDuTDmysJL6ThH7JHnP1iw&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxHM9OpNa3RJZyUFMW5I47-J-JxiPgq1p40eVliOBazvZrMU7J7MG_oGnTxX4NSJBguqjfRzE2RhVLv6SPUbZ1x4q1liLacCP8ZjB-pcYbe4njDd0Q8EuND97Q4&oh=00_AQW0fM0MNjw7ngUNCCbx41WvKAPh6Q0OktOB6aQRpO1GVw&oe=6B10D66F&byte",
+            "https://instagram.fblr1-3.fna.fbcdn.net/o1/v/t2/f2/m78/AQNIqJ-AdBOeE2FgkOQdSPqCGJJVLS4ew7uCYMBwkBOhpdltltFaaf3T_gn6Js_Qjj7rh-aoP53Mnqn7EdqQzFrWiV7Xv8dqBUmDZuI.mp4?_nc_cat=111&_nc_oc=AdpSQcFJVYn_B9u6vUUksUf02Ipc3_xAUC30hoMBQ5P_6_ouRhv7T09S89Fdsi9umOi0SjSqllVmb_AABAkxBaQD&_nc_sid=9ca052&_nc_ht=instagram.fblr1-3.fna.fbcdn.net&_nc_ohc=wDqwDAkZBbUQ7kNvwEUJJz-&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyNTg0MDEzMjkyMDcyODA1LCJhc3NldF9hZ2VfZGF5cyI6MjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwiYml0cmF0ZSI6Njc5NDUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=PDuTDmysJL6ThH7JHnP1iw&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-HhgF_4erIoH87eDca198SRuAUDLiDko9_cfvIZ9hcSYYWQVu_Ysp6UylkNJo46-xpwAydC4hutNxq1jbvV_U6lsIwpvCjIVA3Z3gqppOfhcIj0IkcMY6wVnLQ&oh=00_AQWGDKBK1f3yPcQyP5jF0I0gRkzKmER5ppVFroLoLW8M4A&oe=6B0CE92C&bytestart=824&by",
+            "https://instagram.fblr1-3.fna.fbcdn.net/o1/v/t2/f2/m78/AQNIqJ-AdBOeE2FgkOQdSPqCGJJVLS4ew7uCYMBwkBOhpdltltFaaf3T_gn6Js_Qjj7rh-aoP53Mnqn7EdqQzFrWiV7Xv8dqBUmDZuI.mp4?_nc_cat=111&_nc_oc=AdpSQcFJVYn_B9u6vUUksUf02Ipc3_xAUC30hoMBQ5P_6_ouRhv7T09S89Fdsi9umOi0SjSqllVmb_AABAkxBaQD&_nc_sid=9ca052&_nc_ht=instagram.fblr1-3.fna.fbcdn.net&_nc_ohc=wDqwDAkZBbUQ7kNvwEUJJz-&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyNTg0MDEzMjkyMDcyODA1LCJhc3NldF9hZ2VfZGF5cyI6MjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwiYml0cmF0ZSI6Njc5NDUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=PDuTDmysJL6ThH7JHnP1iw&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-HhgF_4erIoH87eDca198SRuAUDLiDko9_cfvIZ9hcSYYWQVu_Ysp6UylkNJo46-xpwAydC4hutNxq1jbvV_U6lsIwpvCjIVA3Z3gqppOfhcIj0IkcMY6wVnLQ&oh=00_AQWGDKBK1f3yPcQyP5jF0I0gRkzKmER5ppVFroLoLW8M4A&oe=6B0CE92C&bytestart=0&byte"
+          ],
+          "og_description": "firstbite.np on November 5, 2026: \"Visit @ajizbeauty stall tomorrow @internationalclub.np and win a free cookie with EVERY PURCHASE🍪 ✨\n\nFirst come first serve till stock lasts🫶🏻\n\n#firstbitenp #ajizbeauty #cookiesnepal #dessertsnepal #tiharstall\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/890467602_17895848967681809_6079306632815414694_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bhpQvN_iLu4Q7kNvwHrv51-&_nc_oc=AdoGAVRwKwi8F_x2rGSmgnrDvv22TmJYC1KXEo5QfuzYLJSFj4OBvkctP6dQ0l1Fg3IKljwWb0RQbNT0WtWfOo5-&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=7JJrAJuY8wepBHxDDDEjsA&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVx8RaJw8ByXSCP99VP3rWj91MuBNly2R_TsVSk8S7-jw&oe=6B10D2A7",
+          "shortcode": "DfXN2NbMAwq",
+          "url": "https://www.instagram.com/firstbite.np/reel/DfXN2NbMAwq/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/88cfabf4-3f7b-4f72-9b41-796244231486"
+            }
+          ]
+        },
+        {
+          "main_images": [
+            {
+              "h": 357,
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/829016720_17889756945681809_2827860255181036079_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OfoPGeIp4JYQ7kNvwHs6XR_&_nc_oc=AdpmBF9uzGLwj_UkIoX8ZDMHSupoMeBPGWvDWxGPO1K-wKFfh0dbERzyjBH92DWXln_Jq0GDQRqGBx27ST04Xgi6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=qdA65R9KX2bpzX31kQq9qg&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU6lpsqJTuDm3v8h55JXvQJV46xRDxoRUCZTinM4Bp-IA&oe=6B10FC54",
+              "w": 268
+            },
+            {
+              "h": 357,
+              "src": "https://scontent.cdninstagram.com/v/t51.82787-15/755808286_17877931485681809_6749286400559445458_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Cg1QQOWO58QQ7kNvwGeoUMw&_nc_oc=AdrwwcnwIU7uCb_ryHSYuhDtxEiQfCvY0IOMCE46SOCKARtKhIZo7YoqL2e52FPv9LOIeXTN9JnR4BhPalIcXwS6&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=qdA65R9KX2bpzX31kQq9qg&_nc_ss=79789&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUmRlb4or2c4s6zSTA2U56rLhc-v7P_4uQf5oJ_tEomrA&oe=6B10E5D9",
+              "w": 268
+            }
+          ],
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n Edited•3w\nPre order your Bhai tika combo before it’s gone✨❤️\nOriginal price : 2000❌\nDiscounted price : 1599⭐️\n\nDm to pre order your package ! Limited orders available 📍\n\nCandles from @kusumcandles\n\n#firstbitenp #vaitikacombo #cookiesnepal #softcookies #bhaitikagifts\nkusumcandles\n 3w\n😍😍😍\nLike\nReply\n1\nNovember 3\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr1-4.fna.fbcdn.net/o1/v/t2/f2/m367/AQMEVv3ZRUS8Oci_XMC3CvjSPbYtaheQHSluTM3ghpOAS4Ht_JSIUdnnF8uxH3XXK61sMB0h8e1iDQ0XGNnmqgkm9gbj9_ckLhf-fkJqpDRwJw.mp4?_nc_cat=101&_nc_oc=AdoloNj3J1zV5JVG4gdaLfyDQljQYRi8RbyrBb1czGmVXYIBKs2GJWn7uAE3B1CVGYor43jRexIcFFBtQHbNtZ5N&_nc_sid=9ca052&_nc_ht=instagram.fblr1-4.fna.fbcdn.net&_nc_ohc=BQL9aPhpjGQQ7kNvwGGBBrw&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNzIwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo0MDUxMDkwNjgxODY2NDM0LCJhc3NldF9hZ2VfZGF5cyI6MjQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2OSwiYml0cmF0ZSI6NzE4MDA2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=qdA65R9KX2bpzX31kQq9qg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQX4fO9Rk_SUihkm3CmiBX6xaAxy5bOO7M6Pn5YRuO8evA&oe=6B10E60B&bytestart=818&byteend=1017",
+            "https://instagram.fblr1-5.fna.fbcdn.net/o1/v/t2/f2/m367/AQPsxZqe1TOKFouM8ms5uWQs0_epWS-nrsbicc6zCeGA0p4sEYrfR3ClJTTnTKSEoYrTndSX1SzhQBVWvv_gO43TK50_ayTR4CZJgX8PGp5iVg.mp4?_nc_cat=105&_nc_oc=AdoACTRP1Fw06FVBK-5oD2URATrsiQgTxF0LW264r7Hcz_b1vm1a78TLPRCVnq-R3_a8xZykw05EF6o7E2Dqi6AC&_nc_sid=9ca052&_nc_ht=instagram.fblr1-5.fna.fbcdn.net&_nc_ohc=phZXJCyjpOcQ7kNvwGqZzdm&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNTQwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo0MDUxMDkwNjgxODY2NDM0LCJhc3NldF9hZ2VfZGF5cyI6MjQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2OSwiYml0cmF0ZSI6NDA1MTg3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=qdA65R9KX2bpzX31kQq9qg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQVycQCUbnvf9u2G4P_CXgasIfl9qLDbjheCN1xKKd-eqg&oe=6B10E0AB&bytestart=818&byteend=1017",
+            "https://instagram.fblr1-7.fna.fbcdn.net/o1/v/t2/f2/m78/AQNr4deS9gPrCAVPdKSke8NobBIXpZGDZ9Sd318d3nOj9bM45ezI-m4ozAdx6zqKEGzoKSzGorgPIEbnhPb_ZVdcjz2GeJ-sTqnIE58.mp4?_nc_cat=103&_nc_oc=Adr3F92xqqDVixw0yLkCiJXveCuEv6QfOtM7bfwwwpG3c6zDuN4MYM0jSkjbyEXaiZPUdGh-kKSimE2x4vrDIvcI&_nc_sid=9ca052&_nc_ht=instagram.fblr1-7.fna.fbcdn.net&_nc_ohc=txPKnv-x9ZUQ7kNvwGdd6-t&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo0MDUxMDkwNjgxODY2NDM0LCJhc3NldF9hZ2VfZGF5cyI6MjQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2OSwiYml0cmF0ZSI6NTQyMTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=qdA65R9KX2bpzX31kQq9qg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyPC4yKwUaveKA1uUGMIRdByUAXX9fRk0S2gAFQfTDzC6kVknxDhHiYNAkMYWjk9dDs_9J7Ae2_DFaY7uf1Ek0YeHRTlrP1-FD26MnO4iyFLO1s8LBOTrKwoMEY&oh=00_AQWsYmO1RA-tWmojVfVp5J0veptnbOf5BNLtf6J8dK2sUQ&oe=6B0D0664&bytestart=824&by",
+            "https://instagram.fblr1-7.fna.fbcdn.net/o1/v/t2/f2/m78/AQNr4deS9gPrCAVPdKSke8NobBIXpZGDZ9Sd318d3nOj9bM45ezI-m4ozAdx6zqKEGzoKSzGorgPIEbnhPb_ZVdcjz2GeJ-sTqnIE58.mp4?_nc_cat=103&_nc_oc=Adr3F92xqqDVixw0yLkCiJXveCuEv6QfOtM7bfwwwpG3c6zDuN4MYM0jSkjbyEXaiZPUdGh-kKSimE2x4vrDIvcI&_nc_sid=9ca052&_nc_ht=instagram.fblr1-7.fna.fbcdn.net&_nc_ohc=txPKnv-x9ZUQ7kNvwGdd6-t&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo0MDUxMDkwNjgxODY2NDM0LCJhc3NldF9hZ2VfZGF5cyI6MjQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2OSwiYml0cmF0ZSI6NTQyMTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=qdA65R9KX2bpzX31kQq9qg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyPC4yKwUaveKA1uUGMIRdByUAXX9fRk0S2gAFQfTDzC6kVknxDhHiYNAkMYWjk9dDs_9J7Ae2_DFaY7uf1Ek0YeHRTlrP1-FD26MnO4iyFLO1s8LBOTrKwoMEY&oh=00_AQWsYmO1RA-tWmojVfVp5J0veptnbOf5BNLtf6J8dK2sUQ&oe=6B0D0664&bytestart=0&byte",
+            "https://instagram.fblr1-3.fna.fbcdn.net/o1/v/t2/f2/m367/AQMQoVyUBw8e6dYOhxxfQGR4lH9g0ZMkPOThuPhyRiAvUcVDrz2h-rOLNDlVjSCGhXILBTmGK8eMV8I0WVCfn-yRZMsy9nVXF2v8mTJiooMeIw.mp4?_nc_cat=108&_nc_oc=AdoPKijqVHG661-BFJhIimV-mD0Kxu0-gqBfd8xJWLyNadm9XGV6VlUBKo_hBD-qA1W40cPMJeIgHy50XmFTZ25-&_nc_sid=9ca052&_nc_ht=instagram.fblr1-3.fna.fbcdn.net&_nc_ohc=ogm3K1_QCvQQ7kNvwEPQ0sq&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMzYwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo0MDUxMDkwNjgxODY2NDM0LCJhc3NldF9hZ2VfZGF5cyI6MjQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2OSwiYml0cmF0ZSI6MTQ1NDM0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=qdA65R9KX2bpzX31kQq9qg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWBsxMOhuEpKwXAfz4YDKCx6_aG5cIALG6CrzeyKLRI7A&oe=6B10E65C&bytestart=818&byteend=1017"
+          ],
+          "og_description": "firstbite.np on November 3, 2026: \"Pre order your Bhai tika combo before it’s gone✨❤️\nOriginal price : 2000❌\nDiscounted price : 1599⭐️\n\nDm to pre order your package ! Limited orders available 📍\n\nCandles from @kusumcandles \n\n#firstbitenp #vaitikacombo #cookiesnepal #softcookies #bhaitikagifts\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.71878-15/886587022_2915761398782582_5076014417756605744_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=I0gZCRybwAQQ7kNvwHK87QZ&_nc_oc=AdrRkdFqiIh5B8CWA6mp01jO8nYstMtILqHHVNtfNtNDZrg6fDjnkH9OpvwlSml7O7UU1T_Nq6ZW_a8PWqT8TCax&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=-8-QDZ3Tvga4ZRESKoCpYg&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVIlgy1S_2e9Z33F2cMQH_JIsGziXFhF6w53umZGpCh9Q&oe=6B10FA84",
+          "shortcode": "DfTiESAM8km",
+          "url": "https://www.instagram.com/firstbite.np/reel/DfTiESAM8km/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/0c00db1d-07ca-41e0-a490-944ac3d9741d"
+            }
+          ]
+        }
+      ]
+    },
+    "saved_to": "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\outputs\\step_47.json",
+    "screenshots": [
+      "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\screenshots\\step_47_shot_1.png",
+      "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\screenshots\\step_47_shot_2.png",
+      "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\screenshots\\step_47_shot_3.png"
+    ],
+    "has_screenshot": true,
+    "has_hud": true
+  },
+  "step_49.json": {
+    "ok": true,
+    "action": "script",
+    "intent": "Batch B2: Visit next 5 public Reel URLs (DfSKGT9MlwO to Dd1C-3YsaAq), extract og:description, og:image, caption text, video/network media URLs, and take screenshots",
+    "value": {
+      "reels": [
+        {
+          "main_text": "firstbite.np\n•\nFollow\nJADE•Angel Of My Dreams\nfirstbite.np\n 3w\nNovember’s specials out now ✨\nDM to Order💗\n\n#firstbite #firstbitenp #cookiesnepal #nepalfood #cookies\nanjalraiii\n 3w\nall 4 flavors looks so good😋\nLike\nReply\n2\nNovember 3\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr1-3.fna.fbcdn.net/o1/v/t2/f2/m367/AQNs-v-6_H84A8Av9HN2G4fjfzG2QNr9vCm5icbMXiiFuArpQn4XXawUTFNpobWyp7UZaLuCSMFDyBLy8_jKffagqacZNCbbtvBYl5-wRY7Lwg.mp4?_nc_cat=109&_nc_oc=AdpjNHcLM-0WNhfNotb_eWEANM8lSqrbwxeRU3An0CLEmf8H-uxIWoiDsQ1XyMl7vh2dctKWEZhhuTxmhdXTGwAL&_nc_sid=9ca052&_nc_ht=instagram.fblr1-3.fna.fbcdn.net&_nc_ohc=P9JR_B9MbsUQ7kNvwE1SJyF&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMzYwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNDI2NTU1NzA2MzU2OTMzLCJhc3NldF9hZ2VfZGF5cyI6MjUsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMywiYml0cmF0ZSI6NDYyODYyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=CT_dT5OLsct97vOJw2GdlA&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7c-0LoaL9JpF_DPHhWaJKlG6-s2yBXtQAppEYWzrY35lovAhex0n7pMBAESgG0c0i6KJERZhLc-3DjqqM_m0-2lpwxN3Iyhpq6oP2J-vUw7-VoNk9rM6DWaW80&oh=00_AQWauITQEVdaTaI0b2o7uaH9-OCMC2E1ZHrUYuvY8VE6Dg&oe=6B10D3CB",
+            "https://instagram.fblr24-1.fna.fbcdn.net/o1/v/t2/f2/m78/AQNgT56-5aaEIhIPooXG6FHw0VFNuseVxmMc3DPY9iNSFdVa7cBLVeGdgurG-pZD6pytGULKREuus2GrOijcJGI9m_FZnRUjxquKr5g.mp4?_nc_cat=103&_nc_oc=AdqespXNT3fBL96oAlL6iTcRIirF_vSav29oOMrxl2aPD_Vw66G_YQuQ0vFl_ciF1cctfcRiWG7n5n-AEfzP2uVq&_nc_sid=9ca052&_nc_ht=instagram.fblr24-1.fna.fbcdn.net&_nc_ohc=66q_jNd5jqAQ7kNvwGADRsf&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNDI2NTU1NzA2MzU2OTMzLCJhc3NldF9hZ2VfZGF5cyI6MjUsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMywiYml0cmF0ZSI6NjY3NDIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CT_dT5OLsct97vOJw2GdlA&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1NjCmtRGTpa_90EE2A2fosf2-Fe1ZEIK9PE3gGDJ0ZBgYw-1qNYZwMDpieeIsKmj_uX0LuWVlUjFIyre0qsBHtVcgUHsfEsI7332KL_8z9dJS0PMEmQS3lSJqo&oh=00_AQWnLp8XonVJ9Djb7eRhIA6ET8em5RcLzUGjTe8_chmugQ&oe=6B0D0D44",
+            "https://instagram.fblr1-3.fna.fbcdn.net/o1/v/t2/f2/m367/AQOTsuUhuCRxewORq2qdAAx5ntZlUvoBwxGNe61HeDRigEiDVRt9AK-uE_oOUrt4NeVaeF8b_3pbrbqvPG_hY2gdmE_SnMAdoOyqN6LDNX_1Gg.mp4?_nc_cat=107&_nc_oc=AdpTUUz0aDKjvfVIVwnd3Wlb7Cns8ihhq9EgROK9zof0mBbrPlbWc48Ub2hcuoXt868wBqU0n9xFIoQoxYC_qtL9&_nc_sid=9ca052&_nc_ht=instagram.fblr1-3.fna.fbcdn.net&_nc_ohc=8HB94NVnh60Q7kNvwFXkBq7&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNTQwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNDI2NTU1NzA2MzU2OTMzLCJhc3NldF9hZ2VfZGF5cyI6MjUsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMywiYml0cmF0ZSI6MTQ2NzQ4MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=CT_dT5OLsct97vOJw2GdlA&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6p0jcBzLq1ODbJYqkYn8nd8ZIVGJUcGRp48vTbAXpmzUF_H0RDKUbdCqNslLidI41q_ajRJZcHxjR0GFbT6B3zd9zI5uBQU7yOYOfUg25YgkE7oNqBvcbcHxds&oh=00_AQUx9CpJtZrvmd1h5re8HqsfzM69dLvaEawwGnDrv98c4Q&oe=6B10EF99"
+          ],
+          "og_description": "firstbite.np on November 3, 2026: \"November’s specials out now ✨\nDM to Order💗\n\n#firstbite #firstbitenp #cookiesnepal #nepalfood #cookies\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/886684679_17895543843681809_2735101850230019617_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4jgoNJM6_Y0Q7kNvwFCdSrW&_nc_oc=Ador1hL7ivhZ--uplviFhM9tVumsOEs8n85aMI586jxBxJcqSrXggDxSKczSivLl-19PrUkD0OCAoe3gqNG0Aq8g&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=nqNeI1D3maqGZX_Z8P5H2w&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQX00eEZAs2REaxndM73h0levtqzW-xJX5SQCSjzgZaWXQ&oe=6B10E27B",
+          "shortcode": "DfSKGT9MlwO",
+          "url": "https://www.instagram.com/firstbite.np/reel/DfSKGT9MlwO/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/53a907f5-047b-4f3d-969f-21f8dafbd9fa"
+            }
+          ]
+        },
+        {
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n 4w\nYour favorite scoopables has a half n half version now💗\nHalf double chocolate with ganache filling 🍫\nHalf brown butter with nutella 🍪\n\nDM to place an order📍\n\n#firstbitenp #cookiesnepal #scoopablenepal #dessertnepal #softcookies\nNo comments yet.\nStart the conversation.\nOctober 26\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr1-9.fna.fbcdn.net/o1/v/t2/f2/m367/AQMbxnMg3Iew2HcWnBDuq6NYDym-5kV_QRFUOsJOHnudrO7JPvJ8bx7oaLbajyx1hHRSV7tS4yfp_-Kv6j0mplwruIlsXTymDwQPIUeI5TXN5w.mp4?_nc_cat=102&_nc_oc=Adq8V6E9NT6oNvyWxztQZnT9pSjHgvKVFsjRBKP4zki6faiwJVRYqrmqzhwPBSNMo_j8byLhXhW5S__sQMOmi2mv&_nc_sid=9ca052&_nc_ht=instagram.fblr1-9.fna.fbcdn.net&_nc_ohc=dPSU1pnlWZMQ7kNvwHegTPq&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNTQwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNDAyMjA4MzY4Nzg3NzgyLCJhc3NldF9hZ2VfZGF5cyI6MzMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNywiYml0cmF0ZSI6NTQ1NzE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=0PE-ndaR2Q_d3xR4aYH4rQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U02zZ539vvueEU9NmfUX4JmnBkcIovRok0OkhPGas6i8rTT8znoT1ThXJfbVre_ktIbEdIXAL2oPAhOuELJ9T3yVrHWP00uh7-Vs2Ya8dj-nf8SHrQHLeYqDCvA&oh=00_AQU8x1Hy2ATeBDxz-oUIT6McJ2754vB_2Qdc922msZqKjw&oe=6B10F44A",
+            "https://instagram.fblr1-5.fna.fbcdn.net/o1/v/t2/f2/m78/AQOgNUnxzNBAFSmKhKhK8VGrEohkYgf75QH_Fj0kmpHptUmkk-gS0jDp5psrmhIMEeXx1MfmBkD-DJnOWMsvjGZppIj2HqT8q_zWGiY.mp4?_nc_cat=111&_nc_oc=Adr2jF7cFOUl1JeFokUg61fv6hyh7cJE4tWFtSf0Lfw58mQaySCROryD62_babZehJYbG7h4eF3rsxqiAdXFI9gg&_nc_sid=9ca052&_nc_ht=instagram.fblr1-5.fna.fbcdn.net&_nc_ohc=lLMZed6VXh4Q7kNvwEqyt_U&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNDAyMjA4MzY4Nzg3NzgyLCJhc3NldF9hZ2VfZGF5cyI6MzMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNywiYml0cmF0ZSI6NDE4NDIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=0PE-ndaR2Q_d3xR4aYH4rQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6MO5ZOdqUCxG_3QAwNA1MaFegF2plx6hXGB6mAGVjBm2xxTixSrqD6GjGBA6-IrJEK_CSZmgiaQ8RzUHUArZG_fKHlagpa8k9EBzJxP0Pc_xLnvauUg62Ht-Qw&oh=00_AQXcxrYxLun6ClDX7Nm7dwT-Lrf1s2IEK0CI0MrkhE9Utg&oe=6B0CDE58",
+            "https://instagram.fblr1-4.fna.fbcdn.net/o1/v/t2/f2/m367/AQMBEgAE7iU5i_kFjc4y7lPgg5eiFuRtedEQb1HO5h8lcCDVtVIK_sKGQ89i8joBmQD77ZJOzJE_1rf1li0pqM_51xPsZptCnC3KQRJeFOVIbg.mp4?_nc_cat=104&_nc_oc=AdrJG4TKZ_AGT97JDGLcOGFTZYDtYgz3miGUUwx-HoBP06M8aM-_ZLyMCnHFAHZzgecEW6CTAogRa6gvbT6-Xt9o&_nc_sid=9ca052&_nc_ht=instagram.fblr1-4.fna.fbcdn.net&_nc_ohc=XBQ_QG8tQbIQ7kNvwHQC_hM&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMzYwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNDAyMjA4MzY4Nzg3NzgyLCJhc3NldF9hZ2VfZGF5cyI6MzMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNywiYml0cmF0ZSI6MjA1ODg3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=0PE-ndaR2Q_d3xR4aYH4rQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uyx7wVRTCIJzJBlI6nTAbYr-AceMtQgbWjesi-aaB3pI-PEOQApGSt7GDNsBM2iuWqmkm459KV2tbsaPvaeFNzI93BGrY87TOnFrNZIHGQG3pWt2Yn5M4ZzBdiw&oh=00_AQXzSOcBwwm7Ylc7-LhvLwAAcw7Kzwc9n6JwoSKJVH2_1g&oe=6B10DCB4"
+          ],
+          "og_description": "firstbite.np on October 26, 2026: \"Your favorite scoopables has a half n half version now💗\nHalf double chocolate with ganache filling 🍫\nHalf brown butter with nutella 🍪\n\nDM to place an order📍\n\n#firstbitenp #cookiesnepal #scoopablenepal #dessertnepal #softcookies\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/862543584_17894021724681809_1404046686474110374_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=tAxGGtvuxMwQ7kNvwHTVdTI&_nc_oc=AdodOqKSCAcLUJEp2EZ0qGXv3XgHp_O_0iWYUvT75V0JaEX25OQSU2ZGKJaVL3r9qoz_e374L8ox29XfOUsOcgYw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=k5YVX9_tZ38ZwGOJI_Rrhw&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXs0oxBsG4OU-vVtMtpPyaQSgf4d-oxq9uHO-o1cWqgrA&oe=6B10F0B2",
+          "shortcode": "De9py0DMnvH",
+          "url": "https://www.instagram.com/firstbite.np/reel/De9py0DMnvH/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/b6f719ab-029e-43f2-a5d0-ae2b809b6bd2"
+            }
+          ]
+        },
+        {
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n Edited•6w\n10% off on our entire menu for this week💗(only taking pick up orders above 1000)\n\nDm to place an order📍\n\n#firstbitenp #cookiesnepal #nepalfood #cookies #dessertsnepal\n____nyx0\n 6w\ni’d say u guys should make healthy cookies too cuz ppl nowadays care sm about their cal intake, weight and health yk ppl still crave cookies but want smth guilt free, so if u add the cals, high protein and sugar-free options, i feel like they’d sell like crazy frfr💕🤗\n3 likes\nReply\nuta_ja_1\n 6w\nIs it eggless\n1 like\nReply\nmitho_cupcake\n 6w\nBhoj parcel opt",
+          "net_media": [
+            "https://instagram.fblr1-7.fna.fbcdn.net/o1/v/t2/f2/m367/AQOpY7zLUWRHarljRyuf98s_if6lQ7FxGQlIQh6wmMMytWfgMlZHD3wsinK8hfRN9O8rs6GrYCgM8h0H2eVM2bafaoZYtsDzj8qWF_M.mp4?_nc_cat=104&_nc_oc=AdpAYXzAOFAHQjsZ2hr3wT0WwjjIXXxg96mkBx7dn40J5L5cFahZ9ofOoPV76kuywE1MnGgUBvfbMigq6mvyw5Nv&_nc_sid=9ca052&_nc_ht=instagram.fblr1-7.fna.fbcdn.net&_nc_ohc=0Ie2RU_A8SoQ7kNvwHZjjqd&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJldmV2cDktcjFnZW4ydnA5X3EyMCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxODMwNjQ4OTg0NjE3MTQ1LCJhc3NldF9hZ2VfZGF5cyI6NDcsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MSwiYml0cmF0ZSI6MjA1NjM5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=oW_MRii2GT6_QwFCJvLhyQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWYBnM7_HwPLxzRBnBoH-y5DJFEOvDbHcLuGXWrQqazJQ&oe=6B10D37D",
+            "https://instagram.fblr24-2.fna.fbcdn.net/o1/v/t2/f2/m367/AQMz3zkjwtgv_YbZwvCGLbpuBPm2jEYkWT1KdTk0UJPHkOaoZ5WnGNKFw7R6rW6d-xdkcdOqna873zxjwtplJtTfVYLFjdvoZc79DQI.mp4?_nc_cat=109&_nc_oc=AdqAQWSQJGWmKRl1KLTqzA8fg5VqmG3QcWGlrIcLTGJRIfoR_aYdJrRKm2Qpzih-zdalAjAKJLJbUej7XMVOKRV9&_nc_sid=9ca052&_nc_ht=instagram.fblr24-2.fna.fbcdn.net&_nc_ohc=PgklZ9pMo70Q7kNvwEhoQjI&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJldmV2cDktcjFnZW4ydnA5X3EzMCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxODMwNjQ4OTg0NjE3MTQ1LCJhc3NldF9hZ2VfZGF5cyI6NDcsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MSwiYml0cmF0ZSI6MjI3OTI4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=oW_MRii2GT6_QwFCJvLhyQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWz6d581Ku1loy5VySt5_4WLwcxEoMsZhMY676lVMFpkw&oe=6B10DB0E",
+            "https://instagram.fblr1-7.fna.fbcdn.net/o1/v/t2/f2/m367/AQNR1ZtJmylXDTU7O26EAGc-Z8L3DCgixYF_X0eH-KaLXiQD_J-akOTvj6G3WnkuJkbfMLDKyM9K2zwnRBRH8wXzGKB7UnBnzWKcsLY.mp4?_nc_cat=106&_nc_oc=AdrY3H_LCW_qJORQ8BQW2UTqX7nPPH-yQ4idD6r3fRZzyTZVRMS8bj6pmoqWSgZJBZyruT9PrzXQu280mBDo7Vu-&_nc_sid=9ca052&_nc_ht=instagram.fblr1-7.fna.fbcdn.net&_nc_ohc=nqnKRHgt2xQQ7kNvwExBPy9&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJldmV2cDktcjFnZW4ydnA5X3E0MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxODMwNjQ4OTg0NjE3MTQ1LCJhc3NldF9hZ2VfZGF5cyI6NDcsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MSwiYml0cmF0ZSI6MzA0MzI0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=oW_MRii2GT6_QwFCJvLhyQ&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxylMt9DeZUfzUuUhiwSLg6UbZt_Sxjxw06n9bPec0slxVSp0qdsD5-FNxM3j89z-YTm3Wm1hi-_JgnINaZvJ63TKEH2XupFGAlvPCEHvbgkO304Cxpv0wr1jW8&oh=00_AQUI_OrxU2JG4-dxkwVqXHMC5rljZbSBzUrS75JzLC0yyA&oe=6B10DA03"
+          ],
+          "og_description": "firstbite.np on October 12, 2026: \"10% off on our entire menu for this week💗(only taking pick up orders above 1000)\n\nDm to place an order📍\n\n#firstbitenp #cookiesnepal #nepalfood #cookies #dessertsnepal\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/866551134_17894023389681809_8949712983338266395_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GkgOar6RjE0Q7kNvwHg9tJj&_nc_oc=AdqdGJlsgmN8xjPd3V6t4gTlDDpj69myVi2LtPhRYYPgcKrYQKFcJpbLvy57J5XvKuJU24Gk2fDGtJrOV2VV4zO3&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=tUBJ1PvqBBOFrYHOfUsF1A&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWTdejCeYlb0cCtgxRCQTGFsqbTbJA6ZybeUiI2SWAtAQ&oe=6B10FA24",
+          "shortcode": "DeZLsfps6xF",
+          "url": "https://www.instagram.com/firstbite.np/reel/DeZLsfps6xF/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/ca4c0edf-058f-40e7-8d6b-d322de969a00"
+            }
+          ]
+        },
+        {
+          "main_text": "firstbite.np\n•\nFollow\nRockwell•Somebody's Watching Me\nfirstbite.np\n 8w\nIntroducing our October specials👻✨\nCan you guess the flavors??\n\n#firstbitenp #cookiesnepal #nepalfood #cookies #dessertsnepal\nNo comments yet.\nStart the conversation.\nSeptember 30\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr1-6.fna.fbcdn.net/o1/v/t2/f2/m367/AQNCjn3KB_3v8-ufIVBakzvWDHjnP_8ezFsijADQej7p9zETynVR9XUKkqjK9cSmxEw6v4-4eJ1g8HegOJhOB8wqAQw40p75LLaAOHyIaq8X4g.mp4?_nc_cat=105&_nc_oc=Adooz7xAlsq66eXMZj0AflNPr93RkvwzMFwJkmObgiLCqCNwGN4L45UkV6V7z7EkPTKykjHu0Zs8MhVURUQZyOZp&_nc_sid=9ca052&_nc_ht=instagram.fblr1-6.fna.fbcdn.net&_nc_ohc=zLxZmsVf1KEQ7kNvwGb_0FK&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMzYwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyMzkxNDEzODAxMzkyOTAzLCJhc3NldF9hZ2VfZGF5cyI6NTksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwiYml0cmF0ZSI6NDM0NTkzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=06sZHANejs58GJIdDFRwWg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uw5agViPEWWJtBxoEIlVYddO1JljJRX9Vxh5q8_9tSNDj_yBnu-_LhIiAjEVHEYyL7QfVMILCGS2RGoUgzkX1nDdTSaL4Ncfr9eYEWwlNvSTRA1Xw_35vpdqJZA&oh=00_AQUCa-w0blBTb-SIuC4iA2-CyokEogllkVqMF16Mvcu89g&oe=6B11000B",
+            "https://instagram.fblr24-4.fna.fbcdn.net/o1/v/t2/f2/m367/AQMN7XYUSQzfoZWHaRgdlz_ANOy_8bNQCsbO99CP1xyxZQ8sjB1IltEk2Nmd4qGPCYEH23YNi5GJ3_kMvv1CER_yElklVmGznAkzptzndxYEMg.mp4?_nc_cat=102&_nc_oc=AdqcI1z0PUbf9GrRHBXhe9YkYC270eWcRoVE8FmucbNiNlYy_1Jd9UGha0YG6jgtcUL3l3B45JMkk-zl93l-puqC&_nc_sid=9ca052&_nc_ht=instagram.fblr24-4.fna.fbcdn.net&_nc_ohc=vRtgkbhnT9EQ7kNvwH0Bu9b&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNzIwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyMzkxNDEzODAxMzkyOTAzLCJhc3NldF9hZ2VfZGF5cyI6NTksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwiYml0cmF0ZSI6MjEzMTMzMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=06sZHANejs58GJIdDFRwWg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQU0byRg0gQinU_rulJ6jzMAOaIo-ZmZG3p9cZW1CDj3JQ&oe=6B10D002",
+            "https://instagram.fblr1-7.fna.fbcdn.net/o1/v/t2/f2/m78/AQMOi8nH5e2qOm2PeUlsLpjgyMBfLe3jk2NgDjaD90UhflFe5WiYGc-UpSiZMfAMA8TMT9FgCxM2s1UMpJqoc7BDCnRC8CEox1cUBdw.mp4?_nc_cat=110&_nc_oc=Adpx9Ubw7DcLiWC2aXkE9ciGd57L5qIb1pRFZFzhkkRAos9lppkfuYk-L5fkG24PYxNMfLGWL7DR47o0i87E6Va5&_nc_sid=9ca052&_nc_ht=instagram.fblr1-7.fna.fbcdn.net&_nc_ohc=SsHNrDrWkQUQ7kNvwGfSDpj&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyMzkxNDEzODAxMzkyOTAzLCJhc3NldF9hZ2VfZGF5cyI6NTksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwiYml0cmF0ZSI6NjMxMDMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=06sZHANejs58GJIdDFRwWg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-X2TdKHJgnFVAhUbWhSmYb55_Jz0KSo-85_Ro2IPJcsvpFYeK70P5msj7w28hG6XEeMVuosu8hpv4aXBQjR6WN9M41TZpIm3Vx6ZeXPtSnbuCJ2UD9qZqtyvC4&oh=00_AQWQ9cE66hVEXy-HcgHWEY1-YgQMGj_psHa8BkwA88Ysww&oe=6B0CE5F7"
+          ],
+          "og_description": "firstbite.np on September 30, 2026: \"Introducing our October specials👻✨\nCan you guess the flavors?? \n\n#firstbitenp #cookiesnepal #nepalfood #cookies #dessertsnepal\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/830594388_17889457662681809_3557225951933711800_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MfeHVzh6jXMQ7kNvwES_EHc&_nc_oc=AdqCSYEYMBTSM9tYLlB-uot_fH-uEqVoahunylPrER_Wn0mTgguf0tqYKVWMAFv2V4EaWgp9X1K8vA6zsOf91-kL&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GrVfnCq1ZnTtUiMku92nAQ&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQX4Mh2UTfUqWuoVBR3P7hUy1nZUbTrcN0uDheDuI0blIg&oe=6B10EC95",
+          "shortcode": "Dd6NfQBpkOn",
+          "url": "https://www.instagram.com/firstbite.np/reel/Dd6NfQBpkOn/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/ae37b25e-ad37-4aa5-adbd-218883558748"
+            }
+          ]
+        },
+        {
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n 8w\nOnly 2 more days until it’s october!!👻\n\nDM to get your september specials asap 💗\n\n#firstbitenp #cookiesnepal #cookies #nepalfood #nepalfood\nNo comments yet.\nStart the conversation.\nSeptember 28\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr24-3.fna.fbcdn.net/o1/v/t2/f2/m367/AQMrmYsxUzioef2uHyrN3ykmrOUJvwXq1eLrZBOSc5780oPyy26mYsfMWr4yfyuLsxqu-EpS1jqG9RkZAyj8yMgxpQGO-f1tTqejPMmIn9gztQ.mp4?_nc_cat=111&_nc_oc=Adp4mtqxhVXTL6qDmz3zRJ-Ze9XQQ0sbdIe3exn7fdvUjQzA8BXxfqntlQWCT8MIhDAtRMGIbknpqOl7CSMsJh-A&_nc_sid=9ca052&_nc_ht=instagram.fblr24-3.fna.fbcdn.net&_nc_ohc=YQccBKTIt9QQ7kNvwEWOe63&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNTQwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMzk1MDQ5MjgyMjM1ODY1LCJhc3NldF9hZ2VfZGF5cyI6NjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyOCwiYml0cmF0ZSI6OTE0NzMxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=-kbELzbQmkk-CjGdFzeC0g&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8CyQKs1PwsFVRECZDy1Rac23LGfpKcBAvKajQNuZNF3fLP0lZZO70FZQi6jiKHijZWpzVfKb2w_6UqPJNZ0ycwEDuTF152-QNmk-dnDUsgrVw3jHmkQBq0MF0g&oh=00_AQXgqvgIW6mnP7gjCto87llWThoTpmlCd9yaWYJXikZpzQ&oe=6B10CC21&bytestar",
+            "https://instagram.fblr1-4.fna.fbcdn.net/o1/v/t2/f2/m78/AQOrrXI7uo59p_D1bXasQUfGLfSLtBoBcjVSpwav-eLafiqUVBExTkdoA9-g4VavoMXREXs0X4UcNxpblO16IuCAHR7c0iSzoRrS4to.mp4?_nc_cat=106&_nc_oc=AdrHtZLEMdLvJndfO355kLV-ok317fWsMdzw0gFK9IcrJlSznWPVXf7ktJpZWOa2LUJ41lxHDRauB279wZDE01g5&_nc_sid=9ca052&_nc_ht=instagram.fblr1-4.fna.fbcdn.net&_nc_ohc=oqNnfDF8-3cQ7kNvwHpCj8t&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMzk1MDQ5MjgyMjM1ODY1LCJhc3NldF9hZ2VfZGF5cyI6NjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyOCwiYml0cmF0ZSI6NjQyMTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=-kbELzbQmkk-CjGdFzeC0g&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQXWQm06NBCLXo0Dl0giCXUld0g7-QYlyYbAIaIc8_xC5g&oe=6B0CD90F",
+            "https://instagram.fblr24-4.fna.fbcdn.net/o1/v/t2/f2/m367/AQOGPJlAgl3U0oy5E7T6ntsFM4HKMRzKOmr61eX8G3x1pEsrsO92vDTr6dH4dYa2D0ZhN6ze1HAb3X6CqsFxdVBLAnZugStn6vSYiERWtly9PA.mp4?_nc_cat=104&_nc_oc=Adrcax_p1RfUTm-JBMLZvvpX6_EBTLaWVoSFXxDfHcgRJnI4QbroF6AIBLFr7Qs498XztaoYozXeX4Wtvj6LezSt&_nc_sid=9ca052&_nc_ht=instagram.fblr24-4.fna.fbcdn.net&_nc_ohc=hd0VYo6EpsQQ7kNvwH7xM2w&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTM5NTA0OTI4MjIzNTg2NSwiYXNzZXRfYWdlX2RheXMiOjYxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjgsImJpdHJhdGUiOjIxNzY4MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=-kbELzbQmkk-CjGdFzeC0g&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxnRC-7DjvNiWEIxTelulA_onRGNt-QxqxVQ397OZsuWfRuXnJeJkyz2iw8qeiiibT374ccQ2bMqO8SHbfq49SfDiXX72zqBmySUochBiDXAkZ5pcVW1K5wV9YE&oh=00_AQXLjF1DYS9YGMZYcxoOdffQ_jkFcASAS5_GySD1RK7wfw&oe=6B10E4EC&by"
+          ],
+          "og_description": "firstbite.np on September 28, 2026: \"Only 2 more days until it’s october!!👻\n\nDM to get your september specials asap 💗\n\n#firstbitenp #cookiesnepal #cookies #nepalfood #nepalfood\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/825320561_17889142143681809_3285478566976632012_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=eBiGkZM6VVoQ7kNvwG_KvDB&_nc_oc=AdpfuErbH0EXxCFreYyUpeJjrKGydytFz7gtwxtjZKnaSqn8Uw1xo93RYc1y6R6VJApphbcYagO3XC0iDZpRF9_M&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=21LNoqbWLzXBchP-oIQseQ&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXqkY3yHDkpxPWToErQ1A6dcfBOQxzqFUmQNratJ3vxiQ&oe=6B10E32F",
+          "shortcode": "Dd1C-3YsaAq",
+          "url": "https://www.instagram.com/firstbite.np/reel/Dd1C-3YsaAq/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/feb5e0a2-4954-4ea5-a492-63045206cdf2"
+            }
+          ]
+        }
+      ]
+    },
+    "saved_to": "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\outputs\\step_49.json",
+    "screenshots": [
+      "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\screenshots\\step_49_shot_1.png",
+      "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\screenshots\\step_49_shot_2.png"
+    ],
+    "has_screenshot": true,
+    "has_hud": true
+  },
+  "step_51.json": {
+    "ok": true,
+    "action": "script",
+    "intent": "Batch B3: Visit final 5 public Reel URLs (DdvIPxeJs2C to Dc-7Gn9MNyl), extract og:description, og:image, caption text, video/network media URLs, and take screenshots",
+    "value": {
+      "reels": [
+        {
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n 9w\nWe almost decided to not add matcha in our menu but it has been our 3rd bestseller so it all worked out✨\nIf you’re unsure if you’d like the taste of matcha cookies,trust me it doesn’t taste grassy at all,it’s sooo gooddd😽\n\nDM to Order📍\n\n#firstbitenp #matchacookie #cookies #cookiesnepal #nepalfood\ndikshyaagrawal831\n 9w\n😍😍😍\nLike\nReply\n1\nSeptember 25\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr1-5.fna.fbcdn.net/o1/v/t2/f2/m367/AQPrbGrMYNoWNHk7dHVZx7QykYdrYDI87cBTZ3M5wd8rT3sG8rALjr8wdxgCrpKxaJ1yY4dRLbebXqFL74zxuQXuky0rSQ8vhxSsHWt9eLlx2w.mp4?_nc_cat=101&_nc_oc=Adq-4_ZhXMTQAMfNGfAdqQgMiPxXObsQSMOadBxUySjaetMiNooZjfmSIxCHbe8srHYlq_3SbRcuGN-fiOfnQmbQ&_nc_sid=9ca052&_nc_ht=instagram.fblr1-5.fna.fbcdn.net&_nc_ohc=CAVi2_Ifx_0Q7kNvwGZYyLa&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNTQwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyMjg2NjA2ODAxNzQzMzIwLCJhc3NldF9hZ2VfZGF5cyI6NjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyOSwiYml0cmF0ZSI6NTk1ODcwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=7KAWNLbrZiNhf6cq9nQGgg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQWCNEmhcAGOEXW4k1UjWF3FKCvo11cdvx2eZ_6zRiKlEA&oe=6B10F9BF",
+            "https://instagram.fblr1-5.fna.fbcdn.net/o1/v/t2/f2/m367/AQOdh2UZFlE1NRWnPE8mvwGR5nXOhiKYYfJiHvcT3VCGFHUqZmwao8fNMQeYes1RKSxHyxI6VKhLZf57HEQiMAoUbFAqxMReDpig4fDr4-Z06w.mp4?_nc_cat=100&_nc_oc=Adpc6zIRVJALNHxHV6h9VLQ216q0fic6KE6s2XhMzyBIajYPQyPGsRK2tcNxAr3gv1a7z2iy4ygULVsONk5wYCWt&_nc_sid=9ca052&_nc_ht=instagram.fblr1-5.fna.fbcdn.net&_nc_ohc=8yV19meXC54Q7kNvwG9Wwco&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNzIwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyMjg2NjA2ODAxNzQzMzIwLCJhc3NldF9hZ2VfZGF5cyI6NjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyOSwiYml0cmF0ZSI6MTI3NzQ3MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=7KAWNLbrZiNhf6cq9nQGgg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3kznBV-V1GO2xathQxgchwuT4UQ4SA9TYVMtVKP2oG_7DVw-Tw7OHi8V5ddMlYQNCBmvfHKnHxPWgzYLJJUc-ajxHc-escxmMdTO52_-xQCq8dApI2cbW1OvUU&oh=00_AQXyWaWedjCTIj6V8FUlJ6OMgL-GXP0Trzo_FyqVgFLLew&oe=6B10EC08",
+            "https://instagram.fblr24-4.fna.fbcdn.net/o1/v/t2/f2/m367/AQMwoV5mjXLf7Ccvh0x1g9hiSnjCtRgC_tmQGNjhOdFDcJwHwzKFuwuPHljBmgQQVck6NQUXhTjkuk6y50KlcBP04KG3gbLKK45YG2o.mp4?_nc_cat=100&_nc_oc=Adopyt5VCnRGRi-8M1wCpCN5DtlYg_dIcVUX7g_xcX92hCLGBSJuQTQlTRfOZ_WXznC27NQJwHO_FwI-B8FzFwo2&_nc_sid=9ca052&_nc_ht=instagram.fblr24-4.fna.fbcdn.net&_nc_ohc=UpoMhRxroRYQ7kNvwFDZruG&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjItaGZyXzEwODBwIiwidmlkZW9faWQiOm51bGwsIm9pbF91cmxnZW5fYXBwX2lkIjo5MzY2MTk3NDMzOTI0NTksImNsaWVudF9uYW1lIjoiaWciLCJ4cHZfYXNzZXRfaWQiOjIyODY2MDY4MDE3NDMzMjAsImFzc2V0X2FnZV9kYXlzIjo2MywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI5LCJiaXRyYXRlIjozNDc4MDYxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=7KAWNLbrZiNhf6cq9nQGgg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQVFALvdeiIJUkv6Ky5NGfdLIPyu62poFVTgkzytybJarw&oe=6B10DE81"
+          ],
+          "og_description": "firstbite.np on September 25, 2026: \"We almost decided to not add matcha in our menu but it has been our 3rd bestseller so it all worked out✨\nIf you’re unsure if you’d like the taste of matcha cookies,trust me it doesn’t taste grassy at all,it’s sooo gooddd😽\n\nDM to Order📍\n\n#firstbitenp #matchacookie #cookies #cookiesnepal #nepalfood\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/825322575_17888761254681809_755753906030541300_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=LvWoeXBr6LsQ7kNvwHcsOcF&_nc_oc=AdrUMuYg2lOXAQhKMIOJXhdffy1JZXt1P0fCpWi_9jqP5_rQGiejm1J7i_SVD2wAW59SkS5-LcF_x-VTjFxWbDdY&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=dvjvZOVRX4Qy8aw-nlSrYA&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWe4m5ORX4DnbW5_CoVeFqO73dI8CHX3liSfuHDP8idjg&oe=6B10D68C",
+          "shortcode": "DdvIPxeJs2C",
+          "url": "https://www.instagram.com/firstbite.np/reel/DdvIPxeJs2C/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/fd9053a2-d8b9-4506-9258-dafd71b4056d"
+            }
+          ]
+        },
+        {
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n 10w\nFinally buying our dream oven🥳\nDM to place an order 📍\n\nFor same day delivery please confirm the order before 2pm 🕑🫶🏻\n\n#firstbitenp #cookiesnepal #softcookies #dessertsnepal #scoopablecookies\nparamitarana\n 8w\nYaaaay 😍❤️\nCongratulations 🎉\n1 like\nReply\nanish__banjara_\n 10w\n👏\n1 like\nReply\njamu_bakes\n 10w\ncongratulations ❤️\n1 like\nReply\nmahimajoshi\n 10w\n❤️❤️\n1 like\nReply\nmamata_shrsthaaa\n 10w\n❤️\n1 like\nReply\ndikshyaagrawal831\n 10w\nYayyyy😍😍🙌\n1 like\nReply\nkri.stha_\n 10w\n❤️👏\n1 like\nReply\n7\nSeptember 17\nLog in to like or comment.\nMore p",
+          "net_media": [
+            "https://instagram.fblr1-3.fna.fbcdn.net/o1/v/t2/f2/m367/AQOr5HQ11gqCMWQlgDjt9r5QJ9KQFs0kLn5Ga9OM68FITUU-mR9n-1jnxVSkl6TtbnlZUmBNXBFVAaSp-NwCSMzKJ1NxAFUKXeS2H649edQAkw.mp4?_nc_cat=105&_nc_oc=AdqWxAJpR75QahJH100dhehXyuA_imCnRIsccox8XLDyUlHQEnhu1dqUlwqyKj3zV7_C7_FEa8gTtMxytUUKC2Pz&_nc_sid=9ca052&_nc_ht=instagram.fblr1-3.fna.fbcdn.net&_nc_ohc=xPaUwIz9fAMQ7kNvwFAqYOO&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMzYwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjozMTI5NzI0ODQwNjkxOTI1LCJhc3NldF9hZ2VfZGF5cyI6NzIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNywiYml0cmF0ZSI6MzQ3Njc3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=V-2JcTQddXWkNFGaTxhhtg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQW4BNZfP6456CemKSHLrMsFraApp31Q7CuuPz96pTKrkg&oe=6B10E05B",
+            "https://instagram.fblr1-9.fna.fbcdn.net/o1/v/t2/f2/m367/AQOUwKhUMN9UjK1beAZkjql3KKZBQnLgGV3nhl4kc8NoNVj0JLO6K7DmZHNHBEdcZPyJEYeoRchKdvOij-AxgOSvP_kMfybCfz-EwZ8ERR3hWg.mp4?_nc_cat=104&_nc_oc=Adr7m6ePyaW4vR4UwVJr0hUQQv2mjnUmq3hxZe8v2hdGClHWM5bNdvJzGuaVzYC_d30yW8xUBpTZ9R3P40pPcibb&_nc_sid=9ca052&_nc_ht=instagram.fblr1-9.fna.fbcdn.net&_nc_ohc=EdMjalgq_YwQ7kNvwGVf-99&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MzEyOTcyNDg0MDY5MTkyNSwiYXNzZXRfYWdlX2RheXMiOjcyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzcsImJpdHJhdGUiOjI1NzgyMDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=V-2JcTQddXWkNFGaTxhhtg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8f5m7BuZavw3yHVmU6aXjnA7IdDIcLuWZeFOXEPvvVwbmxUjf7kCEGYnJ5z6BYIC36-IwY6CyFMo-PVfiT2ANjdL5Um-BnMsg5qJbO7v66AuighO8T_WNY_RLI&oh=00_AQXqJUWwcxN8zRfBEAljYRTUrS-gBcuq0G9Rql91gKwnYg&oe=6B10DD54&byte",
+            "https://instagram.fblr1-6.fna.fbcdn.net/o1/v/t2/f2/m78/AQONjTmLuL6rXRXabguce6J9h8myaiqqEPzijSDv6AI1ZMzFUyaodigjS7b-CrRMeZXBtYwkKeof5v5SAjwupWpzZ_tWdQSgX3YvAUA.mp4?_nc_cat=110&_nc_oc=AdqzoagVMV2cuEJ93Nb8KHhX2xHDiv3VNbqgdaekZ0miHKNYp5zyJYkNn-YEZeJPRF-ERAFi--oQ7j-ZZMKNc8k-&_nc_sid=9ca052&_nc_ht=instagram.fblr1-6.fna.fbcdn.net&_nc_ohc=cqpBISpc9AIQ7kNvwGUabgG&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjozMTI5NzI0ODQwNjkxOTI1LCJhc3NldF9hZ2VfZGF5cyI6NzIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNywiYml0cmF0ZSI6NzA1NjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=V-2JcTQddXWkNFGaTxhhtg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQVr6jXbHgBikloFcztyhNcm0ir7XmTyICAGKJxL75GEhw&oe=6B0CF3D7"
+          ],
+          "og_description": "firstbite.np on September 17, 2026: \"Finally buying our dream oven🥳\nDM to place an order 📍\n\nFor same day delivery please confirm the order before 2pm 🕑🫶🏻\n\n#firstbitenp #cookiesnepal #softcookies #dessertsnepal #scoopablecookies\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/813785720_17887387377681809_5646553220045244272_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=cVGyW5cV08AQ7kNvwEeyK1K&_nc_oc=Adp6D3WZP4GjZFLAHeMwpz1oAA2HnzdN6O-BHXSZFktCPDw_3eBNsZopmtJZDptizdiwUW6IWXNvomALEg1DSdwh&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=tjbgCEBorI9QY4Bcd6PbUQ&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWFEQWveNX9SNfyrjh_wEuYVooctIg3n7Hc301HLXxcIg&oe=6B10E7CA",
+          "shortcode": "DdY2cqfMiwS",
+          "url": "https://www.instagram.com/firstbite.np/reel/DdY2cqfMiwS/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/c98fd1aa-aadb-4a66-b6c4-450591a07d15"
+            }
+          ]
+        },
+        {
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n 10w\nDM to order 📍\n(Same day delivery for orders placed before 2pm)\n\n#firstbitenp #cookiesnepal #softcookies #dessertsnepal\nNo comments yet.\nStart the conversation.\nSeptember 15\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr1-9.fna.fbcdn.net/o1/v/t2/f2/m78/AQPvcje7yuvdP7QJEt9R8lYGzFKS6IkoAbxoS-ae0kn9pycnY6eHPkfGvRDO5Tyrq7yusEVeVoZnN5Bi3VZQG-QxEpul6Ig-DDCz2OU.mp4?_nc_cat=106&_nc_oc=AdqjKGlmus5itJBifEiGz0xYU6TPhZNorEXo0imCyF-BaK15Ob7EGaErkVL_jWVzuFEuiwige73lmQFx_qPOO_qR&_nc_sid=9ca052&_nc_ht=instagram.fblr1-9.fna.fbcdn.net&_nc_ohc=HHfZTfAVryYQ7kNvwH5V0h7&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNTA4NTEyNTQ0NDM0Nzc0LCJhc3NldF9hZ2VfZGF5cyI6NzQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMCwiYml0cmF0ZSI6ODg0NzEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Zp504NHHgnwZjRkF2bkwTA&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQVvqkjUx-3mX2VEDmxTmBD9arOY5YpwIhCNkMoGF91ybg&oe=6B0CF39F",
+            "https://instagram.fblr1-10.fna.fbcdn.net/o1/v/t2/f2/m367/AQPt7-VIkfnQ5XGRlHEnmdB994DwOxNYQfWO6C5R5I2-T-GYRt-cFrj_lT16NjivuBO-Jv06Xt6KCLz5HvEx6Smn9VshguQ3AaoVkIPINGrQqg.mp4?_nc_cat=108&_nc_oc=Adrnm-Ly7lMd-92xX_AvP93QOHir12jJ501sbiWP9OTmW-j8BSQaEdorvha6nDj3wv3cxOrs1zX9-5WuLnCiS8iB&_nc_sid=9ca052&_nc_ht=instagram.fblr1-10.fna.fbcdn.net&_nc_ohc=Yal6JUeFm6AQ7kNvwFVTtC6&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTUwODUxMjU0NDQzNDc3NCwiYXNzZXRfYWdlX2RheXMiOjc0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTAsImJpdHJhdGUiOjI3OTY3NTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Zp504NHHgnwZjRkF2bkwTA&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_QayWbTuUYCeVqnohZHpolN5SQ0ull7lai-pywRAT1nZIWkjtQQEaxwk2-hZbKbNUZxqeHI-GLj6lWSJddXs6g4zCWF24AiZok_QvyP8n-E7PwGx-MMkuGm1mw&oh=00_AQXJMwiiwc8bTvJVVzfCE1nd_Z3nV2E0VAJZ7LmwFWSzXQ&oe=6B10D884&by",
+            "https://instagram.fblr1-8.fna.fbcdn.net/o1/v/t2/f2/m367/AQOEdyXKA2UAp6bBFIvtK2yeK2Vqy_BB-wMd2Fwqt2NqodGEyT-6nhvdDsbD0s9HgO0o21Y1eoTiiAAEBbR5nX7YKlFhA4Fg_4RB5jkmm1FbkQ.mp4?_nc_cat=102&_nc_oc=AdpqjroH0UsVuq5roJPaz0sHSK4Gn12D_C9G_G04DUz9GKdc7iIjnZZoWBvunIFQ3F3L1FEpnJgwD8nljI9pYLew&_nc_sid=9ca052&_nc_ht=instagram.fblr1-8.fna.fbcdn.net&_nc_ohc=TKMC_mWZSqkQ7kNvwG_YvWH&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNzIwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNTA4NTEyNTQ0NDM0Nzc0LCJhc3NldF9hZ2VfZGF5cyI6NzQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMCwiYml0cmF0ZSI6MTkyNTEzNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=Zp504NHHgnwZjRkF2bkwTA&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0zPAibI_GlV_gjlmJ3nRTKUmVtOlvEyHoEdh1ktZDgfqHD-VumWBbPQr9ncMUnbnFR-kL5E2HpUghTVQdk9dsQpD2veEF10nKtd1r16XXt53ReROu7YrWVahC0&oh=00_AQUkInPbyoXa3sUb9B2MKYhvpYk_kRuA9YbXkjoN8fvZ5Q&oe=6B10E072"
+          ],
+          "og_description": "firstbite.np on September 15, 2026: \"DM to order 📍\n(Same day delivery for orders placed before 2pm)\n\n#firstbitenp #cookiesnepal #softcookies #dessertsnepal\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/811664972_17887103502681809_7149109348733945480_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2VeZISw9OoUQ7kNvwFjVgU9&_nc_oc=AdoAtywMTYp-bynmzSwMisLBQzdS5HXro4PBEnLF4LLVFWD4_jZCDYanWVUpebANMIRevx3zG2mkF8yfzx21tECW&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=StcN798ixF_fTqyE7nMiwQ&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXQzoNzRmhF2zeOINXVYLP0iR0MgK2bbmZ9KUuB7uMUuw&oe=6B110282",
+          "shortcode": "DdT2uoeM_9g",
+          "url": "https://www.instagram.com/firstbite.np/reel/DdT2uoeM_9g/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/6a43cbd0-3194-4bfa-9bc1-8d834458b6ff"
+            }
+          ]
+        },
+        {
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n 11w\nFathers day combo available now💗\nDm to book your orders📍\n\n#firstbitenp #cookiesnepal #nepalfood #cookies #dessertsnepal\nat_ik__na\n 11w\n❤️❤️❤️❤️\nLike\nReply\n1\nSeptember 10\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr24-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQPs-tjh3NpK5OcIbFXtQKAix9auDBqMF521CYqBD23J6m86thb0VeyI_yED5RgIrwMcPU1ZYulAGbpKzawLUtfvJvNGEXlaQGT_dPf6UjFp3g.mp4?_nc_cat=109&_nc_oc=Ado5fDalhVJ6PE0O3ePMHlYXRddUzKULqYx4NVZY-1FZWkjzDtb2q0oZrX9SMDcBJo9lTBp_YoHeVzPEbxj5hqxD&_nc_sid=9ca052&_nc_ht=instagram.fblr24-1.fna.fbcdn.net&_nc_ohc=9Xdn6JAgn9EQ7kNvwGe9o6-&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTg0NTUzNzQ3MjkwODE1NSwiYXNzZXRfYWdlX2RheXMiOjc5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsImJpdHJhdGUiOjE4NjI0NTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=fD0hDnbg9-6qDk1nK7sl_A&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9rrdXjuJbSeyrNBKaIDAOiWOofmES0wDIdqochoLgNhXgmmxrUc5pch75RjmgMRNl4BXI-_XMq6oE-wrw2JClHMEdsW3OPGEsAyKWbQEEowK63-8xIvZ21WzBU&oh=00_AQUYMTQKhaFCHXcT7g8rIJXiIVTIJ7JcearY2Cf708IFEQ&oe=6B10ED83&by",
+            "https://instagram.fblr1-6.fna.fbcdn.net/o1/v/t2/f2/m78/AQMEZm-jQ9r3skaUcJAVXmC7V6tM1tGADeE81fx0kyooF-AGHewe59Hwj7flGa6FkjZXtkZaba-P4f57EWzhUEVOf3eAHS_srOU60qE.mp4?_nc_cat=101&_nc_oc=AdpWiY_LiCwEcV--NAFakIA3x1OtA0jzSUbWhqq1cg_ZsXgK9ot-xmdbFiFwLabn5pfCQcwaPBem4JNR4zyYzHOy&_nc_sid=9ca052&_nc_ht=instagram.fblr1-6.fna.fbcdn.net&_nc_ohc=ANXSoR0NfZkQ7kNvwGGtD9p&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxODQ1NTM3NDcyOTA4MTU1LCJhc3NldF9hZ2VfZGF5cyI6NzksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMCwiYml0cmF0ZSI6NTY4MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=fD0hDnbg9-6qDk1nK7sl_A&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUs8q9i4q0W4Bg6g45g6T2E2IMVKT_8JIxxZFQ--u_Ufg&oe=6B0CD8BE",
+            "https://instagram.fblr1-6.fna.fbcdn.net/o1/v/t2/f2/m367/AQMaEY77G_VwCBBptoKqEmL7bPWBJNXbjAWm2z1plIS5iI8C44-Xq4gari_5ISCIrSQp0ZO1ZDznA2Jyn2g_7vPz9GCbPTWEOMQLwD_AGCXLdw.mp4?_nc_cat=101&_nc_oc=AdqctrXEqiyuaD7vpTDeT-_SAkBlv14RRkcNnXSeO9aMmtFE8C0K2J5gCxrdhoQhNwEWrYcWlB_4o-crVi1d2BjP&_nc_sid=9ca052&_nc_ht=instagram.fblr1-6.fna.fbcdn.net&_nc_ohc=bQMiUA6rCAAQ7kNvwEz4b1V&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMzYwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxODQ1NTM3NDcyOTA4MTU1LCJhc3NldF9hZ2VfZGF5cyI6NzksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMCwiYml0cmF0ZSI6MjgxNTQ2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=fD0hDnbg9-6qDk1nK7sl_A&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8cbSUqtb-2u6zGQDXMHH3vNwWbxKzrBx4LUoCAZjcJyDwtkA3MCCzjKW0XSH0dLuQ6iSHA54w5yiv77PT9n4ex4pZwX0z7KCz3whD0XUDhEAWetMEStHbuenJQ&oh=00_AQUbL1KJ4n9YC8xZbDqeL1VuiytvaD5V5eRcdcPiuEtGiw&oe=6B11003F"
+          ],
+          "og_description": "firstbite.np on September 10, 2026: \"Fathers day combo available now💗\nDm to book your orders📍\n\n#firstbitenp #cookiesnepal #nepalfood #cookies #dessertsnepal\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/803101859_17886263829681809_5236371789881233187_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WtE2CDG8KVoQ7kNvwFcPn5K&_nc_oc=AdrN1eFRZauM1NKeY3lN2a-X6JktGDvTJMetsjH3CPBEoSFAT3pu2rIIzD0qqX9PEgMOG-xZtuJCIW4mbF9KsuPp&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=3bOkJzi8UMAaeEg9y9baBA&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVSoWCm5k9TZDh9gOeZ_q2GRJACCBI9flW1twFjPIog5Q&oe=6B10F28D",
+          "shortcode": "DdGYkrHJfAB",
+          "url": "https://www.instagram.com/firstbite.np/reel/DdGYkrHJfAB/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/374cda2b-cb0d-48cc-a682-1e9f147fa178"
+            }
+          ]
+        },
+        {
+          "main_text": "firstbite.np\n•\nFollow\nOriginal audio\nfirstbite.np\n Edited•5w\nSold out ❌❌\nMatilda Crunch cake in Nepal📍\nChocolate cake base with thick ganache layer topped with crunch ✨\n\nDm to place an order💗\n\n#firstbitenp #crunchcake #crunchcakenepal #cookiesnepal #cookiesnepal\nnotsopubliccc\n 7w\nIs it veg?\nLike\nReply\nadgurkha2020\n 11w\nprice please\nLike\nReply\nat_ik__na\n 11w\n❤️❤️❤️\nLike\nReply\n698\n3\nSeptember 7\nLog in to like or comment.\nMore posts from firstbite.np\nSee more posts",
+          "net_media": [
+            "https://instagram.fblr24-2.fna.fbcdn.net/o1/v/t2/f2/m367/AQNc5TJGDUpEENzbzMWPHnBXS3BL-ic33A2rEmTyqzpbcgg3H6pP-gDyUFDfPLYTcf3hyflyRl51j_wVRucQ3AVHhloLVN7Vd6-HP5leUjH9WA.mp4?_nc_cat=102&_nc_oc=AdqYDl5cFmb0MvJGdjDf_kvQAoXJ4y9UoGVf6Fzx1VQD1CkfhCtHzRjeSaCi4b4Psb7Gtu-YKE6EsuwtpREKayQy&_nc_sid=9ca052&_nc_ht=instagram.fblr24-2.fna.fbcdn.net&_nc_ohc=e4aRjBiD5ycQ7kNvwHxXNl7&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMzYwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMzk2NzcwMjE1MjA0MDMyLCJhc3NldF9hZ2VfZGF5cyI6ODIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NCwiYml0cmF0ZSI6NTM3NDEyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=CExpAgJ61NvvKvXwJURHdg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQXNfPjzDITj9tUe3fRwhJcEQCgaRAhpLS0wiwqu2JctEw&oe=6B10FDEE",
+            "https://instagram.fblr1-6.fna.fbcdn.net/o1/v/t2/f2/m367/AQPPNeejiIylztUwU20PWfgrvST50s1D5S6i38mb_e_5LW9h45VWVhdHJZmvzkVr3e37-s_PNuqKFr9XhbgFLfDhcRfG0Fcq-1yNBOPx86nYGQ.mp4?_nc_cat=106&_nc_oc=AdoMv_DAAVzPsg0t1IeD7i8W9AG_0IiqnU3as_Q-9NFgC0IK_J20dvFJRGG-dv5xOBe6eNPQH902O_eqJdyTDZj3&_nc_sid=9ca052&_nc_ht=instagram.fblr1-6.fna.fbcdn.net&_nc_ohc=ZjmCh6qshagQ7kNvwEUXJid&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTM5Njc3MDIxNTIwNDAzMiwiYXNzZXRfYWdlX2RheXMiOjgyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDQsImJpdHJhdGUiOjU0MDIxNTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=CExpAgJ61NvvKvXwJURHdg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUvKr60J66YVYl8rerA2L5W02VanIDhpiSGD4952pp56Q&oe=6B10E386",
+            "https://instagram.fblr1-4.fna.fbcdn.net/o1/v/t2/f2/m367/AQOsuAumPyHfD_fYChL-fEF-rAJbf59R0ckbpyssABs-HNusGFozyjaMFG6EUEFvWPN2tMpZI8IRM2Aq1CsZEtBYkVoI3p5FuQgxMmqcSyp-XQ.mp4?_nc_cat=108&_nc_oc=AdraYxSjGj-gmYMkLi3HOItOqN_sV7ooXTmiX5fvvsmHLLDGZv85V-lsp1MVHOfNyI5yXsXg9GiybvjLFeCYOfLP&_nc_sid=9ca052&_nc_ht=instagram.fblr1-4.fna.fbcdn.net&_nc_ohc=4HOlQHuCl7YQ7kNvwFzWUJk&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfNzIwcCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMzk2NzcwMjE1MjA0MDMyLCJhc3NldF9hZ2VfZGF5cyI6ODIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NCwiYml0cmF0ZSI6MzczMTg1MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=CExpAgJ61NvvKvXwJURHdg&_nc_ss=79789&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQXEFMaq1CytD-UpYMMcJIlEyLThSoEqwg3kOYrB-FiWqw&oe=6B10D13C"
+          ],
+          "og_description": "698 likes, 3 comments - firstbite.np on September 7, 2026: \"Sold out ❌❌\nMatilda Crunch cake in Nepal📍\nChocolate cake base with thick ganache layer topped with crunch ✨\n\nDm to place an order💗\n\n#firstbitenp #crunchcake #crunchcakenepal #cookiesnepal #cookiesnepal\". ",
+          "og_image": "https://scontent.cdninstagram.com/v/t51.82787-15/845923929_17891421852681809_7220570365526746126_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=si2AdsOOyBwQ7kNvwHIJK2H&_nc_oc=AdqWVbbitySU6O_gpRfh2vjka4SdqjbhqggRbe4Rus1ltgvn76p9Lmj9dJW_7es2_P2LmZKj8KO_gsCS-qbJ3C7r&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=bIPNUZJ8xSQ68QPJMn7kaA&_nc_ss=79789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXvweGnyZyfw3BQ7lkShsvLqD6GGsd_bOJW2KParWhSJg&oe=6B10FFBB",
+          "shortcode": "Dc-7Gn9MNyl",
+          "url": "https://www.instagram.com/firstbite.np/reel/Dc-7Gn9MNyl/",
+          "videos": [
+            {
+              "poster": null,
+              "src": "blob:https://www.instagram.com/ae11a3f0-bd44-4ecb-be49-46783eca1cf1"
+            }
+          ]
+        }
+      ]
+    },
+    "saved_to": "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\outputs\\step_51.json",
+    "screenshots": [
+      "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\screenshots\\step_51_shot_1.png",
+      "C:\\Users\\cloud\\.gemini\\antigravity\\brain\\d3fe36ec-e566-4481-9d0a-4555626838f3\\browser_sandbox\\screenshots\\step_51_shot_2.png"
+    ],
+    "has_screenshot": true,
+    "has_hud": true
+  }
+}

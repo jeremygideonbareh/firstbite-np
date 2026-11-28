@@ -1,0 +1,10 @@
+.agents/
+skills-lock.json
+node_modules/
+verify/
+blender/previews/
+blender/*.blend1
+*.log
+.DS_Store
+Thumbs.db
+raw_media/
