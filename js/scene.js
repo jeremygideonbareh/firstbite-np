@@ -201,19 +201,20 @@ function makePaperTexture(lowRes = false) {
   const c = document.createElement('canvas');
   c.width = c.height = size;
   const ctx = c.getContext('2d');
+  // Pure crisp matte-white patisserie folding box cardstock (matches @firstbite.np fb-26.webp & fb-25.webp!)
   const g = ctx.createLinearGradient(0, 0, size, size);
-  g.addColorStop(0, '#F6EDE0');
-  g.addColorStop(0.5, '#FBF4EA');
-  g.addColorStop(1, '#EFE2D1');
+  g.addColorStop(0, '#FAF8F6');
+  g.addColorStop(0.5, '#FDFCFA');
+  g.addColorStop(1, '#F3F0EC');
   ctx.fillStyle = g;
   ctx.fillRect(0, 0, size, size);
   let s = 31337;
   const rnd = () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
-  const n = lowRes ? 240 : 620;
+  const n = lowRes ? 180 : 420;
   for (let i = 0; i < n; i++) {
-    ctx.fillStyle = i % 2 === 0 ? '#E6D6C1' : '#FFFFFF';
-    ctx.globalAlpha = 0.24;
-    ctx.fillRect(rnd() * size, rnd() * size, 2 + rnd() * 5, 1);
+    ctx.fillStyle = i % 2 === 0 ? '#EAE5DF' : '#FFFFFF';
+    ctx.globalAlpha = 0.16;
+    ctx.fillRect(rnd() * size, rnd() * size, 2 + rnd() * 4, 1);
   }
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;
@@ -221,24 +222,29 @@ function makePaperTexture(lowRes = false) {
   return tex;
 }
 
-function makeBrandCardTexture(bgHex = '#7E192E') {
+function makeBrandCardTexture(bgHex = '#6F1928') {
+  // Recreates the EXACT deep burgundy card tucked under the ribbon in @firstbite.np fb-26.webp & fb-22.webp!
   const c = document.createElement('canvas');
-  c.width = 384; c.height = 240;
+  c.width = 512; c.height = 336;
   const ctx = c.getContext('2d');
   ctx.fillStyle = bgHex;
-  ctx.fillRect(0, 0, 384, 240);
-  ctx.strokeStyle = 'rgba(255, 244, 230, 0.55)';
-  ctx.lineWidth = 3;
-  ctx.strokeRect(14, 14, 356, 212);
-  ctx.fillStyle = '#FFF9F2';
+  ctx.fillRect(0, 0, 512, 336);
+  // Subtle uncoated matte paper grain
+  ctx.fillStyle = 'rgba(255, 255, 255, 0.03)';
+  for (let i = 0; i < 240; i++) {
+    ctx.fillRect((i * 73) % 512, (i * 137) % 336, 2, 2);
+  }
+  ctx.fillStyle = '#FFF9F4';
   ctx.textAlign = 'center';
-  ctx.font = 'italic 600 50px Georgia, serif';
-  ctx.fillText('First Bite', 192, 114);
-  ctx.font = '600 17px sans-serif';
-  ctx.fillStyle = '#F7DFC4';
-  ctx.fillText('EST 2026 · LALITPUR', 192, 156);
-  ctx.font = '500 14px sans-serif';
-  ctx.fillText('100g EGGLESS GOOEY COOKIES', 192, 188);
+  ctx.font = 'italic 500 68px Georgia, "Times New Roman", serif';
+  ctx.fillText('First Bite', 256, 152);
+  ctx.font = '600 16px sans-serif';
+  ctx.fillStyle = 'rgba(255, 245, 236, 0.88)';
+  ctx.fillText('EST. 2026', 256, 194);
+  ctx.font = '500 11px sans-serif';
+  ctx.fillStyle = 'rgba(255, 245, 236, 0.78)';
+  ctx.fillText('WHERE EVERY COOKIE IS CRAFTED WITH LOVE', 256, 268);
+  ctx.fillText('AND BAKED TO PERFECTION', 256, 286);
   const tex = new THREE.CanvasTexture(c);
   tex.colorSpace = THREE.SRGBColorSpace;
   return tex;
@@ -310,33 +316,27 @@ function makeContactShadowTexture() {
 // =========================================================================
 const FLAVOUR_PRESETS = {
   'brown-butter': {
-    heroCols: ['#C98A4C', '#6A3817', '#E6B982'],
-    baseCols: ['#B47539', '#5A2E12', '#D7A36C'],
-    core: 0x2A1109, discs: 0x241009, discRough: 0.20,
+    tex: 'cookie-brown-butter', rough: 0.78, showDiscs: true,
+    core: 0x260E07, discs: 0x200C06, discRough: 0.14,
   },
   'red-velvet': {
-    heroCols: ['#7C1829', '#450A14', '#A83244'],
-    baseCols: ['#6B1322', '#3B0811', '#942839'],
+    tex: 'cookie-red-velvet', rough: 0.66, showDiscs: false,
     core: 0xF7ECDF, discs: 0xF5EAD9, discRough: 0.34,
   },
   'matcha': {
-    heroCols: ['#628434', '#374D1B', '#8CB054'],
-    baseCols: ['#527029', '#2E4016', '#7B9D47'],
+    tex: 'cookie-matcha', rough: 0.76, showDiscs: false,
     core: 0xF2E5C6, discs: 0xEFE1C1, discRough: 0.36,
   },
   'double-choc': {
-    heroCols: ['#3E2118', '#1F0E09', '#5D3629'],
-    baseCols: ['#321A12', '#1A0B07', '#4D2B20'],
-    core: 0x1F0C07, discs: 0x190905, discRough: 0.18,
+    tex: 'cookie-double-choc', rough: 0.74, showDiscs: false,
+    core: 0x1D0A06, discs: 0x180805, discRough: 0.16,
   },
   'biscoff': {
-    heroCols: ['#CA8740', '#7B4616', '#E5AE6E'],
-    baseCols: ['#B67431', '#6A3B12', '#D49A58'],
+    tex: 'cookie-biscoff', rough: 0.74, showDiscs: false,
     core: 0xBD6E29, discs: 0xCF8E46, discRough: 0.30,
   },
   'pistachio': {
-    heroCols: ['#3C2119', '#1D0E09', '#593326'],
-    baseCols: ['#301A13', '#170A06', '#4A291E'],
+    tex: 'cookie-pistachio', rough: 0.80, showDiscs: false,
     core: 0x8AA642, discs: 0x99B44D, discRough: 0.42,
   },
 };
@@ -493,28 +493,41 @@ export async function initScene() {
   const gltfLoader = new GLTFLoader();
   gltfLoader.setDRACOLoader(dracoLoader);
 
-  const gltf = await gltfLoader.loadAsync('assets/3d/hero.glb');
+  // Load real @firstbite.np photo cookie textures, Sobel normal maps & circular window sticker in parallel with GLB!
+  const texLoader = new THREE.TextureLoader();
+  const maxAniso = Math.min(renderer.capabilities.getMaxAnisotropy(), isTouch ? 2 : 4);
+  const loadTex = (path, isColor = true) => new Promise((resolve) => {
+    texLoader.load(path, (t) => {
+      if (isColor) t.colorSpace = THREE.SRGBColorSpace;
+      t.anisotropy = maxAniso;
+      resolve(t);
+    }, undefined, () => resolve(null));
+  });
+
+  const photoTexCache = {};
+  async function loadCookiePhotoPBR(texBase) {
+    if (photoTexCache[texBase]) return photoTexCache[texBase];
+    const [map, normalMap] = await Promise.all([
+      loadTex(`assets/3d/tex/${texBase}.webp`, true),
+      loadTex(`assets/3d/tex/${texBase}-nrm.webp`, false),
+    ]);
+    photoTexCache[texBase] = { map, normalMap };
+    return photoTexCache[texBase];
+  }
+
+  const [gltf, pbrBB, pbrMatcha, pbrRV, texSticker] = await Promise.all([
+    gltfLoader.loadAsync('assets/3d/hero.glb'),
+    loadCookiePhotoPBR('cookie-brown-butter'),
+    loadCookiePhotoPBR('cookie-matcha'),
+    loadCookiePhotoPBR('cookie-red-velvet'),
+    loadTex('assets/3d/tex/sticker-logo.webp', true),
+  ]);
   const model = gltf.scene;
   heroPivot.add(model);
 
-  const flavourTexCache = {};
-  function getFlavourTextures(key) {
-    if (flavourTexCache[key]) return flavourTexCache[key];
-    const cfg = FLAVOUR_PRESETS[key] || FLAVOUR_PRESETS['brown-butter'];
-    const seed = key.split('').reduce((a, ch) => a + ch.charCodeAt(0), 0);
-    const dust = key === 'red-velvet' ? '#F6EAE3' : null;
-    const heroPbr = makeBakeryPBR(cfg.heroCols[0], cfg.heroCols[1], cfg.heroCols[2], seed, isTouch, dust);
-    flavourTexCache[key] = { hero: heroPbr, base: heroPbr };
-    return flavourTexCache[key];
-  }
-
-  const initBB = getFlavourTextures('brown-butter');
-  const pbrMatcha = makeBakeryPBR('#5A7E30', '#2E4414', '#86AC50', 27, isTouch);
-  const pbrRV     = makeBakeryPBR('#7A172A', '#3D0711', '#A83247', 33, isTouch, '#F7ECE6');
   const texPaper  = makePaperTexture(isTouch);
-  const texCardBrand = makeBrandCardTexture('#7E192E');
+  const texCardBrand = makeBrandCardTexture('#6F1928');
   const texCardCare  = makeCareCardTexture();
-  const texSeal      = makeSealTexture();
 
   const makeMatte = (opts) => new THREE.MeshStandardMaterial(opts);
   const makeGloss = (opts) => isTouch
@@ -537,84 +550,75 @@ export async function initScene() {
     if (!obj.isMesh) return;
     const mName = obj.material?.name || '';
     const isWindow = mName === 'Mat_Window_Clear';
-    obj.castShadow = !isWindow;
+    const isSticker = mName === 'Mat_Logo_Sticker';
+    obj.castShadow = !isWindow && !isSticker;
     obj.receiveShadow = !isWindow;
 
     if (mName === 'Mat_Box_Ivory') {
-      mats.boxIvory = mats.boxIvory || makeMatte({ color: 0xFFFFFF, map: texPaper, roughness: 0.84 });
+      mats.boxIvory = mats.boxIvory || makeMatte({ color: 0xFFFFFF, map: texPaper, roughness: 0.78 });
       obj.material = mats.boxIvory;
-    } else if (mName === 'Mat_Trim_Burgundy') {
-      mats.trim = mats.trim || makeMatte({ color: 0x7E192E, roughness: 0.36, metalness: 0.05 });
-      obj.material = mats.trim;
     } else if (isWindow) {
       mats.window = mats.window || makeGloss({
-        color: 0xFFFFFF, roughness: 0.05, transparent: true, opacity: 0.14,
-        clearcoat: 1.0, clearcoatRoughness: 0.05, depthWrite: false, side: THREE.DoubleSide,
+        color: 0xFFFFFF, roughness: 0.04, transparent: true, opacity: 0.11,
+        clearcoat: 1.0, clearcoatRoughness: 0.04, depthWrite: false, side: THREE.DoubleSide,
       });
       obj.material = mats.window;
+    } else if (isSticker) {
+      mats.sticker = mats.sticker || makeMatte({
+        color: 0xFFFFFF, map: texSticker, transparent: true, alphaTest: 0.08,
+        roughness: 0.28, side: THREE.DoubleSide,
+      });
+      obj.material = mats.sticker;
     } else if (mName === 'Mat_Ribbon_Burgundy') {
       mats.ribbon = mats.ribbon || makeGloss({
-        color: 0x7E192E, roughness: 0.28, metalness: 0.04,
-        sheen: 0.50, sheenColor: new THREE.Color(0xDE6B84), sheenRoughness: 0.34,
-        clearcoat: 0.24, clearcoatRoughness: 0.24,
+        color: 0x8A122C, roughness: 0.24, metalness: 0.05,
+        sheen: 0.55, sheenColor: new THREE.Color(0xE86C88), sheenRoughness: 0.30,
+        clearcoat: 0.32, clearcoatRoughness: 0.20,
       });
       obj.material = mats.ribbon;
-    } else if (mName === 'Mat_Gold_Foil') {
-      mats.seal = mats.seal || makeMatte({ color: 0xF2CE7E, map: texSeal, roughness: 0.26, metalness: 0.72 });
-      obj.material = mats.seal;
     } else if (mName === 'Mat_Cookie_Hero') {
       mats.cookieHero = mats.cookieHero || makeMatte({
-        color: 0xFFFFFF, map: initBB.hero.map,
-        normalMap: initBB.hero.normalMap, normalScale: new THREE.Vector2(1.15, 1.15),
-        roughnessMap: initBB.hero.roughnessMap, roughness: 1.0,
+        color: 0xFFFFFF, map: pbrBB.map,
+        normalMap: pbrBB.normalMap, normalScale: new THREE.Vector2(1.05, 1.05),
+        roughness: 0.78,
       });
       obj.material = mats.cookieHero;
     } else if (mName === 'Mat_Cookie_Base') {
       mats.cookieBase = mats.cookieBase || makeMatte({
-        color: 0xFFFFFF, map: initBB.base.map,
-        normalMap: initBB.base.normalMap, normalScale: new THREE.Vector2(0.95, 0.95),
-        roughnessMap: initBB.base.roughnessMap, roughness: 1.0,
+        color: 0xFFFFFF, map: pbrBB.map,
+        normalMap: pbrBB.normalMap, normalScale: new THREE.Vector2(0.85, 0.85),
+        roughness: 0.82,
       });
       obj.material = mats.cookieBase;
     } else if (mName === 'Mat_Choc_Discs') {
       mats.chocDiscs = mats.chocDiscs || makeGloss({
-        color: 0x220E07, roughness: 0.16, metalness: 0.02, clearcoat: 0.90, clearcoatRoughness: 0.10,
+        color: 0x200C06, roughness: 0.14, metalness: 0.02, clearcoat: 0.94, clearcoatRoughness: 0.08,
       });
       obj.material = mats.chocDiscs;
     } else if (mName === 'Mat_Gooey_Core') {
       mats.gooeyCore = mats.gooeyCore || makeGloss({
-        color: 0x260E07, roughness: 0.12, metalness: 0.02, clearcoat: 0.98, clearcoatRoughness: 0.06,
+        color: 0x240C06, roughness: 0.12, metalness: 0.02, clearcoat: 0.98, clearcoatRoughness: 0.06,
       });
       obj.material = mats.gooeyCore;
     } else if (mName === 'Mat_Cookie_Matcha') {
       mats.matcha = mats.matcha || makeMatte({
         color: 0xFFFFFF, map: pbrMatcha.map,
-        normalMap: pbrMatcha.normalMap, normalScale: new THREE.Vector2(1.10, 1.10),
-        roughnessMap: pbrMatcha.roughnessMap, roughness: 1.0,
+        normalMap: pbrMatcha.normalMap, normalScale: new THREE.Vector2(1.05, 1.05),
+        roughness: 0.78,
       });
       obj.material = mats.matcha;
-    } else if (mName === 'Mat_White_Choc') {
-      mats.whiteChoc = mats.whiteChoc || makeGloss({
-        color: 0xF5E9CE, roughness: 0.28, clearcoat: 0.35, clearcoatRoughness: 0.22,
-      });
-      obj.material = mats.whiteChoc;
     } else if (mName === 'Mat_Cookie_RedVelvet') {
       mats.redVelvet = mats.redVelvet || makeMatte({
         color: 0xFFFFFF, map: pbrRV.map,
-        normalMap: pbrRV.normalMap, normalScale: new THREE.Vector2(1.15, 1.15),
-        roughnessMap: pbrRV.roughnessMap, roughness: 1.0,
+        normalMap: pbrRV.normalMap, normalScale: new THREE.Vector2(0.95, 0.95),
+        roughness: 0.66,
       });
       obj.material = mats.redVelvet;
-    } else if (mName === 'Mat_Cream_Frosting') {
-      mats.frosting = mats.frosting || makeGloss({
-        color: 0xFCF5E9, roughness: 0.32, clearcoat: 0.22, clearcoatRoughness: 0.28,
-      });
-      obj.material = mats.frosting;
     } else if (mName === 'Mat_Parchment') {
-      mats.parchment = mats.parchment || makeMatte({ color: 0xF8ECDA, roughness: 0.88, side: THREE.DoubleSide });
+      mats.parchment = mats.parchment || makeMatte({ color: 0xFAF7F2, roughness: 0.86, side: THREE.DoubleSide });
       obj.material = mats.parchment;
     } else if (mName === 'Mat_Card_Burgundy') {
-      mats.cardBrand = mats.cardBrand || makeMatte({ color: 0xFFFFFF, map: texCardBrand, roughness: 0.56 });
+      mats.cardBrand = mats.cardBrand || makeMatte({ color: 0xFFFFFF, map: texCardBrand, roughness: 0.58 });
       obj.material = mats.cardBrand;
     } else if (mName === 'Mat_Card_Care') {
       mats.cardCare = mats.cardCare || makeMatte({ color: 0xFFFFFF, map: texCardCare, roughness: 0.72 });
@@ -786,21 +790,23 @@ export async function initScene() {
   let customPulse = 0;
 
   window.FB_SCENE = {
-    setFlavour(key) {
+    async setFlavour(key) {
       const preset = FLAVOUR_PRESETS[key];
       if (!preset) return;
-      const texSet = getFlavourTextures(key);
-      if (mats.cookieHero) {
-        mats.cookieHero.map = texSet.hero.map;
-        mats.cookieHero.normalMap = texSet.hero.normalMap;
-        mats.cookieHero.roughnessMap = texSet.hero.roughnessMap;
+      const texSet = await loadCookiePhotoPBR(preset.tex);
+      if (mats.cookieHero && texSet.map) {
+        mats.cookieHero.map = texSet.map;
+        mats.cookieHero.normalMap = texSet.normalMap;
+        mats.cookieHero.roughness = preset.rough;
         mats.cookieHero.needsUpdate = true;
       }
-      if (mats.cookieBase) {
-        mats.cookieBase.map = texSet.base.map;
-        mats.cookieBase.normalMap = texSet.base.normalMap;
-        mats.cookieBase.roughnessMap = texSet.base.roughnessMap;
+      if (mats.cookieBase && texSet.map) {
+        mats.cookieBase.map = texSet.map;
+        mats.cookieBase.normalMap = texSet.normalMap;
         mats.cookieBase.needsUpdate = true;
+      }
+      if (parts.Cookie_Discs) {
+        parts.Cookie_Discs.visible = Boolean(preset.showDiscs);
       }
       targetColors.core.setHex(preset.core);
       targetColors.discs.setHex(preset.discs);
@@ -1197,7 +1203,7 @@ export async function initScene() {
       const targetMesh = layerMeshes[rawLayer];
       if (rawLayer === 0) {
         // Transform calibrated satin bow right-loop local coordinate straight into world space!
-        worldVec.set(-0.84, 0.14, 0.08).applyMatrix4(targetMesh.matrixWorld);
+        worldVec.set(-0.34, 0.14, -0.16).applyMatrix4(targetMesh.matrixWorld);
       } else {
         tmpBox.setFromObject(targetMesh);
         tmpBox.getCenter(tmpCenter);
