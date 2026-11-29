@@ -66,6 +66,17 @@ def ridged(x, y, z=0.0, octaves=3):
         amp *= 0.46
     return val
 
+def crinkle_fissure(x, y, z=0.0):
+    """Sharp sunken bakery crack valleys using domain-warped inverted ridge noise."""
+    wx = x + 0.32 * fbm(x * 1.9 + 3.1, y * 1.9 - 1.7, z, 2)
+    wy = y + 0.32 * fbm(x * 1.9 - 2.4, y * 1.9 + 4.3, z, 2)
+    n1 = abs(smooth_noise(wx * 4.8, wy * 4.8, z * 3.0) * 2.0 - 1.0)
+    n2 = abs(smooth_noise(wx * 9.6 + 5.1, wy * 9.6 - 2.9, z * 4.0) * 2.0 - 1.0)
+    # Sharp V-shaped fissure when noise crosses zero
+    c1 = max(0.0, 1.0 - n1 * 4.5) ** 2.2
+    c2 = max(0.0, 1.0 - n2 * 4.0) ** 2.0
+    return -(c1 * 0.72 + c2 * 0.36)
+
 # ---------------------------------------------------------------------------
 # 3. Materials (Calibrated rich linear colors for AgX & Three.js JS Contract)
 # ---------------------------------------------------------------------------
@@ -291,24 +302,26 @@ def build_parchment_liner(name, center_xy, radius=0.40, height=0.115):
     obj.location = Vector((center_xy[0], center_xy[1], 0.056))
     return obj
 
-def build_sculpted_cookie_dome(name, radius, height, seed, mat, half_mode="full", crinkle_amp=0.068):
+def build_sculpted_cookie_dome(name, radius, height, seed, mat, half_mode="full", crinkle_amp=0.088):
     """
-    High-resolution organic New York-style 100g cookie sculpt with authentic chunky dough crags,
-    baked fissures, irregular hand-scooped edges, and plump dome profile (never burger-bun smooth!).
+    Photorealistic high-resolution New York-style 100g bakery cookie sculpt with chunky
+    hand-scooped dough peaks, sharp sunken baked crinkle fissures, irregular scalloped
+    caramelized outer foot/skirt, and organic surface relief.
     """
     bm = bmesh.new()
-    segs = 76
+    segs = 96
     if half_mode == "full":
-        z_layers = [(i / 22.0) for i in range(1, 22)]
+        z_layers = [(i / 26.0) for i in range(1, 26)]
     elif half_mode == "base":
-        z_layers = [(i / 14.0) for i in range(1, 14)]
+        z_layers = [(i / 15.0) for i in range(1, 15)]
     else:  # 'top'
-        z_layers = [(i / 18.0) for i in range(1, 18)]
+        z_layers = [(i / 22.0) for i in range(1, 22)]
 
     def edge_mod(ang):
-        n1 = fbm(math.cos(ang) * 2.4 + seed, math.sin(ang) * 2.4 - seed, seed, 3)
-        n2 = fbm(math.cos(ang) * 5.8 - seed, math.sin(ang) * 5.8 + seed, seed * 0.5, 2)
-        return 1.0 + 0.065 * n1 + 0.028 * n2
+        n1 = fbm(math.cos(ang) * 2.3 + seed, math.sin(ang) * 2.3 - seed, seed, 3)
+        n2 = fbm(math.cos(ang) * 5.6 - seed, math.sin(ang) * 5.6 + seed, seed * 0.5, 3)
+        n3 = math.sin(ang * 11.0 + seed * 3.0) * 0.012
+        return 1.0 + 0.078 * n1 + 0.036 * n2 + n3
 
     v_bot = bm.verts.new((0.0, 0.0, 0.0))
     vert_rings = []
@@ -319,70 +332,72 @@ def build_sculpted_cookie_dome(name, radius, height, seed, mat, half_mode="full"
             ang = (s / segs) * math.tau
             em = edge_mod(ang)
             if half_mode == "full":
-                if t < 0.22:
-                    lt = t / 0.22
-                    r = radius * em * (0.16 + 0.80 * math.sin(lt * math.pi * 0.5))
-                    z = height * 0.05 * lt
-                elif t < 0.46:
-                    lt = (t - 0.22) / 0.24
-                    r = radius * em * (0.96 + 0.06 * math.sin(lt * math.pi))
-                    z = height * (0.05 + 0.40 * lt)
+                if t < 0.20:
+                    lt = t / 0.20
+                    r = radius * em * (0.16 + 0.84 * math.sin(lt * math.pi * 0.5))
+                    z = height * 0.06 * lt
+                elif t < 0.44:
+                    lt = (t - 0.20) / 0.24
+                    # Authentic baked bakery skirt/foot bulge around lower perimeter
+                    r = radius * em * (1.00 + 0.055 * math.sin(lt * math.pi))
+                    z = height * (0.06 + 0.40 * lt)
                 else:
-                    lt = (t - 0.46) / 0.54
-                    # Slightly flatter, rugged bakery plateau with craggy mounds (not spherical dome!)
-                    r = radius * em * (math.cos(lt * math.pi * 0.488) ** 0.92)
-                    z = height * (0.45 + 0.55 * (math.sin(lt * math.pi * 0.5) ** 0.78))
+                    lt = (t - 0.44) / 0.56
+                    r = radius * em * (math.cos(lt * math.pi * 0.488) ** 0.88)
+                    z = height * (0.46 + 0.54 * (math.sin(lt * math.pi * 0.5) ** 0.72))
             elif half_mode == "base":
-                if t < 0.28:
-                    lt = t / 0.28
-                    r = radius * em * (0.15 + 0.82 * math.sin(lt * math.pi * 0.5))
+                if t < 0.26:
+                    lt = t / 0.26
+                    r = radius * em * (0.15 + 0.85 * math.sin(lt * math.pi * 0.5))
                     z = height * 0.06 * lt
                 elif t < 0.72:
-                    lt = (t - 0.28) / 0.44
-                    r = radius * em * (0.97 + 0.05 * math.sin(lt * math.pi))
+                    lt = (t - 0.26) / 0.46
+                    r = radius * em * (1.00 + 0.05 * math.sin(lt * math.pi))
                     z = height * (0.06 + 0.84 * lt)
                 else:
                     lt = (t - 0.72) / 0.28
                     r = radius * em * (0.96 * (1.0 - lt * 0.88))
                     z = height * (0.90 + 0.08 * math.cos(lt * math.pi * 0.5) - 0.16 * lt)
             else:  # 'top' crown
-                if t < 0.18:
-                    lt = t / 0.18
-                    r = radius * em * (0.14 + 0.85 * lt)
+                if t < 0.16:
+                    lt = t / 0.16
+                    r = radius * em * (0.14 + 0.87 * lt)
                     z = height * (0.08 * (1.0 - lt))
-                elif t < 0.40:
-                    lt = (t - 0.18) / 0.22
-                    r = radius * em * (0.99 + 0.04 * math.sin(lt * math.pi))
+                elif t < 0.38:
+                    lt = (t - 0.16) / 0.22
+                    r = radius * em * (1.01 + 0.05 * math.sin(lt * math.pi))
                     z = height * (0.0 + 0.36 * lt)
                 else:
-                    lt = (t - 0.40) / 0.60
-                    r = radius * em * (math.cos(lt * math.pi * 0.488) ** 0.92)
-                    z = height * (0.36 + 0.64 * (math.sin(lt * math.pi * 0.5) ** 0.75))
+                    lt = (t - 0.38) / 0.62
+                    r = radius * em * (math.cos(lt * math.pi * 0.488) ** 0.88)
+                    z = height * (0.36 + 0.64 * (math.sin(lt * math.pi * 0.5) ** 0.72))
 
             x = math.cos(ang) * r
             y = math.sin(ang) * r
 
-            # Rich hand-scooped NY-style cookie crags, dough folds & radial bake cracks
-            is_sculpt = (half_mode == "full" and t > 0.28) or (half_mode == "top" and t > 0.22) or (half_mode == "base" and 0.24 < t < 0.76)
+            # Multi-scale authentic NY-style bakery dough sculpt:
+            # chunky hand-scooped mounds + sharp V-shaped bake cracks + fine baked crumb texture
+            is_sculpt = (half_mode == "full" and t > 0.24) or (half_mode == "top" and t > 0.18) or (half_mode == "base" and 0.22 < t < 0.76)
             if is_sculpt:
-                # 1) Chunky scooped dough mounds
-                mounds = fbm(x * 5.8 + seed, y * 5.8 - seed, z * 4.5 + seed, 4)
-                # 2) Crisp baked crinkle fissures (sharp valleys between puffs!)
-                cracks = ridged(x * 9.2 - seed * 1.4, y * 9.2 + seed * 1.1, z * 5.0, 3)
-                # 3) Fine artisanal crumb ripple
-                fine = fbm(x * 16.5 + seed * 2.1, y * 16.5 - seed * 0.7, z * 10.0, 2)
+                # 1) Bold hand-scooped dough peaks (Levain / NY cookie silhouette!)
+                mounds = fbm(x * 5.2 + seed, y * 5.2 - seed, z * 4.2 + seed, 4)
+                # 2) Sharp sunken crinkle fissures & oven-expansion cracks
+                fissures = crinkle_fissure(x * 1.15 + seed * 0.7, y * 1.15 - seed * 0.5, z + seed * 0.2)
+                # 3) Ridged puff crests between cracks
+                puffs = (ridged(x * 8.4 - seed * 1.3, y * 8.4 + seed * 1.1, z * 5.0, 3) - 0.42)
+                # 4) Fine grainy cookie crumb micro-relief
+                fine = fbm(x * 20.0 + seed * 2.1, y * 20.0 - seed * 0.7, z * 12.0, 2)
 
-                # Taper gently near the bottom edge so base stays cleanly grounded
                 blend = 1.0
                 if half_mode == "full":
-                    blend = min(1.0, (t - 0.28) / 0.22)
+                    blend = min(1.0, (t - 0.24) / 0.20)
                 elif half_mode == "top":
-                    blend = min(1.0, (t - 0.22) / 0.20)
+                    blend = min(1.0, (t - 0.18) / 0.18)
                 else:
-                    blend = math.sin(max(0.0, (t - 0.24) / 0.52) * math.pi)
+                    blend = math.sin(max(0.0, (t - 0.22) / 0.54) * math.pi)
 
-                dz = (mounds * 0.68 + (cracks - 0.45) * 0.52 + fine * 0.16) * crinkle_amp * blend
-                dr = (mounds * 0.42 + fine * 0.14) * crinkle_amp * blend
+                dz = (mounds * 0.62 + fissures * 0.52 + puffs * 0.42 + fine * 0.18) * crinkle_amp * blend
+                dr = (mounds * 0.46 + puffs * 0.22 + fine * 0.15) * crinkle_amp * blend
                 z += dz
                 if r > 0.04:
                     x += (x / r) * dr
@@ -517,12 +532,13 @@ def build_gooey_core():
             else:
                 lt = (t - 0.45) / 0.55
                 r = radius * lobe * math.cos(lt * math.pi * 0.485)
-                ripple = 0.011 * math.sin(r * 20.0 + ang * 2.0) * (1.0 - lt)
-                z = thick * (0.32 + 0.68 * math.sin(lt * math.pi * 0.5)) + ripple
+                ripple = 0.008 * math.sin(r * 16.0 + ang * 2.0) * (1.0 - lt) * (1.0 - lt)
+                # Smooth domed plateau near center (eliminates specular pinwheel pole!)
+                z = thick * (0.32 + 0.68 * (math.sin(lt * math.pi * 0.5) ** 0.82)) + ripple
             ring.append(bm.verts.new((math.cos(ang) * r, math.sin(ang) * r, z)))
         vert_rings.append(ring)
 
-    v_top = bm.verts.new((0.0, 0.0, thick * 1.04))
+    # Flat smooth inner n-gon cap instead of sharp cone vertex (zero shading pinch!)
     for s in range(segs):
         s2 = (s + 1) % segs
         bm.faces.new([v_bot, vert_rings[0][s2], vert_rings[0][s]])
@@ -531,9 +547,7 @@ def build_gooey_core():
         for s in range(segs):
             s2 = (s + 1) % segs
             bm.faces.new([r0[s], r0[s2], r1[s2], r1[s]])
-    for s in range(segs):
-        s2 = (s + 1) % segs
-        bm.faces.new([vert_rings[-1][s], vert_rings[-1][s2], v_top])
+    bm.faces.new(vert_rings[-1])
 
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
     mesh = bpy.data.meshes.new("Core_Gooey")
@@ -786,39 +800,54 @@ cookie_hero_base = build_sculpted_cookie_dome(
 )
 cookie_hero_base.location = Vector((0.0, 0.0, 0.068))
 
-liner_c = build_parchment_liner("Liner_Center", ( 0.00, 0.02), radius=0.46, height=0.105)
-liner_l = build_parchment_liner("Liner_Left",   (-0.80, 0.04), radius=0.395, height=0.100)
-liner_r = build_parchment_liner("Liner_Right",  ( 0.80, 0.04), radius=0.395, height=0.100)
+liner_c = build_parchment_liner("Liner_Center", ( 0.00, 0.02), radius=0.495, height=0.105)
+liner_l = build_parchment_liner("Liner_Left",   (-0.80, 0.04), radius=0.425, height=0.100)
+liner_r = build_parchment_liner("Liner_Right",  ( 0.80, 0.04), radius=0.425, height=0.100)
 
 # Companion 1: AAA Matcha White Chocolate (Left at x = -0.80)
 cookie_matcha = build_sculpted_cookie_dome(
-    "Cookie_Matcha", radius=0.365, height=0.295, seed=4.7,
-    mat=MAT["matcha"], half_mode="full", crinkle_amp=0.058
+    "Cookie_Matcha", radius=0.372, height=0.305, seed=4.7,
+    mat=MAT["matcha"], half_mode="full", crinkle_amp=0.076
 )
 matcha_chunks = build_choc_discs(
     "Matcha_WhiteChoc", cookie_matcha,
     [
-        (0.06,  25, 0.068, 0.058, 0.036),
-        (0.18, 118, 0.064, 0.052, 0.032),
-        (0.16, 222, 0.070, 0.056, 0.034),
-        (0.22, 312, 0.060, 0.050, 0.030),
-        (0.09, 185, 0.056, 0.048, 0.028),
-        (0.24,  58, 0.054, 0.046, 0.028),
-        (0.19, 275, 0.052, 0.044, 0.028),
+        (0.05,  22, 0.070, 0.056, 0.038),
+        (0.17, 112, 0.064, 0.050, 0.034),
+        (0.16, 224, 0.072, 0.054, 0.036),
+        (0.22, 310, 0.062, 0.048, 0.032),
+        (0.10, 178, 0.056, 0.046, 0.030),
+        (0.24,  58, 0.054, 0.044, 0.030),
+        (0.20, 272, 0.052, 0.044, 0.030),
+        (0.26, 148, 0.048, 0.040, 0.026),
+        (0.12, 342, 0.050, 0.042, 0.028),
     ],
-    MAT["white_choc"], height_offset=-0.006, angular=True
+    MAT["white_choc"], height_offset=-0.010, angular=True
 )
 matcha_chunks.parent = cookie_matcha
 cookie_matcha.location = Vector((-0.80, 0.04, 0.070))
 cookie_matcha.rotation_euler = Euler((math.radians(4), math.radians(3), math.radians(16)), "XYZ")
 
-# Companion 2: Red Velvet Crinkle + Cream Cheese Rosette (Right at x = +0.80)
+# Companion 2: Red Velvet Crinkle + Cream Cheese Rosette + Velvet Crumbs (Right at x = +0.80)
 cookie_rv = build_sculpted_cookie_dome(
-    "Cookie_RedVelvet", radius=0.365, height=0.285, seed=8.2,
-    mat=MAT["red_velvet"], half_mode="full", crinkle_amp=0.054
+    "Cookie_RedVelvet", radius=0.372, height=0.295, seed=8.2,
+    mat=MAT["red_velvet"], half_mode="full", crinkle_amp=0.074
 )
 rv_frosting = build_frosting_swirl("RedVelvet_Frosting", cookie_rv, MAT["frosting"])
 rv_frosting.parent = cookie_rv
+rv_crumbs = build_choc_discs(
+    "RedVelvet_Crumbs", rv_frosting,
+    [
+        (0.04,  30, 0.022, 0.018, 0.014),
+        (0.09, 135, 0.020, 0.016, 0.013),
+        (0.11, 245, 0.024, 0.019, 0.014),
+        (0.06, 315, 0.018, 0.015, 0.012),
+        (0.14,  75, 0.020, 0.017, 0.013),
+        (0.13, 195, 0.019, 0.015, 0.012),
+    ],
+    MAT["red_velvet"], height_offset=-0.002, angular=True
+)
+rv_crumbs.parent = cookie_rv
 cookie_rv.location = Vector((0.80, 0.04, 0.070))
 cookie_rv.rotation_euler = Euler((math.radians(4), math.radians(-3), math.radians(-14)), "XYZ")
 
@@ -833,24 +862,28 @@ for child in (liner_c, liner_l, liner_r, cookie_matcha, cookie_rv):
 # Group 04: Molten Eggless Ganache Heart
 core_gooey = build_gooey_core()
 
-# Group 03: Hero 100g Crinkled Brown Butter Cookie Crown + Melted Chocolate Discs
+# Group 03: Hero 100g Crinkled Brown Butter Cookie Crown + Melted Couverture Pools & Embedded Chunks
 cookie_hero_top = build_sculpted_cookie_dome(
-    "Cookie_Hero_Top", radius=0.440, height=0.255, seed=2.4,
-    mat=MAT["cookie_hero"], half_mode="top", crinkle_amp=0.068
+    "Cookie_Hero_Top", radius=0.448, height=0.268, seed=2.4,
+    mat=MAT["cookie_hero"], half_mode="top", crinkle_amp=0.088
 )
+# Mix of glossy melted couverture puddles + chunky semi-submerged chocolate blocks
 cookie_discs = build_choc_discs(
     "Cookie_Discs", cookie_hero_top,
     [
-        (0.07,  18, 0.098, 0.092, 0.028),
-        (0.20, 108, 0.092, 0.086, 0.025),
-        (0.18, 212, 0.095, 0.088, 0.026),
-        (0.24, 318, 0.084, 0.078, 0.024),
-        (0.26,  62, 0.076, 0.072, 0.023),
-        (0.14, 162, 0.070, 0.066, 0.022),
-        (0.25, 258, 0.074, 0.070, 0.023),
-        (0.04, 290, 0.064, 0.060, 0.020),
+        (0.06,  16, 0.104, 0.090, 0.026),
+        (0.19, 108, 0.094, 0.082, 0.024),
+        (0.17, 214, 0.098, 0.084, 0.025),
+        (0.24, 318, 0.084, 0.074, 0.024),
+        (0.27,  64, 0.078, 0.066, 0.023),
+        (0.13, 160, 0.070, 0.060, 0.022),
+        (0.26, 258, 0.076, 0.066, 0.023),
+        (0.05, 290, 0.062, 0.054, 0.022),
+        (0.31, 140, 0.058, 0.048, 0.024),
+        (0.30,  18, 0.056, 0.046, 0.022),
+        (0.29, 205, 0.052, 0.044, 0.022),
     ],
-    MAT["choc_discs"], height_offset=-0.008, angular=False
+    MAT["choc_discs"], height_offset=-0.011, angular=False
 )
 cookie_discs.parent = cookie_hero_top
 cookie_hero_top.location = Vector((0.0, 0.0, 0.212))

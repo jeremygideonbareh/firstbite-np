@@ -98,12 +98,12 @@ function animateHeroEntrance() {
     ease: 'expo.out',
     clearProps: 'transform,opacity',
   });
-  gsap.from('#hero .hero__script, #hero .hero__bottom-right', {
-    y: 22,
+  gsap.from('#hero .hero__tagline, #hero .hero__footer', {
+    y: 18,
     opacity: 0,
-    duration: 0.72,
+    duration: 0.68,
     stagger: 0.1,
-    delay: 0.16,
+    delay: 0.14,
     ease: 'power3.out',
     clearProps: 'transform,opacity',
   });
@@ -114,10 +114,6 @@ function animateHeroEntrance() {
     ease: 'power3.out',
     clearProps: 'transform,opacity',
   });
-  const flourish = document.querySelector('.script-flourish path');
-  if (flourish) {
-    gsap.fromTo(flourish, { strokeDashoffset: 220 }, { strokeDashoffset: 0, duration: 0.9, delay: 0.35, ease: 'power2.out' });
-  }
 }
 
 function initCursorAndMagnetics() {
@@ -243,43 +239,43 @@ function initScrollStory() {
   }
 
   // ---- CONTINUOUS EDITORIAL COPY CHOREOGRAPHY SYNCED TO SINGLE 3D TRACK ----
-  // Hero corner copy fades completely out BEFORE bottom card reaches the fixed 3D box (zero ghost overlap!)
-  gsap.to('#hero .hero__top-left, #hero .hero__bottom-right', {
-    y: -24,
+  // Hero minimal header & footer fade cleanly out as you begin scrolling into Unveil
+  gsap.to('#hero .hero__header, #hero .hero__footer', {
+    y: -18,
     opacity: 0,
     ease: 'power1.out',
     scrollTrigger: {
       trigger: '#hero',
       start: 'top top',
-      end: 'bottom 64%',
+      end: 'bottom 58%',
       scrub: 0.35,
     },
   });
 
-  // Single timeline for Unveil copy (delays enter until Hero has cleared; crisp rhythmic handoff!)
+  // Single timeline for Unveil editorial column (zero overlap with Right-Lane 3D box!)
   const unveilTl = gsap.timeline({
     scrollTrigger: {
       trigger: '#unveil',
-      start: 'top 26%',
-      end: 'bottom 60%',
-      scrub: 0.45,
+      start: 'top 30%',
+      end: 'bottom 58%',
+      scrub: 0.4,
     },
   });
   unveilTl
-    .fromTo('#unveil .unveil__top-left, #unveil .unveil__bottom-right',
+    .fromTo('#unveil .unveil__col',
       { y: 18, opacity: 0 },
       { y: 0, opacity: 1, duration: 0.14, ease: 'power2.out' }
     )
-    .to('#unveil .unveil__top-left, #unveil .unveil__bottom-right', { y: 0, opacity: 1, duration: 0.70 })
-    .to('#unveil .unveil__top-left, #unveil .unveil__bottom-right', { y: -18, opacity: 0, duration: 0.16, ease: 'power2.in' });
+    .to('#unveil .unveil__col', { y: 0, opacity: 1, duration: 0.70 })
+    .to('#unveil .unveil__col', { y: -18, opacity: 0, duration: 0.16, ease: 'power2.in' });
 
-  // Single timeline for Anatomy HUD (fades in cleanly once pinned at top — never half-clipped at bottom!)
+  // Single timeline for Anatomy HUD (fades in cleanly once pinned at top — never clipped!)
   const anatTl = gsap.timeline({
     scrollTrigger: {
       trigger: '#anatomy',
       start: 'top 22%',
-      end: 'bottom 82%',
-      scrub: 0.45,
+      end: 'bottom 80%',
+      scrub: 0.4,
     },
   });
   anatTl
@@ -319,18 +315,18 @@ function initScrollStory() {
     });
   });
 
-  // ---- SECTION 5: Scrubbed Editorial Statement + Counters ----
+  // ---- SECTION 5: Scrubbed Editorial Statement + Counters (finishes early so text is NEVER faded/hidden!) ----
   const words = gsap.utils.toArray('#statement-text > span');
   if (words.length) {
     gsap.to(words, {
       opacity: 1,
-      stagger: 0.05,
+      stagger: 0.04,
       ease: 'none',
       scrollTrigger: {
         trigger: '#promise',
-        start: 'top 76%',
-        end: 'center 42%',
-        scrub: 0.6,
+        start: 'top 86%',
+        end: 'top 34%',
+        scrub: 0.45,
       },
     });
   }
@@ -470,26 +466,19 @@ function initScrollStory() {
     });
   });
 
-  // Mobile quick bar appears cleanly AFTER #hero and hides during #customizer & #footer so CTAs are never covered!
+  // Mobile quick bar appears cleanly from #promise through #delivery (NEVER crowds 3D story chapters or #footer!)
   const mobileBar = document.getElementById('mobile-bar');
   if (mobileBar) {
-    let pastHero = false;
-    let inCust = false;
+    let inEditorial = false;
     let inFooter = false;
     const syncMobBar = () => {
-      mobileBar.classList.toggle('is-hidden', !pastHero || inCust || inFooter);
+      mobileBar.classList.toggle('is-hidden', !inEditorial || inFooter);
     };
     ScrollTrigger.create({
-      trigger: '#hero',
-      start: 'bottom 78%',
-      onEnter: () => { pastHero = true; syncMobBar(); },
-      onLeaveBack: () => { pastHero = false; syncMobBar(); },
-    });
-    ScrollTrigger.create({
-      trigger: '#customizer',
-      start: 'top 72%',
-      end: 'bottom 60%',
-      onToggle: (self) => { inCust = self.isActive; syncMobBar(); },
+      trigger: '#promise',
+      start: 'top 75%',
+      onEnter: () => { inEditorial = true; syncMobBar(); },
+      onLeaveBack: () => { inEditorial = false; syncMobBar(); },
     });
     ScrollTrigger.create({
       trigger: '#footer',
