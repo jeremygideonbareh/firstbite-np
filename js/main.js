@@ -3,9 +3,8 @@
  * Live 3D Box Customizer, Accessible Enquiry Tray & Motion Toggle.
  */
 
-// Shared Scroll Progress Object (only numbers written here; scene.js reads & damps every frame)
-const P = { unveil: 0, anatomy: 0, reform: 0, exit: 0 };
-window.FB_P = P;
+// Single continuous master scroll coordinate shared with js/scene.js
+window.FB_SCROLL_Y = window.scrollY || 0;
 
 const isTouch = document.documentElement.classList.contains('touch');
 const isMotionOff = () => document.documentElement.classList.contains('motion-off');
@@ -185,10 +184,18 @@ function initScrollStory() {
       smoothWheel: true,
       syncTouch: false,
     });
-    lenis.on('scroll', ScrollTrigger.update);
+    lenis.on('scroll', (e) => {
+      window.FB_SCROLL_Y = e.scroll;
+      ScrollTrigger.update();
+    });
     gsap.ticker.add((time) => { lenis.raf(time * 1000); });
     gsap.ticker.lagSmoothing(0);
   }
+
+  // Keep master scroll coordinate synced on native touch/programmatic scroll too!
+  window.addEventListener('scroll', () => {
+    window.FB_SCROLL_Y = window.scrollY;
+  }, { passive: true });
 
   // Smooth anchor scrolling
   document.querySelectorAll('a[href^="#"]').forEach((link) => {
@@ -235,46 +242,81 @@ function initScrollStory() {
     return;
   }
 
-  // ---- BEAT 2: Act I Untie & Unveil ----
-  ScrollTrigger.create({
-    trigger: '#unveil',
-    start: 'top top',
-    end: 'bottom bottom',
-    onUpdate: (self) => { P.unveil = self.progress; },
+  // ---- CONTINUOUS EDITORIAL COPY CHOREOGRAPHY SYNCED TO SINGLE 3D TRACK ----
+  // Hero corner copy fades completely out BEFORE bottom card reaches the fixed 3D box (zero ghost overlap!)
+  gsap.to('#hero .hero__top-left, #hero .hero__bottom-right', {
+    y: -24,
+    opacity: 0,
+    ease: 'power1.out',
+    scrollTrigger: {
+      trigger: '#hero',
+      start: 'top top',
+      end: 'bottom 64%',
+      scrub: 0.35,
+    },
   });
 
-  // ---- BEAT 3: Act II Calm Architectural Anatomy ----
-  const anatomyTrigger = ScrollTrigger.create({
-    trigger: '#anatomy',
-    start: 'top top',
-    end: 'bottom bottom',
-    onUpdate: (self) => { P.anatomy = self.progress; },
+  // Single timeline for Unveil copy (delays enter until Hero has fully cleared; zero seam crowding!)
+  const unveilTl = gsap.timeline({
+    scrollTrigger: {
+      trigger: '#unveil',
+      start: 'top 30%',
+      end: 'bottom 64%',
+      scrub: 0.45,
+    },
   });
+  unveilTl
+    .fromTo('#unveil .unveil__top-left, #unveil .unveil__bottom-right',
+      { y: 18, opacity: 0 },
+      { y: 0, opacity: 1, duration: 0.14, ease: 'power2.out' }
+    )
+    .to('#unveil .unveil__top-left, #unveil .unveil__bottom-right', { y: 0, opacity: 1, duration: 0.70 })
+    .to('#unveil .unveil__top-left, #unveil .unveil__bottom-right', { y: -18, opacity: 0, duration: 0.16, ease: 'power2.in' });
 
-  // Clickable Index 01–06 buttons jump smoothly straight to that layer's scroll offset
+  // Single timeline for Anatomy HUD (fades in cleanly once pinned at top — never half-clipped at bottom!)
+  const anatTl = gsap.timeline({
+    scrollTrigger: {
+      trigger: '#anatomy',
+      start: 'top 18%',
+      end: 'bottom 84%',
+      scrub: 0.45,
+    },
+  });
+  anatTl
+    .fromTo('#anatomy .anatomy__hud',
+      { opacity: 0, y: 14 },
+      { opacity: 1, y: 0, duration: 0.11, ease: 'power2.out' }
+    )
+    .to('#anatomy .anatomy__hud', { opacity: 1, y: 0, duration: 0.77 })
+    .to('#anatomy .anatomy__hud', { opacity: 0, y: -14, duration: 0.12, ease: 'power2.in' });
+
+  // Customizer panel arrives smoothly AFTER the 3D box has already cleared into the right lane
+  gsap.fromTo('#customizer .customizer__panel',
+    { opacity: 0, y: 24 },
+    {
+      opacity: 1,
+      y: 0,
+      ease: 'power2.out',
+      scrollTrigger: {
+        trigger: '#customizer',
+        start: 'top 68%',
+        end: 'top 28%',
+        scrub: 0.4,
+      },
+    }
+  );
+
+  // Clickable Index 01–06 buttons jump smoothly to the exact measured landmark slice!
   document.querySelectorAll('#anatomy-index .idx-item').forEach((btn) => {
     btn.addEventListener('click', () => {
       const idx = Number(btn.dataset.layer || 0);
-      const targetScroll = anatomyTrigger.start + ((idx + 0.5) / 6) * (anatomyTrigger.end - anatomyTrigger.start);
+      const lm = window.FB_LM;
+      const startY = lm ? lm.yAnatIn : document.getElementById('anatomy').offsetTop;
+      const endY = lm ? lm.yAnatOut : (startY + document.getElementById('anatomy').offsetHeight - window.innerHeight);
+      const targetScroll = startY + ((idx + 0.5) / 6) * (endY - startY);
       if (lenis) lenis.scrollTo(targetScroll);
       else window.scrollTo({ top: targetScroll, behavior: 'smooth' });
     });
-  });
-
-  // ---- BEAT 4: Act III Re-Form & Customizer ----
-  ScrollTrigger.create({
-    trigger: '#customizer',
-    start: 'top bottom',
-    end: 'top top',
-    onUpdate: (self) => { P.reform = self.progress; },
-  });
-
-  // Smooth 3D canvas fade-out as visitor scrolls from #customizer into #promise photography
-  ScrollTrigger.create({
-    trigger: '#promise',
-    start: 'top 92%',
-    end: 'top 25%',
-    onUpdate: (self) => { P.exit = self.progress; },
   });
 
   // ---- SECTION 5: Scrubbed Editorial Statement + Counters ----
@@ -428,19 +470,26 @@ function initScrollStory() {
     });
   });
 
-  // Mobile quick bar appears cleanly AFTER #hero and hides when #footer enters!
+  // Mobile quick bar appears cleanly AFTER #hero and hides during #customizer & #footer so CTAs are never covered!
   const mobileBar = document.getElementById('mobile-bar');
   if (mobileBar) {
     let pastHero = false;
+    let inCust = false;
     let inFooter = false;
     const syncMobBar = () => {
-      mobileBar.classList.toggle('is-hidden', !pastHero || inFooter);
+      mobileBar.classList.toggle('is-hidden', !pastHero || inCust || inFooter);
     };
     ScrollTrigger.create({
       trigger: '#hero',
       start: 'bottom 78%',
       onEnter: () => { pastHero = true; syncMobBar(); },
       onLeaveBack: () => { pastHero = false; syncMobBar(); },
+    });
+    ScrollTrigger.create({
+      trigger: '#customizer',
+      start: 'top 72%',
+      end: 'bottom 60%',
+      onToggle: (self) => { inCust = self.isActive; syncMobBar(); },
     });
     ScrollTrigger.create({
       trigger: '#footer',

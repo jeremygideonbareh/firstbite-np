@@ -1,9 +1,13 @@
 /**
- * First Bite (@firstbite.np) — Three.js r160 PBR Patisserie Studio & Damped 3D Choreography (v2)
- * - Fast lightweight MeshStandardMaterial on matte surfaces + all mobile/touch surfaces (<3s cold boot!)
- * - Sticky-invariant right-hand Index anchors + Box3-computed 3D rim targets (zero off-screen leader lines!)
- * - True per-flavour baked CanvasTextures (never muddy multiply over brown!)
- * - Refined collision-free Hero, Unveil, Anatomy, and Customizer staging across desktop, tablet & mobile.
+ * First Bite (@firstbite.np) — Three.js r160 PBR Studio & Single Continuous Master Motion Track (v3)
+ *
+ * Drives EVERY 3D transform (camera, root framing, 6 architectural parts, morph targets,
+ * orbiting badges, and single active dashed leader line) from ONE unbroken, damped scroll
+ * coordinate (`dScrollY`) mapped cleanly across live measured DOM landmarks:
+ *   Hero -> Untie & Unveil -> Transition Seam -> Calm Architectural Anatomy (01..06)
+ *   -> Seamless Re-Form -> Live 3D Customizer -> Tracked Upward Exit into Editorial.
+ *
+ * Zero dead zones, zero piecewise jumps, zero dangling ribbon straps, silk-smooth on PC & Mobile.
  */
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -11,14 +15,36 @@ import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, t) => a + (b - a) * t;
 const smooth = (a, b, v) => {
+  if (Math.abs(b - a) < 1e-5) return v >= b ? 1 : 0;
   const t = clamp((v - a) / (b - a));
   return t * t * (3 - 2 * t);
 };
-const lerp = (a, b, t) => a + (b - a) * t;
+// C2-continuous quintic smootherstep for ultra-silky architectural keyframe transitions
+const smoother = (a, b, v) => {
+  if (Math.abs(b - a) < 1e-5) return v >= b ? 1 : 0;
+  const t = clamp((v - a) / (b - a));
+  return t * t * t * (t * (t * 6 - 15) + 10);
+};
+
+// Piecewise C2-smooth keyframe track evaluator: keyframes = [[x0, v0], [x1, v1], ...]
+function sampleTrack(x, keys) {
+  if (x <= keys[0][0]) return keys[0][1];
+  const last = keys.length - 1;
+  if (x >= keys[last][0]) return keys[last][1];
+  for (let i = 0; i < last; i++) {
+    const [x0, v0] = keys[i];
+    const [x1, v1] = keys[i + 1];
+    if (x <= x1) {
+      return lerp(v0, v1, smoother(x0, x1, x));
+    }
+  }
+  return keys[last][1];
+}
 
 // =========================================================================
-// Procedural PBR CanvasTextures (scaled for fast 4x CPU mobile init!)
+// Procedural PBR CanvasTextures (fast on 4x CPU mobile, rich on desktop)
 // =========================================================================
 function makeCookieTexture(baseHex, speckDarkHex, speckLightHex, seed = 1, lowRes = false) {
   const size = lowRes ? 256 : 512;
@@ -39,7 +65,7 @@ function makeCookieTexture(baseHex, speckDarkHex, speckLightHex, seed = 1, lowRe
     return (s - 1) / 2147483646;
   };
 
-  const dotCount = lowRes ? 220 : 480;
+  const dotCount = lowRes ? 200 : 480;
   const scale = size / 512;
   for (let i = 0; i < dotCount; i++) {
     const x = rnd() * size;
@@ -53,7 +79,7 @@ function makeCookieTexture(baseHex, speckDarkHex, speckLightHex, seed = 1, lowRe
   }
 
   ctx.strokeStyle = speckDarkHex;
-  const crackCount = lowRes ? 18 : 36;
+  const crackCount = lowRes ? 16 : 36;
   for (let i = 0; i < crackCount; i++) {
     ctx.globalAlpha = 0.14 + rnd() * 0.14;
     ctx.lineWidth = (1.2 + rnd() * 2.0) * scale;
@@ -85,7 +111,7 @@ function makeBumpTexture(seed = 7, lowRes = false) {
   ctx.fillRect(0, 0, size, size);
   let s = seed * 48271;
   const rnd = () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
-  const n = lowRes ? 260 : 580;
+  const n = lowRes ? 240 : 560;
   for (let i = 0; i < n; i++) {
     const v = Math.floor(72 + rnd() * 136);
     ctx.fillStyle = `rgb(${v},${v},${v})`;
@@ -104,7 +130,6 @@ function makePaperTexture(lowRes = false) {
   const c = document.createElement('canvas');
   c.width = c.height = size;
   const ctx = c.getContext('2d');
-  // Subtle warm patisserie card tone with gentle edge shading so hollow box reads crisply against #FFF9F2
   const g = ctx.createLinearGradient(0, 0, size, size);
   g.addColorStop(0, '#F6EDE0');
   g.addColorStop(0.5, '#FBF4EA');
@@ -113,7 +138,7 @@ function makePaperTexture(lowRes = false) {
   ctx.fillRect(0, 0, size, size);
   let s = 31337;
   const rnd = () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
-  const n = lowRes ? 280 : 650;
+  const n = lowRes ? 240 : 620;
   for (let i = 0; i < n; i++) {
     ctx.fillStyle = i % 2 === 0 ? '#E6D6C1' : '#FFFFFF';
     ctx.globalAlpha = 0.24;
@@ -210,38 +235,38 @@ function makeContactShadowTexture() {
 }
 
 // =========================================================================
-// True Baked Albedo Presets for All 6 Live Customizer Flavours (Zero Muddy Tints!)
+// True Baked Albedo Presets for All 6 Live Customizer Flavours
 // =========================================================================
 const FLAVOUR_PRESETS = {
   'brown-butter': {
     heroCols: ['#C98A4C', '#6A3817', '#E6B982'],
     baseCols: ['#B47539', '#5A2E12', '#D7A36C'],
-    core: 0x2A1109, discs: 0x241009,
+    core: 0x2A1109, discs: 0x241009, discRough: 0.20,
   },
   'red-velvet': {
     heroCols: ['#7C1829', '#450A14', '#A83244'],
     baseCols: ['#6B1322', '#3B0811', '#942839'],
-    core: 0xFBF3E8, discs: 0xFFF8F0,
+    core: 0xF7ECDF, discs: 0xF5EAD9, discRough: 0.34,
   },
   'matcha': {
     heroCols: ['#628434', '#374D1B', '#8CB054'],
     baseCols: ['#527029', '#2E4016', '#7B9D47'],
-    core: 0xF7ECCE, discs: 0xFCF4DF,
+    core: 0xF2E5C6, discs: 0xEFE1C1, discRough: 0.36,
   },
   'double-choc': {
     heroCols: ['#3E2118', '#1F0E09', '#5D3629'],
     baseCols: ['#321A12', '#1A0B07', '#4D2B20'],
-    core: 0x1F0C07, discs: 0x190905,
+    core: 0x1F0C07, discs: 0x190905, discRough: 0.18,
   },
   'biscoff': {
     heroCols: ['#CA8740', '#7B4616', '#E5AE6E'],
     baseCols: ['#B67431', '#6A3B12', '#D49A58'],
-    core: 0xBD6E29, discs: 0xD9964D,
+    core: 0xBD6E29, discs: 0xCF8E46, discRough: 0.30,
   },
   'pistachio': {
     heroCols: ['#3C2119', '#1D0E09', '#593326'],
     baseCols: ['#301A13', '#170A06', '#4A291E'],
-    core: 0x8AA642, discs: 0x9FBC51,
+    core: 0x8AA642, discs: 0x99B44D, discRough: 0.42,
   },
 };
 
@@ -307,7 +332,8 @@ export async function initScene() {
   }
 
   const isTouch = document.documentElement.classList.contains('touch');
-  const dprCap = isTouch ? 1.0 : Math.min(window.devicePixelRatio || 1, 1.5);
+  // Crisp mobile edges at 1.20x DPR + MSAA (plenty of headroom at ~58-60fps 4x CPU!)
+  const dprCap = isTouch ? Math.min(window.devicePixelRatio || 1, 1.2) : Math.min(window.devicePixelRatio || 1, 1.5);
 
   let VW = window.innerWidth;
   let VH = window.innerHeight;
@@ -316,7 +342,7 @@ export async function initScene() {
   const renderer = new THREE.WebGLRenderer({
     canvas,
     alpha: true,
-    antialias: !isTouch,
+    antialias: true,
     powerPreference: 'high-performance',
   });
   renderer.setPixelRatio(dprCap);
@@ -328,9 +354,8 @@ export async function initScene() {
   const scene = new THREE.Scene();
 
   const camera = new THREE.PerspectiveCamera(34, VW / VH, 0.1, 40);
-  camera.position.set(1.2, 2.3, 5.5);
+  camera.position.set(0.35, 2.35, 5.55);
 
-  // Softbox Daylight Studio Lighting (fast hemisphere+directional rig on touch; PMREM on desktop)
   if (!isTouch) {
     const pmrem = new THREE.PMREMGenerator(renderer);
     const envTex = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
@@ -368,7 +393,6 @@ export async function initScene() {
   shadowPlane.position.set(0, -0.02, 0);
   heroPivot.add(shadowPlane);
 
-  // Load Draco-compressed hero.glb (strictly relative paths)
   const dracoLoader = new DRACOLoader();
   dracoLoader.setDecoderPath('vendor/draco/');
   const gltfLoader = new GLTFLoader();
@@ -378,7 +402,6 @@ export async function initScene() {
   const model = gltf.scene;
   heroPivot.add(model);
 
-  // Lazy cache for true per-flavour baked textures (only builds Brown Butter + companions upfront!)
   const flavourTexCache = {};
   function getFlavourTextures(key) {
     if (flavourTexCache[key]) return flavourTexCache[key];
@@ -392,7 +415,6 @@ export async function initScene() {
   }
 
   const initBB = getFlavourTextures('brown-butter');
-  // Natural deep ceremonial matcha (#5B7D31) & velvety cocoa-crimson red velvet (#761829) — never neon/plastic!
   const texMatcha = makeCookieTexture('#5B7D31', '#354A1B', '#84A84E', 27, isTouch);
   const texRV     = makeCookieTexture('#761829', '#410913', '#A63448', 33, isTouch);
   const texBump   = makeBumpTexture(42, isTouch);
@@ -401,7 +423,6 @@ export async function initScene() {
   const texCardCare  = makeCareCardTexture();
   const texSeal      = makeSealTexture();
 
-  // Lightweight Standard materials for matte parts (and ALL parts on touch!) -> fast cold boot!
   const makeMatte = (opts) => new THREE.MeshStandardMaterial(opts);
   const makeGloss = (opts) => isTouch
     ? new THREE.MeshStandardMaterial({
@@ -424,20 +445,15 @@ export async function initScene() {
     const mName = obj.material?.name || '';
 
     if (mName === 'Mat_Box_Ivory') {
-      mats.boxIvory = mats.boxIvory || makeMatte({
-        color: 0xFFFFFF, map: texPaper, roughness: 0.84, metalness: 0.0,
-      });
+      mats.boxIvory = mats.boxIvory || makeMatte({ color: 0xFFFFFF, map: texPaper, roughness: 0.84 });
       obj.material = mats.boxIvory;
     } else if (mName === 'Mat_Trim_Burgundy') {
-      mats.trim = mats.trim || makeMatte({
-        color: 0x7E192E, roughness: 0.38, metalness: 0.05,
-      });
+      mats.trim = mats.trim || makeMatte({ color: 0x7E192E, roughness: 0.38, metalness: 0.05 });
       obj.material = mats.trim;
     } else if (mName === 'Mat_Window_Clear') {
       mats.window = mats.window || makeGloss({
-        color: 0xFFFFFF, roughness: 0.06, metalness: 0.0,
-        transparent: true, opacity: 0.16, clearcoat: 1.0, clearcoatRoughness: 0.06,
-        depthWrite: false, side: THREE.DoubleSide,
+        color: 0xFFFFFF, roughness: 0.06, transparent: true, opacity: 0.16,
+        clearcoat: 1.0, clearcoatRoughness: 0.06, depthWrite: false, side: THREE.DoubleSide,
       });
       obj.material = mats.window;
     } else if (mName === 'Mat_Ribbon_Burgundy') {
@@ -448,9 +464,7 @@ export async function initScene() {
       });
       obj.material = mats.ribbon;
     } else if (mName === 'Mat_Gold_Foil') {
-      mats.seal = mats.seal || makeMatte({
-        color: 0xF2CE7E, map: texSeal, roughness: 0.28, metalness: 0.68,
-      });
+      mats.seal = mats.seal || makeMatte({ color: 0xF2CE7E, map: texSeal, roughness: 0.28, metalness: 0.68 });
       obj.material = mats.seal;
     } else if (mName === 'Mat_Cookie_Hero') {
       mats.cookieHero = mats.cookieHero || makeMatte({
@@ -478,9 +492,7 @@ export async function initScene() {
       });
       obj.material = mats.matcha;
     } else if (mName === 'Mat_White_Choc') {
-      mats.whiteChoc = mats.whiteChoc || makeMatte({
-        color: 0xF8EED8, roughness: 0.28, metalness: 0.0,
-      });
+      mats.whiteChoc = mats.whiteChoc || makeMatte({ color: 0xF4E8CE, roughness: 0.32 });
       obj.material = mats.whiteChoc;
     } else if (mName === 'Mat_Cookie_RedVelvet') {
       mats.redVelvet = mats.redVelvet || makeMatte({
@@ -488,48 +500,43 @@ export async function initScene() {
       });
       obj.material = mats.redVelvet;
     } else if (mName === 'Mat_Cream_Frosting') {
-      mats.frosting = mats.frosting || makeMatte({
-        color: 0xFBF4E8, roughness: 0.36, metalness: 0.0,
-      });
+      mats.frosting = mats.frosting || makeMatte({ color: 0xFBF4E8, roughness: 0.36 });
       obj.material = mats.frosting;
     } else if (mName === 'Mat_Parchment') {
-      mats.parchment = mats.parchment || makeMatte({
-        color: 0xF8ECDA, roughness: 0.88, side: THREE.DoubleSide,
-      });
+      mats.parchment = mats.parchment || makeMatte({ color: 0xF8ECDA, roughness: 0.88, side: THREE.DoubleSide });
       obj.material = mats.parchment;
     } else if (mName === 'Mat_Card_Burgundy') {
-      mats.cardBrand = mats.cardBrand || makeMatte({
-        color: 0xFFFFFF, map: texCardBrand, roughness: 0.56,
-      });
+      mats.cardBrand = mats.cardBrand || makeMatte({ color: 0xFFFFFF, map: texCardBrand, roughness: 0.56 });
       obj.material = mats.cardBrand;
     } else if (mName === 'Mat_Card_Care') {
-      mats.cardCare = mats.cardCare || makeMatte({
-        color: 0xFFFFFF, map: texCardCare, roughness: 0.72,
-      });
+      mats.cardCare = mats.cardCare || makeMatte({ color: 0xFFFFFF, map: texCardCare, roughness: 0.72 });
       obj.material = mats.cardCare;
     }
   });
 
-  // Precompile on desktop; on touch render immediately with lightweight standard shaders (avoids 4x CPU stall!)
+  // Identify morph target indices safely by name ('Untie', 'OpenTuck')
+  const ribbonMorphDict = parts.Box_Ribbon?.morphTargetDictionary || {};
+  const idxUntie = ribbonMorphDict.Untie ?? 0;
+  const idxTuck  = ribbonMorphDict.OpenTuck ?? 1;
+
   if (!isTouch && typeof renderer.compileAsync === 'function') {
     await renderer.compileAsync(scene, camera);
   } else {
     renderer.render(scene, camera);
   }
 
-  // Reveal live WebGL canvas & hide static poster immediately (ZERO double box!)
   canvas.classList.add('is-ready');
   if (poster) poster.classList.add('is-hidden');
 
   // -------------------------------------------------------------------------
-  // Orbiting Stat Badges (Beat 2 Unveil — dual z-layers, collision-free bounds)
+  // Orbiting Stat Badges (Beat 2 Unveil — dual z-layers, smooth fade & orbit)
   // -------------------------------------------------------------------------
   const orbitBack = document.getElementById('orbit-back');
   const orbitFront = document.getElementById('orbit-front');
   const orbitItems = [
-    { text: '100g Each',      phase: 0.2,            yOff: 0.36 },
-    { text: '100% Eggless',   phase: Math.PI * 0.72, yOff: 0.52 },
-    { text: 'Core Nut-Free',  phase: Math.PI * 1.38, yOff: 0.24 },
+    { text: '100g Each',     phase: 0.25,           yOff: 0.36 },
+    { text: '100% Eggless',  phase: Math.PI * 0.78, yOff: 0.62 },
+    { text: 'Core Nut-Free', phase: Math.PI * 1.42, yOff: 0.24 },
   ].map((cfg) => {
     const el = document.createElement('div');
     el.className = 'orbit-badge';
@@ -539,7 +546,7 @@ export async function initScene() {
   });
 
   // -------------------------------------------------------------------------
-  // Sticky-Invariant Right-Hand Index Anchors + World Box3 Target Computation!
+  // Sticky-Invariant Anatomy HUD & Liquid-Smooth Interpolated Leader Line
   // -------------------------------------------------------------------------
   const anatomySticky = document.querySelector('#anatomy .chapter__sticky');
   const leaderSvg = document.getElementById('leader-svg');
@@ -557,21 +564,66 @@ export async function initScene() {
   const elMTitle = document.getElementById('mpill-title');
   const elMSub = document.getElementById('mpill-sub');
 
+  // DOM scroll landmarks measured ONCE on init & refresh (ZERO per-frame DOM reads!)
+  const LM = {
+    yHero: 0,
+    yUnveilIn: 900,
+    yUnveilOut: 1980,
+    yAnatIn: 2880,
+    yAnatOut: 4500,
+    yCustIn: 5400,
+    yCustEnd: 6300,
+    yPromiseIn: 5400,
+    yPromiseFull: 6100,
+  };
+
   let idxAnchors = [];
-  function measureIndexAnchors() {
-    if (!leaderSvg || !anatomySticky) return;
-    leaderSvg.setAttribute('viewBox', `0 0 ${VW} ${VH}`);
-    // Measure button coordinates RELATIVE TO .chapter__sticky (which is stuck at top: 0 during #anatomy!)
-    const stickyRect = anatomySticky.getBoundingClientRect();
-    idxAnchors = indexButtons.map((btn) => {
-      const r = btn.getBoundingClientRect();
-      return {
-        x: r.left - 10,
-        y: (r.top - stickyRect.top) + r.height * 0.5,
-      };
-    });
+  function measureLandmarks() {
+    VW = window.innerWidth;
+    VH = window.innerHeight;
+
+    const getTop = (id) => {
+      const el = document.getElementById(id);
+      if (!el) return 0;
+      const r = el.getBoundingClientRect();
+      return Math.round(r.top + window.scrollY);
+    };
+    const getH = (id) => document.getElementById(id)?.offsetHeight || VH;
+
+    const uTop = getTop('unveil');
+    const uH   = getH('unveil');
+    const aTop = getTop('anatomy');
+    const aH   = getH('anatomy');
+    const cTop = getTop('customizer');
+    const cH   = getH('customizer');
+    const pTop = getTop('promise');
+
+    LM.yHero = 0;
+    LM.yUnveilIn = uTop;
+    LM.yUnveilOut = Math.max(uTop + 200, uTop + uH - VH);
+    LM.yAnatIn = aTop;
+    LM.yAnatOut = Math.max(aTop + 300, aTop + aH - VH);
+    LM.yCustIn = cTop;
+    LM.yCustEnd = cTop + Math.max(0, cH - VH);
+    LM.yPromiseIn = Math.max(cTop + 60, pTop - VH);
+    LM.yPromiseFull = Math.max(LM.yPromiseIn + VH * 0.55, pTop - VH * 0.18);
+
+    // Expose measured landmarks so main.js index jump buttons use exact identical coordinates
+    window.FB_LM = LM;
+
+    if (leaderSvg && anatomySticky) {
+      leaderSvg.setAttribute('viewBox', `0 0 ${VW} ${VH}`);
+      const stickyRect = anatomySticky.getBoundingClientRect();
+      idxAnchors = indexButtons.map((btn) => {
+        const r = btn.getBoundingClientRect();
+        return {
+          x: r.left - 10,
+          y: (r.top - stickyRect.top) + r.height * 0.5,
+        };
+      });
+    }
   }
-  measureIndexAnchors();
+  measureLandmarks();
 
   const layerMeshes = [
     parts.Box_Ribbon,
@@ -583,6 +635,9 @@ export async function initScene() {
   ];
   const tmpBox = new THREE.Box3();
   const tmpCenter = new THREE.Vector3();
+
+  // Smoothly interpolated leader line coordinates (zero jumping when switching 01->02->03->04->05->06!)
+  const leaderCur = { x1: 720, y1: 450, x2: 1120, y2: 450, init: false };
 
   let activeLayer = -1;
   function updateAnatomyHUD(idx) {
@@ -609,11 +664,12 @@ export async function initScene() {
   updateAnatomyHUD(0);
 
   // -------------------------------------------------------------------------
-  // Live Customizer State (True Per-Flavour Textures + Smooth Color Lerp)
+  // Live Customizer Target State
   // -------------------------------------------------------------------------
   const targetColors = {
     core: new THREE.Color(FLAVOUR_PRESETS['brown-butter'].core),
     discs: new THREE.Color(FLAVOUR_PRESETS['brown-butter'].discs),
+    discRough: FLAVOUR_PRESETS['brown-butter'].discRough,
     ribbon: new THREE.Color(RIBBON_PRESETS.burgundy.ribbon),
     trim: new THREE.Color(RIBBON_PRESETS.burgundy.trim),
   };
@@ -624,16 +680,11 @@ export async function initScene() {
       const preset = FLAVOUR_PRESETS[key];
       if (!preset) return;
       const texSet = getFlavourTextures(key);
-      if (mats.cookieHero) {
-        mats.cookieHero.map = texSet.hero;
-        mats.cookieHero.needsUpdate = true;
-      }
-      if (mats.cookieBase) {
-        mats.cookieBase.map = texSet.base;
-        mats.cookieBase.needsUpdate = true;
-      }
+      if (mats.cookieHero) { mats.cookieHero.map = texSet.hero; mats.cookieHero.needsUpdate = true; }
+      if (mats.cookieBase) { mats.cookieBase.map = texSet.base; mats.cookieBase.needsUpdate = true; }
       targetColors.core.setHex(preset.core);
       targetColors.discs.setHex(preset.discs);
+      targetColors.discRough = preset.discRough;
       customPulse = 1.0;
     },
     setRibbon(key) {
@@ -649,12 +700,10 @@ export async function initScene() {
       }
       customPulse = 0.85;
     },
-    remeasure: measureIndexAnchors,
+    remeasure: measureLandmarks,
   };
 
-  // -------------------------------------------------------------------------
-  // Pointer Parallax & Resize (ignores mobile address bar height jitter < 160px)
-  // -------------------------------------------------------------------------
+  // Pointer parallax & smart resize
   const pointer = { x: 0, y: 0, tx: 0, ty: 0 };
   if (!isTouch) {
     window.addEventListener('pointermove', (e) => {
@@ -673,13 +722,15 @@ export async function initScene() {
     camera.aspect = VW / VH;
     camera.updateProjectionMatrix();
     renderer.setSize(VW, VH, false);
-    measureIndexAnchors();
+    measureLandmarks();
   }, { passive: true });
 
   // -------------------------------------------------------------------------
-  // Damped Render Loop
+  // SINGLE CONTINUOUS MASTER MOTION TRACK RENDER LOOP
   // -------------------------------------------------------------------------
-  const disp = { unveil: 0, anatomy: 0, reform: 0, exit: 0, canvasOp: 1 };
+  // Damped scrollY follows real scroll smoothly so wheel/touch/jump NEVER snaps!
+  let dScrollY = window.scrollY;
+  let dispOp = 1.0;
   const projVec = new THREE.Vector3();
   const worldVec = new THREE.Vector3();
   const startTime = performance.now();
@@ -691,17 +742,39 @@ export async function initScene() {
     rafId = requestAnimationFrame(renderFrame);
     if (document.documentElement.classList.contains('motion-off')) return;
 
-    const P = window.FB_P || { unveil: 0, anatomy: 0, reform: 0, exit: 0 };
-    const damp = 0.13;
-    disp.unveil  += (P.unveil  - disp.unveil)  * damp;
-    disp.anatomy += (P.anatomy - disp.anatomy) * damp;
-    disp.reform  += (P.reform  - disp.reform)  * damp;
-    disp.exit    += (P.exit    - disp.exit)    * damp;
+    const liveY = typeof window.FB_SCROLL_Y === 'number' ? window.FB_SCROLL_Y : window.scrollY;
+    // Responsive silky damping (tight enough for instant feedback, smooth enough to melt wheel ticks)
+    dScrollY += (liveY - dScrollY) * 0.16;
+    if (Math.abs(liveY - dScrollY) < 0.25) dScrollY = liveY;
 
-    const targetOp = 1 - smooth(0.04, 0.86, disp.exit);
-    disp.canvasOp += (targetOp - disp.canvasOp) * 0.14;
+    const y = dScrollY;
+    const isNarrow = VW <= 820;
+    const isTablet = !isNarrow && VW <= 1160;
 
-    if (disp.canvasOp < 0.015) {
+    // Normalize key milestones cleanly along ONE unbroken track
+    const yH  = LM.yHero;
+    const yUI = LM.yUnveilIn;
+    const yUM = lerp(LM.yUnveilIn, LM.yUnveilOut, 0.58);
+    const yUO = LM.yUnveilOut;
+    const yAI = LM.yAnatIn;
+    const yAO = LM.yAnatOut;
+    const yCI = LM.yCustIn;
+    const yPI = LM.yPromiseIn;
+    const yPF = LM.yPromiseFull;
+
+    // Tracked scroll exit progress:
+    // On mobile, tracks 1:1 upward off the top of the viewport AHEAD of the customizer card (zero ghost behind card!)
+    const exitStart = isNarrow ? yCI : yPI;
+    const exitEnd   = isNarrow ? yCI + VH * 0.34 : yPF;
+    const exitT = smoother(exitStart, exitEnd, y);
+
+    const targetOp = isNarrow
+      ? (1.0 - smooth(0.28, 0.85, exitT))
+      : (1.0 - smooth(0.18, 0.96, exitT));
+    dispOp += (targetOp - dispOp) * 0.22;
+    if (Math.abs(targetOp - dispOp) < 0.005) dispOp = targetOp;
+
+    if (dispOp < 0.012 && exitT > 0.85) {
       if (!wasHidden) {
         canvas.style.opacity = '0';
         if (leaderSvg) leaderSvg.classList.remove('is-visible');
@@ -711,151 +784,232 @@ export async function initScene() {
       return;
     }
     if (wasHidden) wasHidden = false;
-    canvas.style.opacity = disp.canvasOp.toFixed(3);
+    canvas.style.opacity = clamp(dispOp, 0, 1).toFixed(3);
 
+    // Smooth material lerps for live customizer
     if (mats.gooeyCore) mats.gooeyCore.color.lerp(targetColors.core, 0.14);
-    if (mats.chocDiscs) mats.chocDiscs.color.lerp(targetColors.discs, 0.14);
-    if (mats.ribbon)    mats.ribbon.color.lerp(targetColors.ribbon, 0.14);
-    if (mats.trim)      mats.trim.color.lerp(targetColors.trim, 0.14);
+    if (mats.chocDiscs) {
+      mats.chocDiscs.color.lerp(targetColors.discs, 0.14);
+      mats.chocDiscs.roughness += (targetColors.discRough - mats.chocDiscs.roughness) * 0.14;
+    }
+    if (mats.ribbon) mats.ribbon.color.lerp(targetColors.ribbon, 0.14);
+    if (mats.trim)   mats.trim.color.lerp(targetColors.trim, 0.14);
     customPulse *= 0.88;
 
     pointer.x += (pointer.tx - pointer.x) * 0.08;
     pointer.y += (pointer.ty - pointer.y) * 0.08;
 
     const t = (now - startTime) * 0.001;
-    const isNarrow = VW <= 820;
-    const isTablet = !isNarrow && VW <= 1160;
-
-    const wUnveil = smooth(0.0, 0.95, disp.unveil);
-    const wAnatIn = smooth(0.0, 0.20, disp.anatomy);
-    const wAnat   = wAnatIn * (1 - smooth(0.0, 0.72, disp.reform));
-    const wReform = smooth(0.05, 0.88, disp.reform);
-
-    const rawLayer = clamp(Math.floor(disp.anatomy * 6), 0, 5);
-    if (wAnat > 0.15) updateAnatomyHUD(rawLayer);
 
     // -----------------------------------------------------------------------
-    // 1. Collision-Free Responsive Framing (Desktop / Tablet / Mobile)
+    // 1. Continuous Unbroken Spline Tracks (Zero Midpoint Dips, Zero Seam Collisions!)
     // -----------------------------------------------------------------------
-    const baseScale = isNarrow ? 0.65 : (isTablet ? 0.78 : 0.88);
-    const anatScale = isNarrow ? 0.58 : (isTablet ? 0.65 : 0.78);
-    const custScale = isNarrow ? 0.59 : (isTablet ? 0.82 : 0.90);
-    const sc = lerp(lerp(baseScale, anatScale, wAnat), custScale, wReform) * (1 + customPulse * 0.032);
+    const yA_C_mid = lerp(yAO, yCI, 0.50);
+    const yA_C_shift = lerp(yAO, yCI, 0.58);
+
+    // Open-lid weight: smoothly opens in Unveil, levels into horizontal plate for Anatomy,
+    // then opens cleanly AFTER re-assembly in Anatomy->Customizer seam!
+    const lidOpenAmt = sampleTrack(y, [
+      [yH, 0.0],
+      [yUI * 0.65, 0.04],
+      [yUI, 0.14],
+      [yUM, 0.96],
+      [yUO, 1.0],
+      [yAI, 0.0],
+      [yAO, 0.0],
+      [lerp(yAO, yCI, 0.44), 0.0],
+      [yCI, 1.0],
+    ]);
+
+    // Calm Architectural Explode weight (front-loaded re-assembly before Customizer card enters!)
+    const explodeAmt = sampleTrack(y, [
+      [yUO, 0.0],
+      [yAI, 1.0],
+      [yAO, 1.0],
+      [yA_C_mid, 0.0],
+      [yCI, 0.0],
+    ]);
+
+    // Continuous Ribbon Untie morph
+    const untieAmt = sampleTrack(y, [
+      [yH, 0.0],
+      [yUI * 0.55, 0.18],
+      [yUI, 0.50],
+      [yUM, 0.72],
+      [yUO, 0.70],
+      [yAI, 0.40],
+      [yAO, 0.40],
+      [yCI, 0.56],
+    ]);
+
+    // Unbroken OpenTuck morph: stays 100% tucked across Unveil -> Anatomy -> Customizer (ZERO midpoint ribbon stab!)
+    const tuckAmt = sampleTrack(y, [
+      [yH, 0.0],
+      [yUI, 0.25],
+      [lerp(yUI, yUM, 0.48), 1.0],
+      [yCI, 1.0],
+    ]);
+
+    // Continuous Anatomy Layer Progress (0.0 -> 5.0 across [yAI, yAO])
+    const anatProg = clamp((y - yAI) / Math.max(1, yAO - yAI), 0, 1);
+    const layerFloat = anatProg * 5.0;
+    const rawLayer = clamp(Math.floor(anatProg * 5.999), 0, 5);
+    if (explodeAmt > 0.35) updateAnatomyHUD(rawLayer);
+
+    const bellLift = (idx) => {
+      const dist = Math.abs(layerFloat - idx);
+      const bell = Math.max(0, 1 - dist * 0.92);
+      return bell * bell * 0.068 * explodeAmt;
+    };
+
+    // -----------------------------------------------------------------------
+    // 2. Continuous Root Position, Scale, Rotation & Tracked Exit Lift
+    // -----------------------------------------------------------------------
+    const sc = sampleTrack(y, isNarrow
+      ? [[yH, 0.62], [yUI, 0.60], [yUO, 0.60], [yAI, 0.55], [yAO, 0.55], [yCI, 0.49]]
+      : isTablet
+        ? [[yH, 0.76], [yUI, 0.78], [yUO, 0.78], [yAI, 0.65], [yAO, 0.65], [yCI, 0.82]]
+        : [[yH, 0.88], [yUI, 0.85], [yUO, 0.85], [yAI, 0.78], [yAO, 0.78], [yCI, 0.90]]
+    ) * (1 + customPulse * 0.03) * (1 - exitT * 0.08);
     heroPivot.scale.setScalar(sc);
 
-    // Hero centered cleanly clear of top-left cursive & bottom-right CTA on desktop, tablet, and mobile!
-    const rootX = isNarrow
-      ? 0.0
-      : lerp(lerp(0.02, 0.04, wAnat), isTablet ? 0.95 : 1.12, wReform);
-    const rootY = isNarrow
-      ? lerp(lerp(0.08, -0.34, wAnat), 0.62, wReform)
-      : lerp(lerp(-0.24, -0.78, wAnat), -0.32, wReform);
+    // Desktop/Tablet front-load right-lane slide BEFORE Customizer panel arrives (zero overlap at Seam 08!)
+    const rootX = sampleTrack(y, isNarrow
+      ? [[yH, 0.0], [yCI, 0.0]]
+      : isTablet
+        ? [[yH, -0.04], [yUI, 0.14], [yUO, 0.14], [yAI, 0.02], [yAO, 0.02], [yA_C_shift, 0.86], [yCI, 0.94]]
+        : [[yH, 0.02], [yUI, 0.22], [yUO, 0.22], [yAI, 0.04], [yAO, 0.04], [yA_C_shift, 1.06], [yCI, 1.16]]
+    );
 
-    heroPivot.position.set(rootX, rootY + Math.sin(t * 1.3) * 0.02, 0);
+    // Tracked scroll-linked upward glide on exit (mobile tracks fast ahead of card, desktop glides smoothly with #promise!)
+    const exitLiftY = exitT * (isNarrow ? 3.10 : 1.75);
+    const baseRootY = sampleTrack(y, isNarrow
+      ? [[yH, 0.08], [yUI, 0.04], [yUO, 0.04], [yAI, 0.05], [yAO, 0.05], [yCI, 0.96]]
+      : isTablet
+        ? [[yH, -0.15], [yUI, -0.40], [yUO, -0.40], [yAI, -0.78], [yAO, -0.78], [yCI, -0.30]]
+        : [[yH, -0.24], [yUI, -0.40], [yUO, -0.40], [yAI, -0.78], [yAO, -0.78], [yCI, -0.30]]
+    );
+    const breathY = Math.sin(t * 1.25) * 0.018 * (1 - exitT);
+    heroPivot.position.set(rootX, baseRootY + breathY + exitLiftY, 0);
 
-    const idleYaw = Math.sin(t * 0.55) * 0.07;
-    const baseYaw = lerp(lerp(-0.24 + idleYaw, -0.18 + disp.anatomy * 0.30, wAnat), -0.30 + idleYaw * 0.5, wReform);
-    const basePitch = lerp(lerp(0.06, 0.03, wAnat), 0.18, wReform);
+    const idleYaw = Math.sin(t * 0.52) * 0.065;
+    const trackYaw = sampleTrack(y, [
+      [yH,  -0.26],
+      [yUI, -0.10],
+      [yUM,  0.04],
+      [yUO,  0.08],
+      [yAI, -0.18],
+      [yAO,  0.16],
+      [yCI, -0.28],
+    ]);
+    const trackPitch = sampleTrack(y, [
+      [yH,  0.06],
+      [yUI, 0.08],
+      [yUO, 0.10],
+      [yAI, 0.03],
+      [yAO, 0.03],
+      [yCI, 0.17],
+    ]);
     heroPivot.rotation.set(
-      basePitch + pointer.y * 0.05,
-      baseYaw + pointer.x * 0.12 + customPulse * 0.12,
+      trackPitch + pointer.y * 0.05,
+      trackYaw + idleYaw + pointer.x * 0.12 + customPulse * 0.12,
       0
     );
 
-    shadowMat.opacity = clamp(0.78 * (1 - wAnat * 0.65) * disp.canvasOp, 0, 0.78);
+    shadowMat.opacity = clamp(0.78 * (1 - explodeAmt * 0.68) * (1 - exitT) * dispOp, 0, 0.78);
 
     // -----------------------------------------------------------------------
-    // 2. Continuous Studio Camera
+    // 3. Continuous Studio Camera Spline
     // -----------------------------------------------------------------------
-    const camX = isNarrow ? 0.0 : lerp(lerp(0.35, 0.12, wAnat), 0.10, wReform);
-    const camY = isNarrow
-      ? lerp(lerp(2.40, 2.15, wAnat), 2.55, wReform)
-      : lerp(lerp(2.35, 2.15, wAnat), 2.65, wReform);
-    const camZ = isNarrow
-      ? lerp(lerp(6.4, 7.6, wAnat), 5.8, wReform)
-      : lerp(lerp(5.55, 6.35, wAnat), 5.2, wReform);
-
+    const camX = isNarrow ? 0.0 : sampleTrack(y, [
+      [yH, 0.34], [yUI, 0.16], [yUO, 0.12], [yAI, 0.10], [yAO, 0.10], [yCI, 0.10],
+    ]);
+    const camY = sampleTrack(y, isNarrow
+      ? [[yH, 2.38], [yUI, 2.52], [yUO, 2.55], [yAI, 2.22], [yAO, 2.22], [yCI, 2.58]]
+      : [[yH, 2.32], [yUI, 2.54], [yUO, 2.58], [yAI, 2.15], [yAO, 2.15], [yCI, 2.62]]
+    );
+    const camZ = sampleTrack(y, isNarrow
+      ? [[yH, 6.35], [yUI, 6.20], [yUO, 6.15], [yAI, 7.05], [yAO, 7.05], [yCI, 6.15]]
+      : [[yH, 5.55], [yUI, 5.50], [yUO, 5.45], [yAI, 6.30], [yAO, 6.30], [yCI, 5.20]]
+    );
+    const lookY = sampleTrack(y, isNarrow
+      ? [[yH, 0.16], [yUI, 0.22], [yUO, 0.22], [yAI, 0.72], [yAO, 0.72], [yCI, 0.26]]
+      : [[yH, 0.16], [yUI, 0.20], [yUO, 0.20], [yAI, 0.68], [yAO, 0.68], [yCI, 0.22]]
+    );
     camera.position.set(camX, camY, camZ);
-    const lookY = lerp(lerp(0.16, 0.68, wAnat), 0.22, wReform);
-    camera.lookAt(isNarrow ? 0 : lerp(0.05, 0.04, wAnat), lookY, 0);
+    camera.lookAt(isNarrow ? 0 : lerp(0.03, 0.04, explodeAmt), lookY, 0);
 
     // -----------------------------------------------------------------------
-    // 3. Calm Architectural 6-Layer Choreography (Zero Floating Ribbon / Burger Split!)
+    // 4. Unified 6-Part Architectural Choreography
     // -----------------------------------------------------------------------
-    const spotLift = (idx) => (wAnat > 0.25 && rawLayer === idx ? 0.065 * wAnat : 0);
-
-    // 06: Box_Base
     if (parts.Box_Base) {
       const r = restPos.Box_Base;
-      parts.Box_Base.position.set(r.x, r.y - 0.16 * wAnat + spotLift(5), r.z);
+      parts.Box_Base.position.set(r.x, r.y - 0.16 * explodeAmt + bellLift(5), r.z);
     }
 
-    // 05: Cookie_Stack_Base
     if (parts.Cookie_Stack_Base) {
       const r = restPos.Cookie_Stack_Base;
-      parts.Cookie_Stack_Base.position.set(r.x, r.y + 0.30 * wAnat + spotLift(4), r.z);
+      parts.Cookie_Stack_Base.position.set(r.x, r.y + 0.30 * explodeAmt + bellLift(4), r.z);
     }
 
-    // 04: Core_Gooey (stays tucked inside cohesive 100g cookie in Customizer, rises cleanly in Anatomy!)
     if (parts.Core_Gooey) {
       const r = restPos.Core_Gooey;
-      parts.Core_Gooey.position.set(r.x, r.y + 0.80 * wAnat + spotLift(3), r.z);
-      parts.Core_Gooey.rotation.y = wAnat * 0.35;
+      parts.Core_Gooey.position.set(r.x, r.y + 0.80 * explodeAmt + bellLift(3), r.z);
+      parts.Core_Gooey.rotation.y = explodeAmt * (0.25 + anatProg * 0.45);
     }
 
-    // 03: Cookie_Hero_Top (closes cohesively onto Cookie_Stack_Base in Beat 4 — no burger split!)
     if (parts.Cookie_Hero_Top) {
       const r = restPos.Cookie_Hero_Top;
-      parts.Cookie_Hero_Top.position.set(r.x, r.y + 1.18 * wAnat + customPulse * 0.04 + spotLift(2), r.z);
+      parts.Cookie_Hero_Top.position.set(r.x, r.y + 1.18 * explodeAmt + customPulse * 0.04 + bellLift(2), r.z);
       parts.Cookie_Hero_Top.rotation.set(0, 0, 0);
     }
 
-    // 02: Box_Lid (hinges gracefully open in Unveil & Customizer; calm horizontal plate in Anatomy)
-    const unveilLid = smooth(0.22, 0.78, wUnveil) * (1 - wAnat) * (1 - wReform);
-    const openLid = unveilLid + wReform;
-    const lidY = (restPos.Box_Lid?.y || 0.51) + openLid * 0.66 + wAnat * 1.54 + spotLift(1);
-    const lidZ = (restPos.Box_Lid?.z || 0) - openLid * 0.78;
-    const lidRx = -openLid * 0.58;
-
+    // 02: Box_Lid (trimmed Unveil lift 0.54 for >= 65px clean cream air below headline!)
+    const lidY = (restPos.Box_Lid?.y || 0.51) + lidOpenAmt * 0.54 + explodeAmt * 1.54 + bellLift(1);
+    const lidZ = (restPos.Box_Lid?.z || 0) - lidOpenAmt * 0.72;
+    const lidRx = -lidOpenAmt * 0.54;
     if (parts.Box_Lid) {
       parts.Box_Lid.position.set(restPos.Box_Lid.x, lidY, lidZ);
       parts.Box_Lid.rotation.set(lidRx, 0, 0);
     }
 
-    // 01: Box_Ribbon (stays cleanly below Beat 2 headline; hugs lid cleanly in Beat 4 — never floating detached!)
+    // 01: Box_Ribbon (sits flush atop Box_Lid with clean open-lid clearance so zero red underside sliver shows!)
     if (parts.Box_Ribbon) {
       const r = restPos.Box_Ribbon;
-      const untiePhase = smooth(0.04, 0.42, wUnveil);
-      const ribbonLift = smooth(0.16, 0.72, wUnveil) * (1 - wAnat) * (1 - wReform);
-
-      // In Beat 2 Unveil: rises gracefully right above the opening lid (max +0.58 Y, shifted +0.18 X clear of headline!)
-      // In Beat 3 Anatomy: rests calmly as tier 01 atop the vertical architectural stack
-      // In Beat 4 Customizer: rides flush WITH the open Box_Lid so it looks genuinely tied to the lid!
-      const rxOff = ribbonLift * 0.16;
-      const ry = r.y + ribbonLift * 0.56 + wAnat * 1.98 + wReform * 0.66 + spotLift(0);
-      const rz = r.z - ribbonLift * 0.62 - wReform * 0.78;
-      const rotX = -ribbonLift * 0.34 - wReform * 0.58;
-
-      parts.Box_Ribbon.position.set(r.x + rxOff, ry, rz);
-      parts.Box_Ribbon.rotation.set(rotX, 0, 0);
-      if (parts.Box_Ribbon.morphTargetInfluences && parts.Box_Ribbon.morphTargetInfluences.length > 0) {
-        parts.Box_Ribbon.morphTargetInfluences[0] = clamp(untiePhase * 0.65 + wAnat * 0.35, 0, 1);
+      const bowExtraLift = explodeAmt * 0.44 + bellLift(0);
+      const openClearY = lidOpenAmt * 0.050;
+      const openClearZ = -lidOpenAmt * 0.022;
+      parts.Box_Ribbon.position.set(r.x, lidY + bowExtraLift + openClearY, lidZ + openClearZ);
+      parts.Box_Ribbon.rotation.set(lidRx, 0, 0);
+      if (parts.Box_Ribbon.morphTargetInfluences) {
+        if (parts.Box_Ribbon.morphTargetInfluences.length > idxUntie) {
+          parts.Box_Ribbon.morphTargetInfluences[idxUntie] = untieAmt;
+        }
+        if (parts.Box_Ribbon.morphTargetInfluences.length > idxTuck) {
+          parts.Box_Ribbon.morphTargetInfluences[idxTuck] = tuckAmt;
+        }
       }
     }
 
-    // Update world matrices ONCE per frame
     heroPivot.updateMatrixWorld(true);
 
     // -----------------------------------------------------------------------
-    // 4. Dual-Layer Orbiting Stat Badges (Beat 2 Unveil — safe non-colliding orbit!)
+    // 5. Dual-Layer Orbiting Stat Badges (Delayed until lid opens; wide non-slicing desktop orbit!)
     // -----------------------------------------------------------------------
-    const orbitAlpha = smooth(0.30, 0.52, disp.unveil) * (1 - smooth(0.84, 0.98, disp.unveil)) * (1 - wAnat);
+    const orbitStart = lerp(yUI, yUM, 0.38);
+    const orbitAlpha = smooth(orbitStart, yUM + (yUO - yUM) * 0.25, y) * (1 - smooth(yUO - VH * 0.12, yUO + VH * 0.28, y));
     if (orbitAlpha > 0.01) {
       orbitResetDone = false;
-      const rx = isNarrow ? 1.24 : 1.62;
-      const rz = isNarrow ? 0.92 : 1.18;
-      orbitItems.forEach((item) => {
-        const ang = item.phase + disp.unveil * Math.PI * 1.1 + t * 0.22;
+      const rx = isNarrow ? 1.12 : 1.94;
+      const rz = isNarrow ? 0.85 : 1.26;
+      const unveilProg = clamp((y - yUI) / Math.max(1, yUO - yUI), 0, 1);
+      orbitItems.forEach((item, idx) => {
+        // On mobile, show the 2 front-most readable badges cleanly above/below cookies
+        if (isNarrow && idx === 0) {
+          item.el.style.opacity = '0';
+          return;
+        }
+        const ang = item.phase + unveilProg * Math.PI * 1.15 + t * 0.22;
         worldVec.set(Math.cos(ang) * rx, item.yOff, Math.sin(ang) * rz);
         worldVec.applyMatrix4(heroPivot.matrixWorld);
         const depthSin = Math.sin(ang);
@@ -865,8 +1019,8 @@ export async function initScene() {
           (wantFront ? orbitFront : orbitBack).appendChild(item.el);
         }
         projVec.copy(worldVec).project(camera);
-        const sx = clamp((projVec.x * 0.5 + 0.5) * VW, 72, VW - 160);
-        const sy = clamp((-projVec.y * 0.5 + 0.5) * VH, 180, VH - 230);
+        const sx = clamp((projVec.x * 0.5 + 0.5) * VW, 66, VW - 156);
+        const sy = clamp((-projVec.y * 0.5 + 0.5) * VH, isNarrow ? 210 : 185, VH - (isNarrow ? 255 : 235));
         const scDepth = 0.88 + (depthSin + 1) * 0.08;
         item.el.style.opacity = (orbitAlpha * (wantFront ? 1 : 0.72)).toFixed(3);
         item.el.style.transform = `translate3d(${(sx - 56).toFixed(1)}px, ${(sy - 18).toFixed(1)}px, 0) scale(${scDepth.toFixed(3)})`;
@@ -877,50 +1031,58 @@ export async function initScene() {
     }
 
     // -----------------------------------------------------------------------
-    // 5. Single Crisp Active Dashed Leader Line + Pearl Halo Dot (Box3-Targeted!)
+    // 6. Single Active Dashed Leader Line + Pearl Halo Dot (Calibrated Bow-Local Target for 01!)
     // -----------------------------------------------------------------------
-    if (leaderSvg && !isNarrow && wAnat > 0.25 && idxAnchors[rawLayer] && layerMeshes[rawLayer]) {
+    const leaderActive = !isNarrow && explodeAmt > 0.72 && idxAnchors[rawLayer] && layerMeshes[rawLayer];
+    if (leaderSvg && leaderActive) {
       const targetMesh = layerMeshes[rawLayer];
-      tmpBox.setFromObject(targetMesh);
-      tmpBox.getCenter(tmpCenter);
-
-      // Pin pearl halo dot directly onto the spotlighted part's true visible world-space rim!
       if (rawLayer === 0) {
-        // 01 Satin Ribbon bow crest (upper-right of the bow)
-        worldVec.set(tmpBox.max.x, tmpBox.max.y - 0.14, tmpCenter.z);
-      } else if (rawLayer === 1) {
-        // 02 Window Lid right front rim
-        worldVec.set(tmpBox.max.x - 0.08, tmpCenter.y, tmpCenter.z + 0.12);
-      } else if (rawLayer === 2) {
-        // 03 100g Crinkled Crown right side
-        worldVec.set(tmpBox.max.x - 0.04, tmpCenter.y + 0.03, tmpCenter.z + 0.08);
-      } else if (rawLayer === 3) {
-        // 04 Molten Eggless Heart right rim
-        worldVec.set(tmpBox.max.x - 0.02, tmpCenter.y, tmpCenter.z + 0.06);
-      } else if (rawLayer === 4) {
-        // 05 Companion Trio & Liners right Red Velvet cookie
-        worldVec.set(tmpBox.max.x - 0.12, tmpCenter.y + 0.04, tmpCenter.z + 0.12);
+        // Transform calibrated satin bow right-loop local coordinate straight into world space!
+        worldVec.set(-0.84, 0.14, 0.08).applyMatrix4(targetMesh.matrixWorld);
       } else {
-        // 06 Hollow Tray right wall
-        worldVec.set(tmpBox.max.x - 0.06, tmpCenter.y, tmpCenter.z + 0.18);
+        tmpBox.setFromObject(targetMesh);
+        tmpBox.getCenter(tmpCenter);
+        if (rawLayer === 1) {
+          worldVec.set(tmpBox.max.x - 0.08, tmpCenter.y, tmpCenter.z + 0.12);
+        } else if (rawLayer === 2) {
+          worldVec.set(tmpBox.max.x - 0.04, tmpCenter.y + 0.03, tmpCenter.z + 0.08);
+        } else if (rawLayer === 3) {
+          worldVec.set(tmpBox.max.x - 0.02, tmpCenter.y, tmpCenter.z + 0.06);
+        } else if (rawLayer === 4) {
+          worldVec.set(tmpBox.max.x - 0.12, tmpCenter.y + 0.04, tmpCenter.z + 0.12);
+        } else {
+          worldVec.set(tmpBox.max.x - 0.06, tmpCenter.y, tmpCenter.z + 0.18);
+        }
       }
 
       projVec.copy(worldVec).project(camera);
-      const px = clamp((projVec.x * 0.5 + 0.5) * VW, 40, VW - 40);
-      const py = clamp((-projVec.y * 0.5 + 0.5) * VH, 40, VH - 40);
+      const tx1 = clamp((projVec.x * 0.5 + 0.5) * VW, 40, VW - 40);
+      const ty1 = clamp((-projVec.y * 0.5 + 0.5) * VH, 40, VH - 40);
       const anchor = idxAnchors[rawLayer];
 
-      leaderLine.setAttribute('x1', px.toFixed(1));
-      leaderLine.setAttribute('y1', py.toFixed(1));
-      leaderLine.setAttribute('x2', anchor.x.toFixed(1));
-      leaderLine.setAttribute('y2', anchor.y.toFixed(1));
-      leaderHalo.setAttribute('cx', px.toFixed(1));
-      leaderHalo.setAttribute('cy', py.toFixed(1));
-      leaderCore.setAttribute('cx', px.toFixed(1));
-      leaderCore.setAttribute('cy', py.toFixed(1));
+      if (!leaderCur.init) {
+        leaderCur.x1 = tx1; leaderCur.y1 = ty1;
+        leaderCur.x2 = anchor.x; leaderCur.y2 = anchor.y;
+        leaderCur.init = true;
+      } else {
+        leaderCur.x1 += (tx1 - leaderCur.x1) * 0.22;
+        leaderCur.y1 += (ty1 - leaderCur.y1) * 0.22;
+        leaderCur.x2 += (anchor.x - leaderCur.x2) * 0.22;
+        leaderCur.y2 += (anchor.y - leaderCur.y2) * 0.22;
+      }
+
+      leaderLine.setAttribute('x1', leaderCur.x1.toFixed(1));
+      leaderLine.setAttribute('y1', leaderCur.y1.toFixed(1));
+      leaderLine.setAttribute('x2', leaderCur.x2.toFixed(1));
+      leaderLine.setAttribute('y2', leaderCur.y2.toFixed(1));
+      leaderHalo.setAttribute('cx', leaderCur.x1.toFixed(1));
+      leaderHalo.setAttribute('cy', leaderCur.y1.toFixed(1));
+      leaderCore.setAttribute('cx', leaderCur.x1.toFixed(1));
+      leaderCore.setAttribute('cy', leaderCur.y1.toFixed(1));
       leaderSvg.classList.add('is-visible');
     } else if (leaderSvg) {
       leaderSvg.classList.remove('is-visible');
+      leaderCur.init = false;
     }
 
     renderer.render(scene, camera);

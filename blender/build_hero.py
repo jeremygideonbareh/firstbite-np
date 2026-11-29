@@ -724,9 +724,12 @@ def build_ribbon_and_seal():
     finish_mesh(ribbon, MAT["ribbon"], uv_mode="box", uv_scale=1.5)
     ribbon.location = Vector((0.0, 0.0, LID_Z))
 
-    # Shape key 'Untie' — explicitly reset to 0.0 before export!
+    # Shape keys:
+    # 1) 'Untie': bow loops & tails fan open gracefully as box unties
+    # 2) 'OpenTuck': lower vertical wrap straps smoothly curl up to hug the lid skirt when open (zero dangling straps!)
     ribbon.shape_key_add(name="Basis", from_mix=False)
     untie = ribbon.shape_key_add(name="Untie", from_mix=False)
+    tuck  = ribbon.shape_key_add(name="OpenTuck", from_mix=False)
     for idx, v in enumerate(ribbon.data.vertices):
         co = v.co.copy()
         if co.z > 0.008:
@@ -734,7 +737,17 @@ def build_ribbon_and_seal():
             co.x += (co.x - bx) * 0.16
             co.z += 0.05 * min(1.0, abs(co.y - by) * 2.4)
         untie.data[idx].co = co
+
+        ct = v.co.copy()
+        if ct.z < -0.155:
+            # Smoothly tuck dangling lower box-base straps up to hug the lid skirt underside
+            depth = (-0.155 - ct.z)
+            ct.z = -0.155 - depth * 0.06
+            ct.y *= 0.94
+        tuck.data[idx].co = ct
+    # Explicitly zero all rest-pose shape keys before export
     untie.value = 0.0
+    tuck.value = 0.0
 
     # Embossed Circular First Bite Gold & Burgundy Seal sitting cleanly on front-right corner of lid frame
     bm_s = bmesh.new()
