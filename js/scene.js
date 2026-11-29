@@ -563,6 +563,7 @@ export async function initScene() {
   const elMNum = document.getElementById('mpill-num');
   const elMTitle = document.getElementById('mpill-title');
   const elMSub = document.getElementById('mpill-sub');
+  const elMStep = document.getElementById('mpill-step');
 
   // DOM scroll landmarks measured ONCE on init & refresh (ZERO per-frame DOM reads!)
   const LM = {
@@ -605,8 +606,8 @@ export async function initScene() {
     LM.yAnatOut = Math.max(aTop + 300, aTop + aH - VH);
     LM.yCustIn = cTop;
     LM.yCustEnd = cTop + Math.max(0, cH - VH);
-    LM.yPromiseIn = Math.max(cTop + 60, pTop - VH);
-    LM.yPromiseFull = Math.max(LM.yPromiseIn + VH * 0.55, pTop - VH * 0.18);
+    LM.yPromiseIn = Math.max(cTop + 40, pTop - VH);
+    LM.yPromiseFull = Math.max(LM.yPromiseIn + VH * 0.52, pTop - VH * 0.28);
 
     // Expose measured landmarks so main.js index jump buttons use exact identical coordinates
     window.FB_LM = LM;
@@ -653,6 +654,7 @@ export async function initScene() {
     if (elMNum) elMNum.textContent = data.num;
     if (elMTitle) elMTitle.textContent = data.title;
     if (elMSub) elMSub.textContent = data.sub;
+    if (elMStep) elMStep.textContent = `${idx + 1}/6`;
 
     indexButtons.forEach((b, i) => {
       const on = i === idx;
@@ -729,6 +731,9 @@ export async function initScene() {
   // SINGLE CONTINUOUS MASTER MOTION TRACK RENDER LOOP
   // -------------------------------------------------------------------------
   // Damped scrollY follows real scroll smoothly so wheel/touch/jump NEVER snaps!
+  let lastTrace = null;
+  window.FB_TRACE = () => lastTrace;
+
   let dScrollY = window.scrollY;
   let dispOp = 1.0;
   const projVec = new THREE.Vector3();
@@ -754,7 +759,7 @@ export async function initScene() {
     // Normalize key milestones cleanly along ONE unbroken track
     const yH  = LM.yHero;
     const yUI = LM.yUnveilIn;
-    const yUM = lerp(LM.yUnveilIn, LM.yUnveilOut, 0.58);
+    const yUM = lerp(LM.yUnveilIn, LM.yUnveilOut, 0.56);
     const yUO = LM.yUnveilOut;
     const yAI = LM.yAnatIn;
     const yAO = LM.yAnatOut;
@@ -763,14 +768,14 @@ export async function initScene() {
     const yPF = LM.yPromiseFull;
 
     // Tracked scroll exit progress:
-    // On mobile, tracks 1:1 upward off the top of the viewport AHEAD of the customizer card (zero ghost behind card!)
-    const exitStart = isNarrow ? yCI : yPI;
+    // Mobile tracks 1:1 upward off-top AHEAD of Customizer card; Desktop glides smoothly ABOVE the blush scallop wave!
+    const exitStart = isNarrow ? yCI : Math.min(yCI + 40, yPI);
     const exitEnd   = isNarrow ? yCI + VH * 0.34 : yPF;
     const exitT = smoother(exitStart, exitEnd, y);
 
     const targetOp = isNarrow
       ? (1.0 - smooth(0.28, 0.85, exitT))
-      : (1.0 - smooth(0.18, 0.96, exitT));
+      : (1.0 - smooth(0.22, 0.94, exitT));
     dispOp += (targetOp - dispOp) * 0.22;
     if (Math.abs(targetOp - dispOp) < 0.005) dispOp = targetOp;
 
@@ -781,6 +786,7 @@ export async function initScene() {
         orbitItems.forEach((o) => { o.el.style.opacity = '0'; });
         wasHidden = true;
       }
+      lastTrace = { scrollY: Math.round(liveY), dScrollY: Math.round(y), canvasOp: 0, exitT: +exitT.toFixed(3), hidden: true };
       return;
     }
     if (wasHidden) wasHidden = false;
@@ -802,51 +808,58 @@ export async function initScene() {
     const t = (now - startTime) * 0.001;
 
     // -----------------------------------------------------------------------
-    // 1. Continuous Unbroken Spline Tracks (Zero Midpoint Dips, Zero Seam Collisions!)
+    // 1. Continuous Unbroken Spline Tracks (ZERO Close-and-Reopen Glitch!)
     // -----------------------------------------------------------------------
-    const yA_C_mid = lerp(yAO, yCI, 0.50);
-    const yA_C_shift = lerp(yAO, yCI, 0.58);
+    const yA_C_end   = lerp(yAO, yCI, 0.78);
+    const yA_C_shift = lerp(yAO, yCI, 0.62);
 
-    // Open-lid weight: smoothly opens in Unveil, levels into horizontal plate for Anatomy,
-    // then opens cleanly AFTER re-assembly in Anatomy->Customizer seam!
+    // Open-lid weight:
+    //  - Begins subtle anticipation crack in Hero->Unveil seam (zero static void!)
+    //  - Opens smoothly in Unveil (0.30 -> 1.0)
+    //  - Crossfades smoothly into flat-floating Anatomy plate (1.0 -> 0.0 as explodeAmt rises 0.0 -> 1.0)
+    //  - Crossfades DIRECTLY from flat-floating Anatomy plate into hinged open Customizer showcase
+    //    (0.0 -> 1.0 simultaneously as explodeAmt settles 1.0 -> 0.0 — NEVER slams shut mid-seam!)
     const lidOpenAmt = sampleTrack(y, [
       [yH, 0.0],
-      [yUI * 0.65, 0.04],
-      [yUI, 0.14],
+      [yUI * 0.24, 0.0],
+      [yUI * 0.56, 0.16],
+      [yUI, 0.30],
       [yUM, 0.96],
       [yUO, 1.0],
       [yAI, 0.0],
       [yAO, 0.0],
-      [lerp(yAO, yCI, 0.44), 0.0],
+      [yA_C_end, 1.0],
       [yCI, 1.0],
     ]);
 
-    // Calm Architectural Explode weight (front-loaded re-assembly before Customizer card enters!)
+    // Calm Architectural Explode weight (simultaneous crossfade with lidOpenAmt in Anatomy->Customizer!)
     const explodeAmt = sampleTrack(y, [
       [yUO, 0.0],
       [yAI, 1.0],
       [yAO, 1.0],
-      [yA_C_mid, 0.0],
+      [yA_C_end, 0.0],
       [yCI, 0.0],
     ]);
 
-    // Continuous Ribbon Untie morph
+    // Continuous Ribbon Untie morph (begins untying during Hero->Unveil anticipation!)
     const untieAmt = sampleTrack(y, [
       [yH, 0.0],
-      [yUI * 0.55, 0.18],
-      [yUI, 0.50],
+      [yUI * 0.22, 0.06],
+      [yUI * 0.55, 0.36],
+      [yUI, 0.58],
       [yUM, 0.72],
       [yUO, 0.70],
-      [yAI, 0.40],
-      [yAO, 0.40],
+      [yAI, 0.44],
+      [yAO, 0.44],
       [yCI, 0.56],
     ]);
 
-    // Unbroken OpenTuck morph: stays 100% tucked across Unveil -> Anatomy -> Customizer (ZERO midpoint ribbon stab!)
+    // Unbroken OpenTuck morph: tucks cleanly before lid cracks open and stays 100% tucked through Customizer!
     const tuckAmt = sampleTrack(y, [
       [yH, 0.0],
-      [yUI, 0.25],
-      [lerp(yUI, yUM, 0.48), 1.0],
+      [yUI * 0.35, 0.08],
+      [yUI * 0.72, 0.65],
+      [lerp(yUI, yUM, 0.36), 1.0],
       [yCI, 1.0],
     ]);
 
@@ -856,10 +869,11 @@ export async function initScene() {
     const rawLayer = clamp(Math.floor(anatProg * 5.999), 0, 5);
     if (explodeAmt > 0.35) updateAnatomyHUD(rawLayer);
 
+    const bellAmp = isNarrow ? 0.095 : 0.072;
     const bellLift = (idx) => {
       const dist = Math.abs(layerFloat - idx);
       const bell = Math.max(0, 1 - dist * 0.92);
-      return bell * bell * 0.068 * explodeAmt;
+      return bell * bell * bellAmp * explodeAmt;
     };
 
     // -----------------------------------------------------------------------
@@ -881,8 +895,8 @@ export async function initScene() {
         : [[yH, 0.02], [yUI, 0.22], [yUO, 0.22], [yAI, 0.04], [yAO, 0.04], [yA_C_shift, 1.06], [yCI, 1.16]]
     );
 
-    // Tracked scroll-linked upward glide on exit (mobile tracks fast ahead of card, desktop glides smoothly with #promise!)
-    const exitLiftY = exitT * (isNarrow ? 3.10 : 1.75);
+    // Tracked scroll-linked upward glide on exit (clears cleanly above blush scallop wave on desktop & mobile!)
+    const exitLiftY = exitT * (isNarrow ? 3.10 : 2.15);
     const baseRootY = sampleTrack(y, isNarrow
       ? [[yH, 0.08], [yUI, 0.04], [yUO, 0.04], [yAI, 0.05], [yAO, 0.05], [yCI, 0.96]]
       : isTablet
@@ -919,7 +933,7 @@ export async function initScene() {
     shadowMat.opacity = clamp(0.78 * (1 - explodeAmt * 0.68) * (1 - exitT) * dispOp, 0, 0.78);
 
     // -----------------------------------------------------------------------
-    // 3. Continuous Studio Camera Spline
+    // 3. Continuous Studio Camera Spline (with subtle Anatomy layer focus glide!)
     // -----------------------------------------------------------------------
     const camX = isNarrow ? 0.0 : sampleTrack(y, [
       [yH, 0.34], [yUI, 0.16], [yUO, 0.12], [yAI, 0.10], [yAO, 0.10], [yCI, 0.10],
@@ -932,10 +946,11 @@ export async function initScene() {
       ? [[yH, 6.35], [yUI, 6.20], [yUO, 6.15], [yAI, 7.05], [yAO, 7.05], [yCI, 6.15]]
       : [[yH, 5.55], [yUI, 5.50], [yUO, 5.45], [yAI, 6.30], [yAO, 6.30], [yCI, 5.20]]
     );
+    const layerLookBias = lerp(0.16, -0.16, anatProg) * explodeAmt;
     const lookY = sampleTrack(y, isNarrow
       ? [[yH, 0.16], [yUI, 0.22], [yUO, 0.22], [yAI, 0.72], [yAO, 0.72], [yCI, 0.26]]
       : [[yH, 0.16], [yUI, 0.20], [yUO, 0.20], [yAI, 0.68], [yAO, 0.68], [yCI, 0.22]]
-    );
+    ) + layerLookBias;
     camera.position.set(camX, camY, camZ);
     camera.lookAt(isNarrow ? 0 : lerp(0.03, 0.04, explodeAmt), lookY, 0);
 
@@ -964,7 +979,7 @@ export async function initScene() {
       parts.Cookie_Hero_Top.rotation.set(0, 0, 0);
     }
 
-    // 02: Box_Lid (trimmed Unveil lift 0.54 for >= 65px clean cream air below headline!)
+    // 02: Box_Lid (glides seamlessly from open Unveil -> flat overhead Anatomy -> hinged open Customizer!)
     const lidY = (restPos.Box_Lid?.y || 0.51) + lidOpenAmt * 0.54 + explodeAmt * 1.54 + bellLift(1);
     const lidZ = (restPos.Box_Lid?.z || 0) - lidOpenAmt * 0.72;
     const lidRx = -lidOpenAmt * 0.54;
@@ -993,10 +1008,29 @@ export async function initScene() {
 
     heroPivot.updateMatrixWorld(true);
 
+    // Record live trace telemetry for automated scroll-continuity verification
+    lastTrace = {
+      scrollY: Math.round(liveY),
+      dScrollY: Math.round(y),
+      lidOpenAmt: +lidOpenAmt.toFixed(3),
+      explodeAmt: +explodeAmt.toFixed(3),
+      untieAmt: +untieAmt.toFixed(3),
+      tuckAmt: +tuckAmt.toFixed(3),
+      rootX: +rootX.toFixed(3),
+      rootY: +(baseRootY + exitLiftY).toFixed(3),
+      lidY: +lidY.toFixed(3),
+      lidRx: +lidRx.toFixed(3),
+      lookY: +lookY.toFixed(3),
+      canvasOp: +clamp(dispOp, 0, 1).toFixed(3),
+      exitT: +exitT.toFixed(3),
+      activeLayer: rawLayer,
+      hidden: false,
+    };
+
     // -----------------------------------------------------------------------
-    // 5. Dual-Layer Orbiting Stat Badges (Delayed until lid opens; wide non-slicing desktop orbit!)
+    // 5. Dual-Layer Orbiting Stat Badges (Delayed until lid opens; clean clearance from lid & card!)
     // -----------------------------------------------------------------------
-    const orbitStart = lerp(yUI, yUM, 0.38);
+    const orbitStart = lerp(yUI, yUM, 0.34);
     const orbitAlpha = smooth(orbitStart, yUM + (yUO - yUM) * 0.25, y) * (1 - smooth(yUO - VH * 0.12, yUO + VH * 0.28, y));
     if (orbitAlpha > 0.01) {
       orbitResetDone = false;
@@ -1010,7 +1044,8 @@ export async function initScene() {
           return;
         }
         const ang = item.phase + unveilProg * Math.PI * 1.15 + t * 0.22;
-        worldVec.set(Math.cos(ang) * rx, item.yOff, Math.sin(ang) * rz);
+        const itemY = (isNarrow && idx === 1) ? 0.48 : item.yOff;
+        worldVec.set(Math.cos(ang) * rx, itemY, Math.sin(ang) * rz);
         worldVec.applyMatrix4(heroPivot.matrixWorld);
         const depthSin = Math.sin(ang);
         const wantFront = depthSin >= 0;
@@ -1020,7 +1055,7 @@ export async function initScene() {
         }
         projVec.copy(worldVec).project(camera);
         const sx = clamp((projVec.x * 0.5 + 0.5) * VW, 66, VW - 156);
-        const sy = clamp((-projVec.y * 0.5 + 0.5) * VH, isNarrow ? 210 : 185, VH - (isNarrow ? 255 : 235));
+        const sy = clamp((-projVec.y * 0.5 + 0.5) * VH, isNarrow ? 215 : 185, VH - (isNarrow ? 278 : 265));
         const scDepth = 0.88 + (depthSin + 1) * 0.08;
         item.el.style.opacity = (orbitAlpha * (wantFront ? 1 : 0.72)).toFixed(3);
         item.el.style.transform = `translate3d(${(sx - 56).toFixed(1)}px, ${(sy - 18).toFixed(1)}px, 0) scale(${scDepth.toFixed(3)})`;
@@ -1033,7 +1068,7 @@ export async function initScene() {
     // -----------------------------------------------------------------------
     // 6. Single Active Dashed Leader Line + Pearl Halo Dot (Calibrated Bow-Local Target for 01!)
     // -----------------------------------------------------------------------
-    const leaderActive = !isNarrow && explodeAmt > 0.72 && idxAnchors[rawLayer] && layerMeshes[rawLayer];
+    const leaderActive = !isNarrow && explodeAmt > 0.96 && y >= yAI && y <= yAO && idxAnchors[rawLayer] && layerMeshes[rawLayer];
     if (leaderSvg && leaderActive) {
       const targetMesh = layerMeshes[rawLayer];
       if (rawLayer === 0) {

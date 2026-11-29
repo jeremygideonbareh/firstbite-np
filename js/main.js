@@ -256,12 +256,12 @@ function initScrollStory() {
     },
   });
 
-  // Single timeline for Unveil copy (delays enter until Hero has fully cleared; zero seam crowding!)
+  // Single timeline for Unveil copy (delays enter until Hero has cleared; crisp rhythmic handoff!)
   const unveilTl = gsap.timeline({
     scrollTrigger: {
       trigger: '#unveil',
-      start: 'top 30%',
-      end: 'bottom 64%',
+      start: 'top 26%',
+      end: 'bottom 60%',
       scrub: 0.45,
     },
   });
@@ -277,8 +277,8 @@ function initScrollStory() {
   const anatTl = gsap.timeline({
     scrollTrigger: {
       trigger: '#anatomy',
-      start: 'top 18%',
-      end: 'bottom 84%',
+      start: 'top 22%',
+      end: 'bottom 82%',
       scrub: 0.45,
     },
   });
@@ -751,10 +751,12 @@ function initTrayAndMenus() {
       const parts = dateInput.value.split('-').map(Number);
       if (parts.length === 3) {
         const picked = new Date(parts[0], parts[1] - 1, parts[2]);
-        if (picked.getDay() === 6 && toast) {
-          toast.textContent = 'First Bite is closed every Saturday — please pick Sunday through Friday!';
-        } else if (toast && toast.textContent.includes('Saturday')) {
-          toast.textContent = '';
+        if (picked.getDay() === 6) {
+          dateInput.setAttribute('aria-invalid', 'true');
+          if (toast) toast.textContent = 'First Bite is closed every Saturday — please pick Sunday through Friday!';
+        } else {
+          dateInput.removeAttribute('aria-invalid');
+          if (toast && toast.textContent.includes('Saturday')) toast.textContent = '';
         }
       }
     });
@@ -802,10 +804,12 @@ function initTrayAndMenus() {
     if (dateInput && dateInput.value) {
       const p = dateInput.value.split('-').map(Number);
       if (p.length === 3 && new Date(p[0], p[1] - 1, p[2]).getDay() === 6) {
+        dateInput.setAttribute('aria-invalid', 'true');
         if (toast) toast.textContent = 'First Bite is closed every Saturday — please pick Sunday through Friday!';
         dateInput.focus();
         return;
       }
+      dateInput.removeAttribute('aria-invalid');
     }
     const msg = encodeURIComponent(buildEnquiryMessage());
     // Demo placeholder Nepal number (clearly labelled in UI)
@@ -817,9 +821,9 @@ function initTrayAndMenus() {
     const msg = buildEnquiryMessage();
     try {
       await navigator.clipboard.writeText(msg);
-      if (toast) toast.textContent = 'Order copied! Opening @firstbite.np Instagram DM...';
+      if (toast) toast.textContent = 'Order copied! Opening @firstbite.np Instagram DM…';
     } catch {
-      if (toast) toast.textContent = 'Opening @firstbite.np on Instagram...';
+      if (toast) toast.textContent = 'Opening @firstbite.np on Instagram…';
     }
     window.open('https://www.instagram.com/firstbite.np/', '_blank', 'noopener');
   });

@@ -17,7 +17,11 @@
         (('ontouchstart' in window || navigator.maxTouchPoints > 0) && window.innerWidth <= 1180);
       if (isTouch) d.classList.add('touch');
       try {
-        if (localStorage.getItem('fb_motion') === 'off') d.classList.add('motion-off');
+        var savedMotion = localStorage.getItem('fb_motion');
+        var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (savedMotion === 'off' || (savedMotion === null && prefersReduced)) {
+          d.classList.add('motion-off');
+        }
       } catch (e) {}
     })();
   </script>
@@ -275,6 +279,7 @@
               <strong id="mpill-title">Burgundy Satin Bow</strong>
               <span id="mpill-sub">Signature hand-tied left-margin finish</span>
             </div>
+            <span class="mpill__step" id="mpill-step">1/6</span>
           </div>
         </div>
       </div>
@@ -987,7 +992,7 @@
           </div>
           <label class="field">
             <span>Delivery Area / Notes</span>
-            <textarea id="tray-notes" name="notes" rows="2" placeholder="Area in Kathmandu/Lalitpur, ribbon note, or bulk count..."></textarea>
+            <textarea id="tray-notes" name="notes" rows="2" placeholder="Area in Kathmandu/Lalitpur, ribbon note, or bulk count…"></textarea>
           </label>
 
           <p class="tray-placeholder-note">
